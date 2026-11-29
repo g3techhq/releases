@@ -1,11 +1,11 @@
 {
-  "version": "0.1.9",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/greenside-partee/development.json\n\nChanges since the previous development release:\n- chore(release): greenside-partee 0.1.9 (5c20c87)\n- g3-ui: fix(layers): a sheet opened over a toast covers it (f641ef7)\n- g3-ui: test(layers): toasts follow presentation order like every other surface (7f5f58c)\n\nThe attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-11-27T09:33:27Z",
+  "version": "0.1.10",
+  "notes": "Development build 0.1.10 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/greenside-partee/development.json (and the legacy latest.json)\n\nChanges since the previous release (5c20c87):\n\n- chore(release): greenside-partee 0.1.10 (fd9eb49)\n- chore(deps): lock dioxus-timers and dioxus-icons 0.2.0-alpha.4 (e940779)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (09b336c)\n- chore(deps): lock Dioxus 0.8.0-alpha.4 (9baceda)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (abb8efc)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-11-29T09:23:22Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.9/greenside-partee-0.1.9.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DpTbEpjY+QJXRjFI/XYIGaRWt1PN+qEj67PpRUO6uhSr87hnIVgAThA7h68T8sIFZCfZ2ojnK5J9yi+KaCK3XQE=\ntrusted comment: timestamp:1795772007\tfile:greenside-partee-0.1.9.apk\thashed\n7tWud69zK56GGLNx9BUCfS2HN3CGv/DjOi5BJ93H53oHSNFg17btn2AEK3kJJ4EQvB+E/6gnSWJiTfEGv3B6Bg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.10/greenside-partee-0.1.10.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DlLpbkKHcqBvq7o3kutKp/wkYqoHJTCjUybbXl/JQO/8BR6ttgTBu7GCUAwntbG72QyB7D3Yyyt30y09uUWtogs=\ntrusted comment: timestamp:1795944202\tfile:greenside-partee-0.1.10.apk\thashed\nGe4zGZAxBCYHSAwlemD7AWO5J9RFLPTyJsKf8LBweohEEy+7RWby4xxXc73kEasqvq/8yUgUiwMNuT5SdURoDA==\n"
     }
   }
 }
