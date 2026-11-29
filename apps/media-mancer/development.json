@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json\n\nChanges since the previous development release:\n- chore(release): media-mancer 0.1.8 (1908960)\n- g3-ui: fix(layers): a sheet opened over a toast covers it (f641ef7)\n- g3-ui: test(layers): toasts follow presentation order like every other surface (7f5f58c)\n\nThe attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-11-27T09:47:28Z",
+  "version": "0.1.9",
+  "notes": "Development build 0.1.9 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json (and the legacy latest.json)\n\nChanges since the previous release (1908960):\n\n- chore(release): media-mancer 0.1.9 (8c0c4ee)\n- chore(style): regenerate tailwind.css (9665158)\n- chore(deps): lock dioxus-timers and dioxus-icons 0.2.0-alpha.4 (2ccc74e)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (b2f4546)\n- chore(deps): lock Dioxus 0.8.0-alpha.4 (decc037)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (ffd60eb)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-11-29T09:36:27Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.8/media-mancer-0.1.8.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSBDrOnq6BKBx/bFrwnhmmpzlN58Yy8xff20kKUHl+fgg4HMPp77BzLuFa6i74ZUOKLVerOCvwGWtZ9BeuCUNlg4=\ntrusted comment: timestamp:1795772848\tfile:media-mancer-0.1.8.apk\thashed\ntbVtEilMnIQnEBKjRNajEIV4X4BROGt04BBLIUWtHjxzwu/4i1XH5GbgHPdt4+zGJltBRssAhMrBkQT1QbNIDQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.9/media-mancer-0.1.9.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSF9naEgRsHKt8vZIcl5yGE62bQsK/AnKnoym8GqO/7wo+LJg/QnFMtOt2lswJFMW8seDVJDh5+3akQzdQ0OWfA0=\ntrusted comment: timestamp:1795944987\tfile:media-mancer-0.1.9.apk\thashed\nrhbIi4o1jqUEqimUYfI06H2WYuqFQf9e338/aHx79o4gpL64QhECs4yIydUrkgNyKL+GOqU3fvdhsWE7epJdBg==\n"
     }
   }
 }
