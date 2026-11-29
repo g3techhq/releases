@@ -1,11 +1,11 @@
 {
-  "version": "0.1.10",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/swift-circuits/development.json\n\nChanges since the previous development release:\n- chore(release): swift-circuits 0.1.10 (b4f5c41)\n- fix(build): bump solver to 0.1.9 in Cargo.lock (ea88e4a)\n- g3-ui: fix(layers): a sheet opened over a toast covers it (f641ef7)\n- g3-ui: test(layers): toasts follow presentation order like every other surface (7f5f58c)\n\nThe attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-11-27T10:41:21Z",
+  "version": "0.1.11",
+  "notes": "Development build 0.1.11 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/swift-circuits/development.json (and the legacy latest.json)\n\nChanges since the previous release (b4f5c41):\n\n- chore(release): swift-circuits 0.1.11 (e86bebf)\n- chore(deps): lock dioxus-timers and dioxus-icons 0.2.0-alpha.4 (01d8fef)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (af6fab7)\n- chore(deps): lock Dioxus 0.8.0-alpha.4 (5b46f9d)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (7f542b2)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-11-29T10:09:40Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.10/swift-circuits-0.1.10.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym3xWMa8Q0XmKWpURI3ihH5wCvqN3iWEkKBSop9uK8ukcpcnVQ5QPvBy8QCC/n0gB+3fJj1YijKlO42QikfEGTQI=\ntrusted comment: timestamp:1795776081\tfile:swift-circuits-0.1.10.apk\thashed\nnAO7ykwXAHg00k6q3sZLbUiGIZLUd7Csjl/UcUvyqs5KNxoMYtl9adJLUC7UykkkkD7JooJ/sGbawiquf+zRDw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.11/swift-circuits-0.1.11.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym20S0mZIOfMWyXGR3fRLBF1RcGaJZVE7B/CGLobZtUP2FT0HMoDgRoD7M6EjwyxNWGbHofgxyMpWAuIOXkQ6vQg=\ntrusted comment: timestamp:1795946980\tfile:swift-circuits-0.1.11.apk\thashed\nEpvFT+odozRhm2li46hm+ack7JfEEWwYqiTmwTu5ndHH+kGiOtSiriuiINKZ/Pci8X/Kp6kZASRFbuoq/RW5Bw==\n"
     }
   }
 }
