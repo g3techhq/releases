@@ -1,15 +1,15 @@
 {
-  "version": "0.1.10",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: none\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json\n\nChanges since the previous development release:\n- chore(release): skicut 0.1.10 (d2ed9e6)\n- g3-ui: fix(layers): a sheet opened over a toast covers it (f641ef7)\n- g3-ui: test(layers): toasts follow presentation order like every other surface (7f5f58c)\n- g3-payments: feat: support SurrealDB 4 in the payments store (ad0e1a5)\n- g3-brand: test: verify the catalog on SurrealDB 4 (7ef8ab6)\n\nThe Android APK is a release-mode build (debug-signed), as in earlier Snow Cut releases. The attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-11-27T11:03:04Z",
+  "version": "0.1.11",
+  "notes": "Development build 0.1.11 for staging: debug-signed (Android built with --release; the debug build could not bundle its FFmpeg libraries on this machine), for sideloading (Android and Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json (and the legacy latest.json)\n\nChanges since the previous release (d2ed9e6):\n\n- chore(release): skicut 0.1.11 (5302dbe)\n- chore(deps): lock dioxus-timers and dioxus-icons 0.2.0-alpha.4 (0b9e593)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (f96bf0c)\n- chore(deps): lock Dioxus 0.8.0-alpha.4 (64d8747)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (b908cbf)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-11-29T10:56:52Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.10/skicut-0.1.10.apk",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjwXkT+EagJcB7ZPxJthkPnyfhwmKL8Z6ilCu5V3ABBCfW5/nuwrHvasgESLUBO8MVzXcdrFn869ET+qpaSW4DQg=\ntrusted comment: timestamp:1795777384\tfile:skicut-0.1.10.apk\thashed\ncXuOL4U3vsSFyy7AvMbC7IEOYOtZ0mvi16A2WVD6QYVopDN7bGXRum4OrqxsP2aEppoG9dj5JhijFkpuU4pYDw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.11/skicut-0.1.11.apk",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Ajy7yWxduPd2QKCqtCLgnLR6/HkAnBfgkzXESzuTuuQnpD7ojd6rNZ81Hf1RpvWUMZUJUYN25NFmLFzjuE1LFoQ0=\ntrusted comment: timestamp:1795949812\tfile:skicut-0.1.11.apk\thashed\nMmM1Qc6RHKSv0oAKyLk/gZoq75/IZrv/N/o5E+rinjU9oQkQxuPB9ZISwlidL3b9JtCSj0joIADHwewIxnSBAg==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.10/skicut-0.1.10-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj9EahwlER27hBuI/pIFdHxaDW4pOrKhq78GLER4WJDRxwhomkCkOaptDRHYU/99efdBDgafK5llSHPMu26yXpQM=\ntrusted comment: timestamp:1795777384\tfile:skicut-0.1.10-setup.zip\thashed\nC63XhLq9i+RK6yyAqLL5DqdYpnvG8TGLs3YvlvD16JRazGuSBDkWNE1f8r4uy0dhDPpVjMyfdAuLh3P51lkwBw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.11/skicut-0.1.11-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj5RyC7HXwRt3Z76f2CVaipJbg2SbAMFbYp5PbxFGT0/adx+4IXV43e0AuMj/B5kvTmtoe86UKI3ZcgsIFmnPSgc=\ntrusted comment: timestamp:1795949812\tfile:skicut-0.1.11-setup.zip\thashed\n7ubiCDdApII7DBjc/ZREQfJkogHBB+FEKN2sPMzOSzmUhxtOULAFADvnV8AbbPgeK8Kc6RkHof6J43kvHx4jDw==\n"
     }
   }
 }
