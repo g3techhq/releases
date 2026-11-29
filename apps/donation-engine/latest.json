@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json\n\nChanges since the previous development release:\n- chore(release): donation-engine 0.1.8 (1aa1f1c)\n- g3-ui: fix(layers): a sheet opened over a toast covers it (f641ef7)\n- g3-ui: test(layers): toasts follow presentation order like every other surface (7f5f58c)\n\nThe attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-11-27T09:54:10Z",
+  "version": "0.1.9",
+  "notes": "Development build 0.1.9 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json (and the legacy latest.json)\n\nChanges since the previous release (1aa1f1c):\n\n- chore(release): donation-engine 0.1.9 (c528725)\n- chore(deps): lock dioxus-timers and dioxus-icons 0.2.0-alpha.4 (c8eca75)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (08cd90a)\n- chore(deps): lock Dioxus 0.8.0-alpha.4 (af909ec)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (8750e4d)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-11-29T09:40:37Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.8/donation-engine-0.1.8.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2i31bH5eZaNEVsndxXWQyNfLaPQiMJs2ldcbdvR1bUgG7eKZoRQYNd4uMIPa5/VQ+sfgVygUuJq2CUWQofzFQwY=\ntrusted comment: timestamp:1795773250\tfile:donation-engine-0.1.8.apk\thashed\nhHlWUJbaeF2A7c/FOsr3LGxrV28UUiMT/qfLLvRPfoxyLXpoJxOfIngSiKNjDaKod0jU0hvGmN3RtlBOypisCA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.9/donation-engine-0.1.9.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2raR48vaUullQwr72t90v20/bCbkZ2aS9jybYkKc8va7wv9H/ceYjddUzQbNoRATOjzCnbd2uQ+PBf8CgNJp1AA=\ntrusted comment: timestamp:1795945237\tfile:donation-engine-0.1.9.apk\thashed\n8NH0GNXGaWn615W7ZkYPJWCxargvjwYvLUE1K3yKY5/FknNp+luj054sjcUroboM9D/+YgjZiHacXemyiX3EBQ==\n"
     }
   }
 }
