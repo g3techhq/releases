@@ -1,11 +1,11 @@
 {
-  "version": "0.1.10",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: none\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/tally/development.json\n\nChanges since the previous development release:\n- chore(release): tally 0.1.10 (0321f0e)\n- g3-ui: fix(layers): a sheet opened over a toast covers it (f641ef7)\n- g3-ui: test(layers): toasts follow presentation order like every other surface (7f5f58c)\n\nThe attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-11-27T10:03:51Z",
+  "version": "0.1.11",
+  "notes": "Development build 0.1.11 for staging: debug-signed, for sideloading (Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/tally/development.json (and the legacy latest.json)\n\nChanges since the previous release (0321f0e):\n\n- chore(release): tally 0.1.11 (b3ba906)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (8cec438)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (3a2a80a)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-11-29T11:05:47Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.10/tally-0.1.10-setup.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8IycqEkxBz0aauB4jndJCkx1XDbl1x2xUaWbtKg5FsTSX0+vJ+RKzWePFUk36dWAdvOMso8XzdPtKt6REdNViGQk=\ntrusted comment: timestamp:1795773831\tfile:tally-0.1.10-setup.zip\thashed\nK4Vjo0VD4ygYaCwJJ9TJx+WKCCx/txGh3fmva/yYkYzfNzFbgLtYtaEV5EeJMEheonZH2yiGFJ9Wa1teEaENBQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.11/tally-0.1.11-setup.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I4dPLiGm4aYplH80U5FgLSes+PtL7Y7iS/Ngv0ABN8h3gPR3LhWoglGIBpoR8O8si4sQgej750s2tksGUZLQVg8=\ntrusted comment: timestamp:1795950347\tfile:tally-0.1.11-setup.zip\thashed\n1oKINo6aRveKrIDFfQ+oQGPrNoEiCo2uJJQq0uIXIgmWeKbm9SuYfGqN5I1jp6CiLgb29CFe4Z6ZjnfKeA+xDQ==\n"
     }
   }
 }
