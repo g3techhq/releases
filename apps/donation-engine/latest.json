@@ -1,11 +1,11 @@
 {
-  "version": "0.1.9",
-  "notes": "Development build 0.1.9 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json (and the legacy latest.json)\n\nChanges since the previous release (1aa1f1c):\n\n- chore(release): donation-engine 0.1.9 (c528725)\n- chore(deps): lock dioxus-timers and dioxus-icons 0.2.0-alpha.4 (c8eca75)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (08cd90a)\n- chore(deps): lock Dioxus 0.8.0-alpha.4 (af909ec)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (8750e4d)\n\nThe attached build-info JSON records the compiled profile and source commit.",
-  "pub_date": "2026-11-29T09:40:37Z",
+  "version": "0.1.10",
+  "notes": "Development build 0.1.10 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json (and the legacy latest.json)\n\nChanges since the previous release (c528725):\n\n- chore(release): donation-engine 0.1.10 (ea9e4d0)\n- fix(db): treat a new database as new under SurrealKit 1.0.0-rc.1 (e663948)\n- fix(db): freeze the rollout plan for SurrealKit 1.0.0-rc.1 (33418bd)\n- g3-ui: fix(refresher): claim a downward drag at the top before the finger lands (d4da1ae), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-12-01T09:13:49Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.9/donation-engine-0.1.9.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2raR48vaUullQwr72t90v20/bCbkZ2aS9jybYkKc8va7wv9H/ceYjddUzQbNoRATOjzCnbd2uQ+PBf8CgNJp1AA=\ntrusted comment: timestamp:1795945237\tfile:donation-engine-0.1.9.apk\thashed\n8NH0GNXGaWn615W7ZkYPJWCxargvjwYvLUE1K3yKY5/FknNp+luj054sjcUroboM9D/+YgjZiHacXemyiX3EBQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.10/donation-engine-0.1.10.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2qkiWtFE5Lu4yI9lhXrjvH8R+1Pa6hXdxDKWJvWvd4vt3zpdDi2Gl+gy/g/isReA2AjcE82d3/sQ0Eo2FkiHlg4=\ntrusted comment: timestamp:1796116429\tfile:donation-engine-0.1.10.apk\thashed\nL41IZaJjTADmavG7J/S5rwmx4j6S/ZuxiPWncLfqcipc/pwTyLr0l6pQ9lTDYq+6PnUOLNGNFzZQLHpH+mUsDw==\n"
     }
   }
 }
