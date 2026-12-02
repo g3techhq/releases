@@ -1,15 +1,15 @@
 {
-  "version": "0.1.11",
-  "notes": "Development build 0.1.11 for staging: debug-signed (Android built with --release; the debug build could not bundle its FFmpeg libraries on this machine), for sideloading (Android and Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json (and the legacy latest.json)\n\nChanges since the previous release (d2ed9e6):\n\n- chore(release): skicut 0.1.11 (5302dbe)\n- chore(deps): lock dioxus-timers and dioxus-icons 0.2.0-alpha.4 (0b9e593)\n- chore(deps): move to dioxus-timers and dioxus-icons 0.2.0-alpha.4 (f96bf0c)\n- chore(deps): lock Dioxus 0.8.0-alpha.4 (64d8747)\n- chore(deps): move to Dioxus 0.8.0-alpha.4 (b908cbf)\n\nThe attached build-info JSON records the compiled profile and source commit.",
-  "pub_date": "2026-11-29T10:56:52Z",
+  "version": "0.1.12",
+  "notes": "Development build 0.1.12 for staging: debug-signed (Android built with --release; the debug build could not bundle its FFmpeg libraries on this machine), for sideloading (Android and Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json (and the legacy latest.json)\n\nChanges since the previous release (5302dbe):\n\n- chore(release): skicut 0.1.12 (37c2940)\n- g3-ui: fix(refresher): claim a downward drag at the top before the finger lands (d4da1ae), compiled in from the library\n- g3-ui: fix(popover): ask the container query whether a sheet is compact (8856032), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.\n\nBuilt from g3techhq/skicut@37c294055d336b6ad13ba993e5609f01a6e3711e.",
+  "pub_date": "2026-12-02T09:28:56Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.11/skicut-0.1.11.apk",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Ajy7yWxduPd2QKCqtCLgnLR6/HkAnBfgkzXESzuTuuQnpD7ojd6rNZ81Hf1RpvWUMZUJUYN25NFmLFzjuE1LFoQ0=\ntrusted comment: timestamp:1795949812\tfile:skicut-0.1.11.apk\thashed\nMmM1Qc6RHKSv0oAKyLk/gZoq75/IZrv/N/o5E+rinjU9oQkQxuPB9ZISwlidL3b9JtCSj0joIADHwewIxnSBAg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.12/skicut-0.1.12.apk",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj6YteBOollEscMRL34vCn7snx3LDAZh275xyolLciFLP6kfEcLK0GSpmQZVqYP91L5+nxj2FZhuoNDHJkKnwPgg=\ntrusted comment: timestamp:1796203736\tfile:skicut-0.1.12.apk\thashed\nWRhQ5In9HHdnc10+LuDbr8N2k7Nicm0ox8Z/qF78+Kb6KSny943SMW2kHYgnzZfbaeTXWI6hcBKPaRAwT6F6DQ==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.11/skicut-0.1.11-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj5RyC7HXwRt3Z76f2CVaipJbg2SbAMFbYp5PbxFGT0/adx+4IXV43e0AuMj/B5kvTmtoe86UKI3ZcgsIFmnPSgc=\ntrusted comment: timestamp:1795949812\tfile:skicut-0.1.11-setup.zip\thashed\n7ubiCDdApII7DBjc/ZREQfJkogHBB+FEKN2sPMzOSzmUhxtOULAFADvnV8AbbPgeK8Kc6RkHof6J43kvHx4jDw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.12/skicut-0.1.12-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj8jJ8u4AfhIaPnbm3C7hoJvlkFJxin4+c6yJhsUoGeESE5aAFK7r5nh4k/qU4eVDz0MoCEzscVsRTzONMUuHngg=\ntrusted comment: timestamp:1796203736\tfile:skicut-0.1.12-setup.zip\thashed\nrV4QGC4V/M/YKdj0niwVoU+pKRYt6D+ubvCoW3Cfru8XmYKqR5DCMBoFQ41imWft/LlbfZ+4TfTv/eU+TkXQAA==\n"
     }
   }
 }
