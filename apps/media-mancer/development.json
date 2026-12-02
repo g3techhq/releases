@@ -1,11 +1,11 @@
 {
-  "version": "0.1.10",
-  "notes": "Development build 0.1.10 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json (and the legacy latest.json)\n\nChanges since the previous release (8c0c4ee):\n\n- chore(release): media-mancer 0.1.10 (5073deb)\n- build: cap image compile jobs with CARGO_BUILD_JOBS (cfadb69)\n- fix(db): treat a new database as new under SurrealKit 1.0.0-rc.1 (28343e8)\n- fix(db): freeze the rollout plan for SurrealKit 1.0.0-rc.1 (2adb77d)\n- g3-ui: fix(refresher): claim a downward drag at the top before the finger lands (d4da1ae), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.",
-  "pub_date": "2026-12-01T09:12:50Z",
+  "version": "0.1.11",
+  "notes": "Development build 0.1.11 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json (and the legacy latest.json)\n\nChanges since the previous release (5073deb):\n\n- chore(release): media-mancer 0.1.11 (61dc1fe)\n- g3-ui: fix(popover): ask the container query whether a sheet is compact (8856032), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.\n\nBuilt from g3techhq/media-mancer@61dc1feb6eb48dfc08d634f4cd502cce5cdc253c.",
+  "pub_date": "2026-12-02T09:17:31Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.10/media-mancer-0.1.10.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSKX+LME2xCxouBjqbgZHp3gnemz9vIJ2uYcLVn9ZVnfr8dBkOi487MYyrRnu4Hu3wzChODVfG2EZwRPeL/RQkAQ=\ntrusted comment: timestamp:1796116370\tfile:media-mancer-0.1.10.apk\thashed\n42yH8dRlOpF96+X7VKXpRH4+P9dgKRVrWreyxQC46+Wbc1FpwQiG71+rByHakzuWCRnsckW6N/ltRrkML2uXDA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.11/media-mancer-0.1.11.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSHy3c+bIgKYniGKWnutrJBbRetYpX4gNHaCOq4wiyCxoez8qqoWd/bPMEwDM4PQ9RgdUn985mJ6YJGSHESCQMwg=\ntrusted comment: timestamp:1796203051\tfile:media-mancer-0.1.11.apk\thashed\nyB9lMny+A2edioUSwbdYyImw7ZTVxFozNHIHAZe36rJSTCGCCTZ4nCqqqrowa4duq89Bem2IWEj2dhL53Ob/Bw==\n"
     }
   }
 }
