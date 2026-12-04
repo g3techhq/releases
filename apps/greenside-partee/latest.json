@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "Development build 0.1.12 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/greenside-partee/development.json (and the legacy latest.json)\n\nChanges since the previous release (544b9b2):\n\n- chore(release): greenside-partee 0.1.12 (c85f47a)\n- g3-ui: fix(popover): ask the container query whether a sheet is compact (8856032), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.\n\nBuilt from g3techhq/greenside-partee@c85f47ab972fea87c5aafd00508d413be6157792.",
-  "pub_date": "2026-12-02T09:15:51Z",
+  "version": "0.1.13",
+  "notes": "Development build 0.1.13 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/greenside-partee/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID and Android package are now `net.g3tech.greensidepartee` (was `com.g3tech.greensidepartee`). Android treats this as a different app: the APK installs beside an earlier development build rather than updating it in place, and the earlier build's on-device data and sign-in do not carry over.\n\nChanges since the previous release (c85f47a):\n\n- chore: use net.g3tech.greensidepartee as the bundle ID (7cf54a7)\n- chore(release): greenside-partee 0.1.13 (cdb8d55)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-12-04T09:18:22Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.12/greenside-partee-0.1.12.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DotPoeYhO3iiqjmU5v9JS1O8fOCPoQidm7qNrydj5ti3KD/JSjvfGQQWHCyHy7RkBDVl7+TPHYkULHrEV4OSaA8=\ntrusted comment: timestamp:1796202951\tfile:greenside-partee-0.1.12.apk\thashed\nnsKD6YEAtQsaCjqtbOhjG/vTR68N0sfXRsNu51hEy8KVRDykFa1zXjMxjzPXnHRyI+C8H+dOL5uefQSrc8dBBQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.13/greenside-partee-0.1.13.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4Dm4vSZFG1/NNTzpzMktzP9/fqdmoCuqBqPdiGkiWcHDGgSLBEC6SlCBZQCYfNpm0hxMIDstIj2WkYOlK7b4ZeAg=\ntrusted comment: timestamp:1796375902\tfile:greenside-partee-0.1.13.apk\thashed\nBHSdIOS2sJzcQxtdwN7s/rHHcMkYSMl8RnfpCiYyisGYt9lC5OmTheQiu6BLVjJlDAqUGKFaxMxzqo0U//L+DA==\n"
     }
   }
 }
