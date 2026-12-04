@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "Development build 0.1.12 for staging: debug-signed, for sideloading (Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/tally/development.json (and the legacy latest.json)\n\nChanges since the previous release (b3ba906):\n\n- chore(release): tally 0.1.12 (40a7768)\n- g3-ui: fix(refresher): claim a downward drag at the top before the finger lands (d4da1ae), compiled in from the library\n- g3-ui: fix(popover): ask the container query whether a sheet is compact (8856032), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.\n\nBuilt from g3techhq/tally@40a77686389a073b7661eface40fe36cb2d1759f.",
-  "pub_date": "2026-12-02T09:24:17Z",
+  "version": "0.1.13",
+  "notes": "Development build 0.1.13 for staging: debug-signed, for sideloading (Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/tally/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID is now `net.g3tech.tally` (was `com.g3tech.tally`).\n\nChanges since the previous release (40a7768):\n\n- chore: use net.g3tech.tally as the bundle ID (9cc6fb9)\n- chore(release): tally 0.1.13 (8cae86b)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-12-04T09:28:45Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.12/tally-0.1.12-setup.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I+Z8P5sa7qQ9DXzo0WBtS0OleM6UM4WQcZ2ZG2XP6/XTAG5m2CtdDQ78vOv6UVLrn9wjfrw0UJNwx24bWoYngQs=\ntrusted comment: timestamp:1796203457\tfile:tally-0.1.12-setup.zip\thashed\n4bKDupviJ1HyOHBXh15R8ccaY0ibDU148ylY5Gnh//Xdjv9vJUFGwmPb22Jsuz5my448t9znNiK/xfclkQnGAw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.13/tally-0.1.13-setup.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8IywXblaBC74zqLAK7emgchh4GwiMYC2y5loL79frZi1xnCujVGx7Y24CEhuHGOzkWDBQZWtxxWLt+MTvjvyQzQ0=\ntrusted comment: timestamp:1796376525\tfile:tally-0.1.13-setup.zip\thashed\n8tnzE4OiDEt/fZcFMQKfTrUgSDlZELlsD3SQf/VF18mvn5yMeW40AcP79nG7LezZ91ZhN83sQBbG6SeayjdwBQ==\n"
     }
   }
 }
