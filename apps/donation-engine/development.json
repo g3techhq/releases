@@ -1,11 +1,11 @@
 {
-  "version": "0.1.11",
-  "notes": "Development build 0.1.11 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json (and the legacy latest.json)\n\nChanges since the previous release (ea9e4d0):\n\n- chore(release): donation-engine 0.1.11 (538fae2)\n- g3-ui: fix(popover): ask the container query whether a sheet is compact (8856032), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.\n\nBuilt from g3techhq/donation-engine@538fae2ef78eda9c34f0fb5d87d222adf420b734.",
-  "pub_date": "2026-12-02T09:18:48Z",
+  "version": "0.1.12",
+  "notes": "Development build 0.1.12 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID and Android package are now `net.g3tech.donationengine` (was `com.g3tech.donationengine`). Android treats this as a different app: the APK installs beside an earlier development build rather than updating it in place, and the earlier build's on-device data and sign-in do not carry over.\n\nChanges since the previous release (538fae2):\n\n- chore: use net.g3tech.donationengine as the bundle ID (58382a1)\n- chore(release): donation-engine 0.1.12 (f908242)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-12-04T09:16:52Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.11/donation-engine-0.1.11.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2mINHQdIhcq0CLJo7/kL4CvdZPfpKFcfUywwh7DM50S8J69XuPWHzhCkGKETQokU9tax2lBLyTkbsCtF8ucdgw8=\ntrusted comment: timestamp:1796203128\tfile:donation-engine-0.1.11.apk\thashed\nW+yGyeSeO4K2l5M8w/Lo1wtyQxPMxkLfDaD9Ru4vjmlxPh8mNwE1z+H6zWZQ+jXjsUwqh5ySHPCXa0hhUQZqCg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.12/donation-engine-0.1.12.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2s9LR077K6AcaGRKvJYZaK+DOggHs14YHwrAd/DdeXvkqOzSD0wAb2QweakSf5oNE/MAoZ5l8VbHJ06TK2qrJQo=\ntrusted comment: timestamp:1796375812\tfile:donation-engine-0.1.12.apk\thashed\nwD/Kx3hS4acfu77OTGGgh5uQu4ymqjhjLRxB+43IIlEpa5idCosfLngFe8SqCjEb7Ibe2yxHbPQ0UiJ8ZzPCAw==\n"
     }
   }
 }
