@@ -1,15 +1,15 @@
 {
-  "version": "0.1.12",
-  "notes": "Development build 0.1.12 for staging: debug-signed (Android built with --release; the debug build could not bundle its FFmpeg libraries on this machine), for sideloading (Android and Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json (and the legacy latest.json)\n\nChanges since the previous release (5302dbe):\n\n- chore(release): skicut 0.1.12 (37c2940)\n- g3-ui: fix(refresher): claim a downward drag at the top before the finger lands (d4da1ae), compiled in from the library\n- g3-ui: fix(popover): ask the container query whether a sheet is compact (8856032), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.\n\nBuilt from g3techhq/skicut@37c294055d336b6ad13ba993e5609f01a6e3711e.",
-  "pub_date": "2026-12-02T09:28:56Z",
+  "version": "0.1.13",
+  "notes": "Development build 0.1.13 for staging: debug-signed (Android built with --release; the debug build cannot bundle its FFmpeg libraries on this machine, where creating symlinks needs a privilege the build does not hold), for sideloading (Android and Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID and Android package are now `net.g3tech.snowcut` (was `com.snowcut.app`). Android treats this as a different app: the APK installs beside an earlier development build rather than updating it in place, and the earlier build's on-device data and sign-in do not carry over.\n\nChanges since the previous release (37c2940):\n\n- chore: use net.g3tech.snowcut as the bundle ID and Android package (293abd2)\n- chore(release): skicut 0.1.13 (4232b99)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-12-04T09:25:29Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.12/skicut-0.1.12.apk",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj6YteBOollEscMRL34vCn7snx3LDAZh275xyolLciFLP6kfEcLK0GSpmQZVqYP91L5+nxj2FZhuoNDHJkKnwPgg=\ntrusted comment: timestamp:1796203736\tfile:skicut-0.1.12.apk\thashed\nWRhQ5In9HHdnc10+LuDbr8N2k7Nicm0ox8Z/qF78+Kb6KSny943SMW2kHYgnzZfbaeTXWI6hcBKPaRAwT6F6DQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.13/skicut-0.1.13.apk",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj1GUP97mV00JBudiQIl8q7kVkkW+MIQRotjP+CaHznkn38SqhLI6HQg3F2q4UtViEDnArIDF7jrN9qCDlMy1wQk=\ntrusted comment: timestamp:1796376329\tfile:skicut-0.1.13.apk\thashed\n/ipaMF36qsPSlnsqfbUL6GJ0ITVvhwjbOFUKSUKOaEQcWkZBiaZvcJ7xswt327kP/bSjfJzJMwzbfsoA38IICw==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.12/skicut-0.1.12-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj8jJ8u4AfhIaPnbm3C7hoJvlkFJxin4+c6yJhsUoGeESE5aAFK7r5nh4k/qU4eVDz0MoCEzscVsRTzONMUuHngg=\ntrusted comment: timestamp:1796203736\tfile:skicut-0.1.12-setup.zip\thashed\nrV4QGC4V/M/YKdj0niwVoU+pKRYt6D+ubvCoW3Cfru8XmYKqR5DCMBoFQ41imWft/LlbfZ+4TfTv/eU+TkXQAA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.13/skicut-0.1.13-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj+GBly8mlsYrm1nfg2ozzuTtyv9VeJway74ypPvnNjoqKKhImSLyEXqIHgl7H6ORCvvIokurmXP5jPkjIinFZgw=\ntrusted comment: timestamp:1796376329\tfile:skicut-0.1.13-setup.zip\thashed\nxAT4cQlIvnFFx4zSKKDaTsE+2SLI7JR9yQjW0N6fRutNq/u2h+Txy5ppLSGQfdQENzWnHY/vIQe9oISuZnayBw==\n"
     }
   }
 }
