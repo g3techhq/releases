@@ -1,11 +1,11 @@
 {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "notes": "Debug-signed dev build for sideloading, with the in-app updater; not for Play.\nNo backend: the app reads only the staging catalog (https://staging-catalog.g3tech.net).\nAlso attached: the Google TV overlay app (sideload it; it does not update itself).",
-  "pub_date": "2026-12-02T09:25:35Z",
+  "pub_date": "2026-12-04T09:20:29Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.11/ad-sentinel-0.1.11.apk",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zeDxPNaYnCiI20Qy6l1MuzSs0EgSJz0G0lmpgzJVEcpznaYv41PSP6E8hOAzqZjlTOv4BLyz0ajSYj5MFJLIhgo=\ntrusted comment: timestamp:1796203535\tfile:ad-sentinel-0.1.11.apk\thashed\n8e7IGJ4BfLuQ864tgvEe1XynlFV5wy+hMc7UVv6YJuQp8LHH1tKECB6IYdimJsMRpZ0g/o8NPXQUFYuluL2lBg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.12/ad-sentinel-0.1.12.apk",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zfwxts+bzPJSJZnO3+cQCU1okQ1NmfMclF+sPa7K0ESd+0L7fS9EJWLGMmG9BrRaoh2QfJpnf3ZUKTMzcACdpAY=\ntrusted comment: timestamp:1796376029\tfile:ad-sentinel-0.1.12.apk\thashed\njKhn5ky6EFzAFarCwLNsWltWUCzTiGw7lNv2QpgTb7zY4DrTPY0w2kPqcsA5Xsja1yztf8FktlYZPeEjbNZ4Cg==\n"
     }
   }
 }
