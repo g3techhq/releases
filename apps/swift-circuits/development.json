@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "Development build 0.1.13 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/swift-circuits/development.json (and the legacy latest.json)\n\nChanges since the previous release (4e5d1c0):\n\n- chore(release): swift-circuits 0.1.13 (a3faf70)\n- g3-ui: fix(popover): ask the container query whether a sheet is compact (8856032), compiled in from the library\n\nThe attached build-info JSON records the compiled profile and source commit.\n\nBuilt from g3techhq/swift-circuits@a3faf70ac4c3ba347c686a4a327eb0fc3a3612ae.",
-  "pub_date": "2026-12-02T09:21:15Z",
+  "version": "0.1.14",
+  "notes": "Development build 0.1.14 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/swift-circuits/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID and Android package are now `net.g3tech.swiftcircuits` (was `com.g3tech.swiftcircuits`). Android treats this as a different app: the APK installs beside an earlier development build rather than updating it in place, and the earlier build's on-device data and sign-in do not carry over.\n\nChanges since the previous release (a3faf70):\n\n- chore: use net.g3tech.swiftcircuits as the bundle ID and product prefix (dfe7f84)\n- chore(release): swift-circuits 0.1.14 (914fedd)\n\nThe attached build-info JSON records the compiled profile and source commit.",
+  "pub_date": "2026-12-04T09:14:17Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.13/swift-circuits-0.1.13.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym5N/hgih7v3vr66O7H70kFiI4CJQiwJm5heTGVBnmH52/koFk1EPP+d4QYIBVURLG/ARdN/cF1NtjaMTRFtkFQ0=\ntrusted comment: timestamp:1796203275\tfile:swift-circuits-0.1.13.apk\thashed\nZfSVEYcUvrZy0Ic853PomGz4dbNJrCPv32Xwwkv8eAplKKL77IuTyB7ZEmYBxOfXm69/uMIVTZl/MwziM7ZODQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.14/swift-circuits-0.1.14.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym1pi4W1TU42m7lQ5woeGILvYyK0LGeeqa5X9I1/daFF6zDo8eybWuV98gfJrZBRc5sLDeVsFVMrHXJfpcptw1QY=\ntrusted comment: timestamp:1796375657\tfile:swift-circuits-0.1.14.apk\thashed\nJtLZVWZ6AOJvPnQtBe1gyukg6x/UpJCCdudo8R/0g0OK4Los9pc0LTsv+k2DUtVXvLvZodcmDVCeATu4UdCJAA==\n"
     }
   }
 }
