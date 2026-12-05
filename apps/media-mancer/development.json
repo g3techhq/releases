@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "Development build 0.1.12 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID and Android package are now `net.g3tech.mediamancer` (was `com.mediamancer.app`). Android treats this as a different app: the APK installs beside an earlier development build rather than updating it in place, and the earlier build's on-device data and sign-in do not carry over.\n\nChanges since the previous release (61dc1fe):\n\n- chore: use net.g3tech.mediamancer as the bundle ID (b5f1550)\n- chore(release): media-mancer 0.1.12 (aa57407)\n\nThe attached build-info JSON records the compiled profile and source commit.",
-  "pub_date": "2026-12-04T09:15:54Z",
+  "version": "0.1.13",
+  "notes": "Development build 0.1.13 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json (legacy latest.json written with it)\n\nCompiled against the local g3 libraries at their pushed main commits, including g3-auth 488d2cb and g3-native-plugins 46044d3 (Sign in with Google on iOS, Sign in with Apple on Android). The staging server has not adopted that g3-auth yet, so Sign in with Apple on Android reports that the server cannot do it yet.\n\nChanges since the previous development build:\n\n- docs(deployment): the platform's init service now owns the catalog folder\n- ci: turn off Dependabot version updates to save Actions minutes\n- ci: make CI manual-only to save Actions minutes\n- feat: years on title cards, a clearer watched button, bigger stars\n- docs: turn on catalog warming before the store submission\n- feat: let guests keep their ratings, and welcome new members\n\nBuilt from g3techhq/media-mancer@19e2d69d9a6451022b1bcbcf080898c2fd92e034",
+  "pub_date": "2026-12-05T09:18:06Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.12/media-mancer-0.1.12.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSBjmZiW9DMSdiLApt49TgvqZi/rJB2Tndsx0aT71sfcEO0boP5XtCaA0ynEQt+kkHYCysP4WMCHQ+UJH5jyzkQ4=\ntrusted comment: timestamp:1796375754\tfile:media-mancer-0.1.12.apk\thashed\nyQnp764uSurhyeM24XLDgtF56+18RLcDLToFrBTOJtOKUHE58jLTr5wl1u5sDhvpkwLR34U8U08+K6dalqYSAg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.13/media-mancer-0.1.13.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSH8ugnLGr538kwG7QGePSORq0UYd1OGkbnw9HyN+ULdNQbBciVNsCOzNYwPcfv4lyZvENiljt53Il3samH3FBQI=\ntrusted comment: timestamp:1796462286\tfile:media-mancer-0.1.13.apk\thashed\nInM2uluGCRiRO3pKuk4uWGNA8DfzYVg1Xuj/o19SMSqPk9rlBVieI4vs4JSWOXYFcPyrZL4+qBQy0GkoThPtAg==\n"
     }
   }
 }
