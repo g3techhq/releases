@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "Debug-signed dev build for sideloading, with the in-app updater; not for Play.\nNo backend: the app reads only the staging catalog (https://staging-catalog.g3tech.net).\nAlso attached: the Google TV overlay app (sideload it; it does not update itself).",
-  "pub_date": "2026-12-04T09:20:29Z",
+  "version": "0.1.13",
+  "notes": "Development build 0.1.13 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Backend: none (the app reads only the staging catalog)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/ad-sentinel/development.json (legacy latest.json written with it)\n\nPhone APK only; the Google TV companion is unchanged since 0.1.12 and was not rebuilt. Compiled against g3-native-plugins 46044d3 (foreground-service notifications).\n\nChanges since the previous development build:\n\n- chore(deps): lock g3-native-plugins with the foreground-service feature\n- feat(app): session notification with mute and ad buttons\n\nBuilt from g3techhq/ad-sentinel@6b626e8a756cb84e40c4091558354aa8de32814a",
+  "pub_date": "2026-12-05T09:20:57Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.12/ad-sentinel-0.1.12.apk",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zfwxts+bzPJSJZnO3+cQCU1okQ1NmfMclF+sPa7K0ESd+0L7fS9EJWLGMmG9BrRaoh2QfJpnf3ZUKTMzcACdpAY=\ntrusted comment: timestamp:1796376029\tfile:ad-sentinel-0.1.12.apk\thashed\njKhn5ky6EFzAFarCwLNsWltWUCzTiGw7lNv2QpgTb7zY4DrTPY0w2kPqcsA5Xsja1yztf8FktlYZPeEjbNZ4Cg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.13/ad-sentinel-0.1.13.apk",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zZdK9cMsOrCMkIKczPiBqGXcCuYb9sI8kxcCuKeHVwg1FCO423HjPlQWYWinrQ5AIi1ON1GCY7h+LTEeoDP9mg0=\ntrusted comment: timestamp:1796462457\tfile:ad-sentinel-0.1.13.apk\thashed\nDV4O/+04RiVwcwbNGCgnmiZuepYZANb0hMO4ZyS4oP1RP+fML8zv0sOpu0D0ew0DWTQjqWD4SOI3WZKTzWy/DA==\n"
     }
   }
 }
