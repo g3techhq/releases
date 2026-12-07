@@ -16,8 +16,8 @@ beyond a link: optional prompts with snooze, required updates, and policy per
 platform and channel. Use `store.json` only for an app without g3-brand, or
 a store build of an app that otherwise publishes here. Today this repository
 serves the g3 apps' sideloaded dev builds (Ad Sentinel, Donation Engine,
-Greenside Partee, Media Mancer, Swift Circuits on Android; Snow Cut on Android
-and Windows; Tally on Windows).
+Greenside Partee, Media Mancer, Swift Circuits on Android; Keyscribe and Snow
+Cut on Android and Windows; Tally on Windows).
 
 The app's source can live anywhere, private repositories included: only the
 release files are published here.
