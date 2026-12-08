@@ -1,11 +1,11 @@
 {
-  "version": "0.1.15",
-  "notes": "Development build 0.1.15 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/swift-circuits/development.json (legacy latest.json written with it)\n\nCompiled against the local g3 libraries at their pushed main commits, including g3-auth 488d2cb and g3-native-plugins 46044d3 (Sign in with Google on iOS, Sign in with Apple on Android). The staging server has not adopted that g3-auth yet, so Sign in with Apple on Android reports that the server cannot do it yet.\n\nChanges since the previous development build:\n\n- spike: native Circuit backdrop behind a transparent WebView\n- spike: native wgpu board renderer in an Android surface over the WebView\n- spike: WebGL2 board renderer and native-surface measurements\n- feat(account): sign-in first, Apple and Google above email; fix Full Game card\n- fix(build): read the sign-in ids from the workspace-root .env\n- ci: make CI manual-only to save Actions minutes\n- chore(deps): lock the mail dependencies for password reset\n- feat: email password reset, dailies that open with progress, clearer copy\n- docs: add the store submission guide\n- fix(daily): open daily circuits instead of bouncing to Levels\n\nBuilt from g3techhq/swift-circuits@1bf1174bdd64aae59fde471d11e77fd33dd263fa",
-  "pub_date": "2026-12-05T09:16:29Z",
+  "version": "0.1.16",
+  "notes": "Debug-signed development build for sideloading on Android. Not a store release.\n\n- Environment: staging, channel development, distribution direct_android\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Built from a clean clone of main with the committed lockfile\n\nChanges since 0.1.15:\n- feat(mobile): render the board and backdrop with WebGL2\n- docs: record WebGL2 vs Canvas 2D performance on the shipping build\n- Lockfile: g3 libraries moved to their current main (g3-ui 8856032, g3-auth 488d2cb, g3-native-plugins 46044d3, g3-brand 4b2697c)",
+  "pub_date": "2026-12-08T09:49:03Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.15/swift-circuits-0.1.15.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym5gkAE0fnMS/7ZGG9MmNbhprRh2UmnOlAlLDwXrOocZX92kGzyuidsPw1QAq/nHWdOkcbh/0SUIv/FwDS30E5Q4=\ntrusted comment: timestamp:1796462189\tfile:swift-circuits-0.1.15.apk\thashed\nZTFoA46Q+vPXHP8z9GH0yWh9f/KxwxrHBnJ2Q4dx4WghcqUSPo2uT+VYOKixKeoHHS4QgqU1m2CoyxNuIbnbDA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.16/swift-circuits-0.1.16.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym34XvNf+yJkANQTqK/31LFiMZaGnqMSdYxJxvmeH/d8J0SFMdw14SDdbaXZepE+g4bLzr6R+CLGpOyDi24tXrw0=\ntrusted comment: timestamp:1796723343\tfile:swift-circuits-0.1.16.apk\thashed\nGUtU1sHGjjdC050vKq48m/S3KIbvtZxD3BMRg19Q13Wx8V9ankyUMsh20PZ48eaKejFgXOgb+V2SDye4YvzZCg==\n"
     }
   }
 }
