@@ -1,11 +1,20 @@
 {
-  "version": "0.1.15",
-  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/greenside-partee/development.json\n\nChanges since 0.1.14:\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat(auth): g3-auth's Sign in with Apple on Android tables and endpoints\n- feat: run in hosted mode, the web build inside the app's WebView\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-12-12T21:00:17Z",
+  "version": "0.1.16",
+  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
+  "pub_date": "2026-12-12T23:16:58Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.15/greenside-partee-0.1.15.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DpjxPnXI5W4S/H46V6x1Wz0flB/PoVJiPnn3B8iBBLugnxlgFjvV49PA79wT0Pz6wWeVRoYPnjogoU0LSC8C+AQ=\ntrusted comment: timestamp:1797109217\tfile:greenside-partee-0.1.15.apk\thashed\nPzW1JY+LmPHm/zMzhEPuCOG9p4Jmv68ZBDAdFJ7p0Nx6gbFtpZLIYahZCygFJlghdON3aKXtyeY7byQamws+CA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.16/greenside-partee-0.1.16.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4Dtm2/8pbSimI1wnM0EEx4g13kQ9dpTwLfizz2PKJNj3uaBXnS7xrlr7UYfvbax/CCezL/dSEA9vBNGIADcOX7Qc=\ntrusted comment: timestamp:1797117418\tfile:greenside-partee-0.1.16.apk\thashed\nt+crbQcKZqNSjgSRCo+QaH+kxHT2B+ibO8jQ+qdWd1bd/VqycG3OMNgNHXWjsqcq4LLz+eTqzqy9yktTmWooDA==\n"
+    }
+  },
+  "pages": {
+    "android": {
+      "version": "0.1.16",
+      "abi": 1,
+      "host_min": "0.1.16",
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.16/greenside-partee-0.1.16-page-android.zip",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DsIWaa2bhVe5Siud95nPyDzlTkDtwZCuN7QiSRjmGYQ4Mz8owTxfA2awraqtMypbPWH/7kknpXQLxta/6iQE6g4=\ntrusted comment: timestamp:1797117418\tfile:greenside-partee-0.1.16-page-android.zip\thashed\nTu38FHQCjUSVpN9J9APk2BcJ4bnkmH4EueVtr25Frafq/raGTnJZoPd8/fDHWrY10dzW51plF3+3AHqlFrxmBw==\n"
     }
   }
 }
