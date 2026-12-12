@@ -1,15 +1,31 @@
 {
-  "version": "0.1.14",
-  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: none (on-device)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json\n- Android and Windows together\n\nChanges since 0.1.13:\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat(app): run in hosted mode, the web build inside the app's WebView\n- refactor(core): build the engine's types for the web\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-12-12T21:19:05Z",
+  "version": "0.1.15",
+  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
+  "pub_date": "2026-12-12T23:02:04Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.14/skicut-0.1.14.apk",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjyAJa9JxJmlAk2TcV57HhGj6fLZNG4XLCg2YTGCnrj5PnXn1scHlzLrfkHRDp7ihnwlR/Lm/iNUbP0s5DcWPKQk=\ntrusted comment: timestamp:1797110345\tfile:skicut-0.1.14.apk\thashed\nm3opVveitSaSK2blF0op5z9cAwHizeZprRYulcpFATSt7kXcJX5fiHNc577/te7U3lyiueKSQEFommL6qSktCQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15.apk",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjwU4kSMOJY6FzDph9yhkVmxSs8uU5cGg2Bdr5CTGH9NOMFUeNNHO/3jsHRSsmzbT6S4J1PvPkGtc0NUgZVZX8ww=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15.apk\thashed\nDHBlOqdiX5gjiCypC5Giphfl0IZBVNDuGa38od2mUeqqkjR3eu3fpPUBrvU/ETzskY+SrE9vjoY8QBrBnVCBAw==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.14/skicut-0.1.14-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj38q9+aIjq+dqSaQNZs87edYMHmjPiPA1HXFBqSIs045xy7XlcQ5egnVVLA9Q55+kk7PZlO+qd8aQfJGY9FbDgM=\ntrusted comment: timestamp:1797110345\tfile:skicut-0.1.14-setup.zip\thashed\nTDRzz3tIZfdPSVib0C29as/w35obmEKG+wG/DbUtGTv3wx+vGUfp+QlMKL0gIsG1Cte8EOt77JVAkXduWlQ1Bg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjxhH7j2//zvd+DGus3uwFI9+hIgsxhwsitfbn80Bd/9JoA8rznUPWtareAO7B9LZvdK0FwTcvfXROJVua/cTqwQ=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15-setup.zip\thashed\n3+Mv6yFfaweKrBdYYrUD7gTRbhih6ZlHz2PW8EWZyuuQCsqbAqum7wm6qrDUwcwq63OJIfBFLt7szy6S1xr5DA==\n"
+    }
+  },
+  "pages": {
+    "android": {
+      "version": "0.1.15",
+      "abi": 1,
+      "host_min": "0.1.15",
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15-page-android.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj3iNmuValZpPxmBOo7yyDWa6CcQW83LiRl5YjHUD7H3JXCwn9gzDgMD0sgEt691aP43sevSjnLEDcNAj/qoOfwQ=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15-page-android.zip\thashed\nZSQmpxGNQMuiyGJi4cLJpBYl8tnuiGjXNUqxy1LKZn5JNB7IvELuQ4FxgSnAH2Wdg7KHzUyNxXKOG4rpv+6GBA==\n"
+    },
+    "windows": {
+      "version": "0.1.15",
+      "abi": 1,
+      "host_min": "0.1.15",
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Ajw+dPuR0W9GDSH73muVDh+8UXncmCjIS6OltJuSWVI7uc/TldVz6gy5FOzvFvslQA/90KiDd32o7vIkEi35EzQg=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15-page-windows.zip\thashed\nM+UlQOho7uuYPfSruqQzfD5IJedr1tVqmO66eRjhbWNHGOLUleEqg0Tc3EQkdZCosYmNhsJz51s2B892FKRmBQ==\n"
     }
   }
 }
