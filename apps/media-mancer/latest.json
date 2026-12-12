@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "Development build 0.1.13 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json (legacy latest.json written with it)\n\nCompiled against the local g3 libraries at their pushed main commits, including g3-auth 488d2cb and g3-native-plugins 46044d3 (Sign in with Google on iOS, Sign in with Apple on Android). The staging server has not adopted that g3-auth yet, so Sign in with Apple on Android reports that the server cannot do it yet.\n\nChanges since the previous development build:\n\n- docs(deployment): the platform's init service now owns the catalog folder\n- ci: turn off Dependabot version updates to save Actions minutes\n- ci: make CI manual-only to save Actions minutes\n- feat: years on title cards, a clearer watched button, bigger stars\n- docs: turn on catalog warming before the store submission\n- feat: let guests keep their ratings, and welcome new members\n\nBuilt from g3techhq/media-mancer@19e2d69d9a6451022b1bcbcf080898c2fd92e034",
-  "pub_date": "2026-12-05T09:18:06Z",
+  "version": "0.1.14",
+  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json\n\nChanges since 0.1.13:\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat: sign-in and open-app links in a hosted page\n- feat(auth): g3-auth's Sign in with Apple on Android tables and endpoints\n- feat: run in hosted mode, the web build inside the app's WebView\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
+  "pub_date": "2026-12-12T21:04:34Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.13/media-mancer-0.1.13.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSH8ugnLGr538kwG7QGePSORq0UYd1OGkbnw9HyN+ULdNQbBciVNsCOzNYwPcfv4lyZvENiljt53Il3samH3FBQI=\ntrusted comment: timestamp:1796462286\tfile:media-mancer-0.1.13.apk\thashed\nInM2uluGCRiRO3pKuk4uWGNA8DfzYVg1Xuj/o19SMSqPk9rlBVieI4vs4JSWOXYFcPyrZL4+qBQy0GkoThPtAg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.14/media-mancer-0.1.14.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSCjeHnndphQTjMyWDlhhMB6kdfAVVazBQ9T1SYAIJJ6ClrgXjeOsJIIGePfChKhjoJiNPgmVE2qOWqASSRTZZww=\ntrusted comment: timestamp:1797109474\tfile:media-mancer-0.1.14.apk\thashed\n5B7OJsfOlv+b9xJ2upokkZg8Qcuh9sjqTexCP31tMD6zEmUaMeeZFy3HDYsoD3bF0R29qlE3X24rS8TyejcyDA==\n"
     }
   }
 }
