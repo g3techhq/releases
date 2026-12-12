@@ -1,15 +1,15 @@
 {
-  "version": "0.1.13",
-  "notes": "Development build 0.1.13 for staging: debug-signed (Android built with --release; the debug build cannot bundle its FFmpeg libraries on this machine, where creating symlinks needs a privilege the build does not hold), for sideloading (Android and Windows). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: none (no backend)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID and Android package are now `net.g3tech.snowcut` (was `com.snowcut.app`). Android treats this as a different app: the APK installs beside an earlier development build rather than updating it in place, and the earlier build's on-device data and sign-in do not carry over.\n\nChanges since the previous release (37c2940):\n\n- chore: use net.g3tech.snowcut as the bundle ID and Android package (293abd2)\n- chore(release): skicut 0.1.13 (4232b99)\n\nThe attached build-info JSON records the compiled profile and source commit.",
-  "pub_date": "2026-12-04T09:25:29Z",
+  "version": "0.1.14",
+  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: none (on-device)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/skicut/development.json\n- Android and Windows together\n\nChanges since 0.1.13:\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat(app): run in hosted mode, the web build inside the app's WebView\n- refactor(core): build the engine's types for the web\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
+  "pub_date": "2026-12-12T21:19:05Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.13/skicut-0.1.13.apk",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj1GUP97mV00JBudiQIl8q7kVkkW+MIQRotjP+CaHznkn38SqhLI6HQg3F2q4UtViEDnArIDF7jrN9qCDlMy1wQk=\ntrusted comment: timestamp:1796376329\tfile:skicut-0.1.13.apk\thashed\n/ipaMF36qsPSlnsqfbUL6GJ0ITVvhwjbOFUKSUKOaEQcWkZBiaZvcJ7xswt327kP/bSjfJzJMwzbfsoA38IICw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.14/skicut-0.1.14.apk",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjyAJa9JxJmlAk2TcV57HhGj6fLZNG4XLCg2YTGCnrj5PnXn1scHlzLrfkHRDp7ihnwlR/Lm/iNUbP0s5DcWPKQk=\ntrusted comment: timestamp:1797110345\tfile:skicut-0.1.14.apk\thashed\nm3opVveitSaSK2blF0op5z9cAwHizeZprRYulcpFATSt7kXcJX5fiHNc577/te7U3lyiueKSQEFommL6qSktCQ==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.13/skicut-0.1.13-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj+GBly8mlsYrm1nfg2ozzuTtyv9VeJway74ypPvnNjoqKKhImSLyEXqIHgl7H6ORCvvIokurmXP5jPkjIinFZgw=\ntrusted comment: timestamp:1796376329\tfile:skicut-0.1.13-setup.zip\thashed\nxAT4cQlIvnFFx4zSKKDaTsE+2SLI7JR9yQjW0N6fRutNq/u2h+Txy5ppLSGQfdQENzWnHY/vIQe9oISuZnayBw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.14/skicut-0.1.14-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj38q9+aIjq+dqSaQNZs87edYMHmjPiPA1HXFBqSIs045xy7XlcQ5egnVVLA9Q55+kk7PZlO+qd8aQfJGY9FbDgM=\ntrusted comment: timestamp:1797110345\tfile:skicut-0.1.14-setup.zip\thashed\nTDRzz3tIZfdPSVib0C29as/w35obmEKG+wG/DbUtGTv3wx+vGUfp+QlMKL0gIsG1Cte8EOt77JVAkXduWlQ1Bg==\n"
     }
   }
 }
