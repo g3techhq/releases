@@ -1,11 +1,11 @@
 {
-  "version": "0.1.14",
-  "notes": "Development build 0.1.14 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/greenside-partee/development.json (legacy latest.json written with it)\n\nCompiled against the local g3 libraries at their pushed main commits, including g3-auth 488d2cb and g3-native-plugins 46044d3 (Sign in with Google on iOS, Sign in with Apple on Android). The staging server has not adopted that g3-auth yet, so Sign in with Apple on Android reports that the server cannot do it yet.\n\nChanges since the previous development build:\n\n- ci: turn off Dependabot version updates to save Actions minutes\n- ci: make CI manual-only to save Actions minutes\n\nBuilt from g3techhq/greenside-partee@389134171e5f8fc87c971df2d2e7832eab49aec5",
-  "pub_date": "2026-12-05T09:19:36Z",
+  "version": "0.1.15",
+  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/greenside-partee/development.json\n\nChanges since 0.1.14:\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat(auth): g3-auth's Sign in with Apple on Android tables and endpoints\n- feat: run in hosted mode, the web build inside the app's WebView\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
+  "pub_date": "2026-12-12T21:00:17Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.14/greenside-partee-0.1.14.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DgFooZ1vm2v3fA0St5BjjqL9AVMBXdaCl2+M/ZG16avPnh5udBqV9pZu850mHisHpF4gXSs3Bk4MgzumH+pFXgU=\ntrusted comment: timestamp:1796462376\tfile:greenside-partee-0.1.14.apk\thashed\nwyicEI/G0NyjSzC7K6SfpPEeawzfBNt7esY1JeUoy2TTP3C1q1s5h/h2HBdtFh/Kd7sE2KI+0/KR850AIUjwDQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.15/greenside-partee-0.1.15.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DpjxPnXI5W4S/H46V6x1Wz0flB/PoVJiPnn3B8iBBLugnxlgFjvV49PA79wT0Pz6wWeVRoYPnjogoU0LSC8C+AQ=\ntrusted comment: timestamp:1797109217\tfile:greenside-partee-0.1.15.apk\thashed\nPzW1JY+LmPHm/zMzhEPuCOG9p4Jmv68ZBDAdFJ7p0Nx6gbFtpZLIYahZCygFJlghdON3aKXtyeY7byQamws+CA==\n"
     }
   }
 }
