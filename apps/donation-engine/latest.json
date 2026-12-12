@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "Development build 0.1.12 for staging: debug-signed, for sideloading (Android). Not a store build (no Play Console, App Store, TestFlight or beta channel).\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json (and the legacy latest.json)\n\nIdentifier change: the bundle ID and Android package are now `net.g3tech.donationengine` (was `com.g3tech.donationengine`). Android treats this as a different app: the APK installs beside an earlier development build rather than updating it in place, and the earlier build's on-device data and sign-in do not carry over.\n\nChanges since the previous release (538fae2):\n\n- chore: use net.g3tech.donationengine as the bundle ID (58382a1)\n- chore(release): donation-engine 0.1.12 (f908242)\n\nThe attached build-info JSON records the compiled profile and source commit.",
-  "pub_date": "2026-12-04T09:16:52Z",
+  "version": "0.1.13",
+  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json\n\nChanges since 0.1.12:\n- chore(deps): lock the fork and g3 crates with hosted mode (ci/portable.Cargo.lock)\n- feat(auth): g3-auth's Sign in with Apple on Android tables and endpoints\n- feat: hosted mode\n- ci: turn off Dependabot version updates to save Actions minutes\n- ci: make CI manual-only to save Actions minutes\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
+  "pub_date": "2026-12-12T21:17:41Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.12/donation-engine-0.1.12.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2s9LR077K6AcaGRKvJYZaK+DOggHs14YHwrAd/DdeXvkqOzSD0wAb2QweakSf5oNE/MAoZ5l8VbHJ06TK2qrJQo=\ntrusted comment: timestamp:1796375812\tfile:donation-engine-0.1.12.apk\thashed\nwD/Kx3hS4acfu77OTGGgh5uQu4ymqjhjLRxB+43IIlEpa5idCosfLngFe8SqCjEb7Ibe2yxHbPQ0UiJ8ZzPCAw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.13/donation-engine-0.1.13.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2mmYxbXED7wHIoWacYRHg77R2Qf87kv2G3I2YGClfu/zRlQw70UWWoBmsAawyJm47hMo48+x50CqBGtIp6OvDQc=\ntrusted comment: timestamp:1797110261\tfile:donation-engine-0.1.13.apk\thashed\nKjdsZ9DeohCyJqqXyASUX9r5TMie44AkmhUWiQKxs0L/NGGUqWASVV+mVr8SwN9nlvjhipb4iXUukiSIkI8QAg==\n"
     }
   }
 }
