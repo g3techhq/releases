@@ -190,6 +190,21 @@ The "must be newer" check reads that URL. `--prerelease` is refused with
 `--manifest asset`: GitHub's latest release is never a pre-release, so the URL
 would not serve it.
 
+### Over-the-air pages (hosted apps)
+
+A hosted app (the web build in the WebView beside a native host) also takes
+its page over the air. `--page <target>=<zip>` (`android`, `ios`, `windows`,
+`darwin`, `linux`) adds a page to the release. The zip comes from
+`scripts/page-archive.mjs <web-hosted/public> <out.zip>`. It is signed like
+the files and listed under `pages` with `--page-abi`
+(`scripts/page-abi.mjs <crate>` reads it from the dioxus-hosted the app builds
+with) and `host_min`. In a full release `host_min` is the release's version.
+`--page-only` publishes pages alone (tag `<app>-page-v<version>`, or
+`page-v<version>` with `--manifest asset`) for the hosts of the current
+release, leaving `version` and `platforms` as they are. Every later release
+must be newer than the newest page. g3-native-plugins' updater installs a
+page that fits; see its README.
+
 ## Announcing a store release
 
 Once a store has the version live, run **Announce a store release** from the

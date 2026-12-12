@@ -10,6 +10,7 @@ import {
   displayName,
   keyMatches,
   latestAssetUrl,
+  nextManifest,
   parseArgs,
   planRelease,
   newerRelease,
@@ -327,4 +328,47 @@ test("production verifies APKs while an independent latest asset release allows 
   for (const plan of [tawny, planRelease(parseArgs(args("--prerelease"))), planRelease(parseArgs(args("--channel", "beta")))]) {
     verifyReleaseApks(plan, () => assert.fail("Development APK sent through production certificate verification"));
   }
+});
+test("a full release lists its page for hosts of its own version", () => {
+  const plan = planRelease(
+    parseArgs(args("--page", "android=dist/ad-sentinel-1.2.0-page-android.zip", "--page-abi", "1")),
+  );
+  const existing = {
+    version: "1.1.0",
+    platforms: { android: { url: "old", signature: SIGNATURE } },
+    pages: { windows: { version: "1.1.0", abi: 1, host_min: "1.1.0", url: "w", signature: SIGNATURE } },
+  };
+  const signatures = { "AdSentinel_1.2.0.apk": SIGNATURE, "ad-sentinel-1.2.0-page-android.zip": SIGNATURE };
+  const manifest = nextManifest(plan, signatures, "2026-12-12T00:00:00Z", existing);
+  assert.equal(manifest.version, "1.2.0");
+  assert.deepEqual(manifest.pages.android, {
+    version: "1.2.0",
+    abi: 1,
+    host_min: "1.2.0",
+    url: `${BASE}/ad-sentinel-1.2.0-page-android.zip`,
+    signature: SIGNATURE,
+  });
+  assert.equal(manifest.pages.windows.version, "1.1.0");
+  assert.throws(() => planRelease(parseArgs(args("--page", "android=p.zip"))), /--page-abi/);
+  assert.throws(() => planRelease(parseArgs(args("--page", "phone=p.zip", "--page-abi", "1"))), /android, ios/);
+});
+
+test("a page alone keeps the app's builds and goes to the current release's hosts", () => {
+  const options = parseArgs([
+    "--app", "ad-sentinel", "--version", "1.2.1", "--key", "k",
+    "--page", "android=dist/page.zip", "--page-abi", "1", "--page-only", "--prerelease",
+  ]);
+  const plan = planRelease(options);
+  assert.equal(plan.tag, "ad-sentinel-page-v1.2.1");
+  const existing = { version: "1.2.0", pub_date: "x", platforms: { android: { url: "apk", signature: SIGNATURE } } };
+  const manifest = nextManifest(plan, { "page.zip": SIGNATURE }, "now", existing);
+  assert.equal(manifest.version, "1.2.0");
+  assert.deepEqual(manifest.platforms, existing.platforms);
+  assert.equal(manifest.pages.android.version, "1.2.1");
+  assert.equal(manifest.pages.android.host_min, "1.2.0");
+  assert.throws(() => nextManifest(plan, {}, "now", undefined), /current release/);
+  // The next release, of either kind, must be newer than the page.
+  assert.throws(() => checkNewer("1.2.1", manifest), /current android page/);
+  checkNewer("1.2.2", manifest);
+  assert.throws(() => planRelease(parseArgs([...args(), "--page", "android=p.zip", "--page-abi", "1", "--page-only"])), /no --file/);
 });

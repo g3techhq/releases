@@ -4,7 +4,8 @@
 //     --file <platform>=<path> [--file ...] [--attach <path> ...] [--notes <text or @file>] \
 //     [--source <repo@sha>] [--public-key <file or text>] [--name <App name>] \
 //     [--repo <owner/name>] [--manifest commit|asset] [--tag <tag>] \
-//     [--channel development|beta|production] [--prerelease] [--dry-run]
+//     [--channel development|beta|production] [--prerelease] [--dry-run] \
+//     [--page <target>=<page.zip> ... --page-abi <n> [--page-host-min <x.y.z>] [--page-only]]
 //
 // It signs each file with the app's key, creates the release `<app>-v<version>`
 // of g3techhq/releases (or `--repo`) with `gh` as a draft, uploads the files,
@@ -18,6 +19,19 @@
 // marked latest, so `https://github.com/<repo>/releases/latest/download/latest.json`
 // serves it. The tag is then `v<version>`. This is for an app whose own
 // source repository is public.
+//
+// `--page` adds a hosted app's over-the-air page for a platform's host
+// (`android`, `ios`, `windows`, `darwin`, `linux`): its web build, zipped by
+// page-archive.mjs and signed like the files, under `pages` in the manifest.
+// A host installs it without asking when it was built for the same page-host
+// protocol (`--page-abi`, dioxus-hosted's `pages::ABI`), the host's version is
+// at least `--page-host-min`, and it is newer than the page the host serves.
+// With a full release the host minimum defaults to the release's own version:
+// its page reaches no older host, whose native side may lack what it calls.
+// `--page-only` publishes a page alone (release `<app>-page-v<version>`) for
+// the hosts of the current release (the minimum defaults to its version),
+// keeping the app's builds as they are: for a change to the page only, with
+// no new host function, host route, plugin or native dependency.
 //
 // Run it from a clean checkout of this repository on main (not needed with
 // `--manifest asset`). `--dry-run` signs into a temporary folder and prints
@@ -51,7 +65,8 @@ export const USAGE =
   "Usage: node scripts/publish-local.mjs --app <app> --version <x.y.z> --key <path to <app>-updater.key> " +
   "--file <platform>=<path> [--file ...] [--attach <path> ...] [--notes <text or @file>] " +
   "[--source <repo@sha>] [--public-key <file|text>] [--name <App name>] " +
-  "[--repo <owner/name>] [--manifest commit|asset] [--tag <tag>] [--channel development|beta|production] [--prerelease] [--dry-run]";
+  "[--repo <owner/name>] [--manifest commit|asset] [--tag <tag>] [--channel development|beta|production] [--prerelease] [--dry-run] " +
+  "[--page <target>=<page.zip> ... --page-abi <n> [--page-host-min <x.y.z>] [--page-only]]";
 export const MANIFEST_ASSET = `${CHANNEL}.json`;
 const MANIFEST_MODES = new Set(["commit", "asset"]);
 const REPO_NAME = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
@@ -75,13 +90,16 @@ const VALUE_OPTIONS = new Set([
   "manifest",
   "tag",
   "channel",
+  "page-abi",
+  "page-host-min",
 ]);
-const LIST_OPTIONS = new Set(["file", "attach"]);
-const FLAGS = new Set(["prerelease", "dry-run", "help"]);
+const LIST_OPTIONS = new Set(["file", "attach", "page"]);
+const FLAGS = new Set(["prerelease", "dry-run", "help", "page-only"]);
+const PAGE_TARGET = /^(android|ios|windows|darwin|linux)$/;
 
 /** The command line as options. Throws on anything it does not know. */
 export function parseArgs(argv) {
-  const options = { files: [], attach: [], prerelease: false, dryRun: false, help: false };
+  const options = { files: [], attach: [], pages: [], prerelease: false, dryRun: false, help: false, pageOnly: false };
   for (let index = 0; index < argv.length; index += 1) {
     const argument = argv[index];
     if (!argument.startsWith("--")) throw new Error(`Unexpected argument ${argument}`);
@@ -95,6 +113,7 @@ export function parseArgs(argv) {
     if (FLAGS.has(name)) {
       if (value !== undefined) throw new Error(`--${name} takes no value`);
       if (name === "dry-run") options.dryRun = true;
+      else if (name === "page-only") options.pageOnly = true;
       else options[name] = true;
       continue;
     }
@@ -112,6 +131,12 @@ export function parseArgs(argv) {
         throw new Error(`--file expects <platform>=<path>, got ${value}`);
       }
       options.files.push({ platform: value.slice(0, split), path: value.slice(split + 1) });
+    } else if (name === "page") {
+      const split = value.indexOf("=");
+      if (split < 1 || split === value.length - 1) {
+        throw new Error(`--page expects <target>=<path>, got ${value}`);
+      }
+      options.pages.push({ target: value.slice(0, split), path: value.slice(split + 1) });
     } else if (name === "attach") {
       options.attach.push(value);
     } else {
@@ -175,8 +200,10 @@ export function displayName(app) {
 }
 
 /** The tag: `<app>-v<version>` in the shared repository, `v<version>` in an app's own. */
-export const releaseTag = (app, version, manifest = "commit") =>
-  manifest === "asset" ? `v${version}` : `${app}-v${version}`;
+export const releaseTag = (app, version, manifest = "commit", pageOnly = false) => {
+  const page = pageOnly ? "page-" : "";
+  return manifest === "asset" ? `${page}v${version}` : `${app}-${page}v${version}`;
+};
 
 /** Where GitHub serves a release's assets, which latest.json points at. */
 export const downloadBase = (repo, tag) => `https://github.com/${repo}/releases/download/${tag}`;
@@ -204,7 +231,22 @@ export function planRelease(options, notesText) {
   }
   const version = options.version.replace(/^v/, "");
   if (!parseSemver(version)) throw new Error(`--version is not semver: ${options.version}`);
-  if (options.files.length === 0) throw new Error("Pass at least one --file <platform>=<path>");
+  if (options.pageOnly) {
+    if (options.files.length > 0) throw new Error("--page-only publishes pages alone: no --file");
+    if (options.pages.length === 0) throw new Error("--page-only needs at least one --page");
+  } else if (options.files.length === 0) {
+    throw new Error("Pass at least one --file <platform>=<path>");
+  }
+  let pageAbi;
+  if (options.pages.length > 0) {
+    pageAbi = Number(options["page-abi"]);
+    if (!Number.isInteger(pageAbi) || pageAbi < 1) throw new Error("--page needs --page-abi <n>, the host's pages::ABI");
+  } else if (options["page-abi"] !== undefined || options["page-host-min"] !== undefined) {
+    throw new Error("--page-abi and --page-host-min go with --page");
+  }
+  if (options["page-host-min"] !== undefined && !parseSemver(options["page-host-min"])) {
+    throw new Error(`--page-host-min is not semver: ${options["page-host-min"]}`);
+  }
   if (options.source !== undefined && !SOURCE.test(options.source)) {
     throw new Error(`--source expects <repo>@<commit sha>, got ${options.source}`);
   }
@@ -250,18 +292,25 @@ export function planRelease(options, notesText) {
     return { platform, path, name: asset(path) };
   });
   const attach = options.attach.map((path) => ({ path, name: asset(path) }));
+  const targets = new Set();
+  const pages = options.pages.map(({ target, path }) => {
+    if (!PAGE_TARGET.test(target)) throw new Error(`--page ${target}: use android, ios, windows, darwin or linux`);
+    if (targets.has(target)) throw new Error(`--page ${target} is given twice`);
+    targets.add(target);
+    return { target, path, name: asset(path) };
+  });
   if (manifest === "asset" && names.has(MANIFEST_ASSET)) {
     throw new Error(`${MANIFEST_ASSET} is made here with --manifest asset`);
   }
   const app = options.app;
-  const tag = options.tag ?? releaseTag(app, version, manifest);
+  const tag = options.tag ?? releaseTag(app, version, manifest, options.pageOnly);
   // The tag goes on the commit the release was built from when it is in the
   // same repository; otherwise on main.
   const [sourceRepo, sourceSha] = options.source?.split("@") ?? [];
   const target = sourceRepo?.toLowerCase() === repo.toLowerCase() ? sourceSha : "main";
   const notes = notesText?.trim() || undefined;
   const pageNotes = [
-    notes ?? `${app} ${version}`,
+    notes ?? (options.pageOnly ? `${app} ${version}: page update` : `${app} ${version}`),
     options.source && `Built from ${options.source}.`,
   ]
     .filter(Boolean)
@@ -273,7 +322,7 @@ export function planRelease(options, notesText) {
     repo,
     manifest,
     target,
-    title: `${options.name ?? displayName(app)} ${version}`,
+    title: `${options.name ?? displayName(app)} ${version}${options.pageOnly ? " (page)" : ""}`,
     baseUrl: downloadBase(repo, tag),
     channel,
     manifestPath,
@@ -282,9 +331,13 @@ export function planRelease(options, notesText) {
       manifest === "asset"
         ? latestAssetUrl(repo)
         : `https://raw.githubusercontent.com/${REPO}/main/${manifestPath}`,
-    commitMessage: `release(${app}): ${version} on ${channel}`,
+    commitMessage: `release(${app}): ${version}${options.pageOnly ? " page" : ""} on ${channel}`,
     files,
     attach,
+    pages,
+    pageAbi,
+    pageHostMin: options["page-host-min"],
+    pageOnly: options.pageOnly,
     notes,
     pageNotes,
     prerelease: manifest === "asset" ? options.prerelease : channel !== "production",
@@ -302,6 +355,46 @@ export function checkNewer(version, current) {
   if (current && compareSemver(version, current.version) <= 0) {
     throw new Error(`${version} is not newer than ${current.version}, the current update feed`);
   }
+  for (const [target, page] of Object.entries(current?.pages ?? {})) {
+    if (compareSemver(version, page.version) <= 0) {
+      throw new Error(`${version} is not newer than ${page.version}, the current ${target} page`);
+    }
+  }
+}
+
+/**
+ * The manifest's `pages` after this release: the existing ones, with each
+ * page published here replacing its target's. `hostMin` is the oldest app
+ * version whose host may take them.
+ */
+export function releasePages(plan, signatures, existing, hostMin) {
+  if (plan.pages.length === 0) return existing?.pages;
+  const pages = { ...(existing?.pages ?? {}) };
+  for (const { target, name } of plan.pages) {
+    pages[target] = {
+      version: plan.version,
+      abi: plan.pageAbi,
+      host_min: hostMin,
+      url: `${plan.baseUrl}/${encodeURIComponent(name)}`,
+      signature: signatures[name],
+    };
+  }
+  return pages;
+}
+
+/** The whole manifest after this release: a full one, or the current one with new pages. */
+export function nextManifest(plan, signatures, pubDate, existing) {
+  if (plan.pageOnly) {
+    if (!existing) throw new Error("--page-only needs a current release whose hosts take the page");
+    const hostMin = plan.pageHostMin ?? existing.version;
+    if (compareSemver(hostMin, existing.version) > 0) {
+      throw new Error(`--page-host-min ${hostMin} is newer than the current release ${existing.version}: no host could take it`);
+    }
+    return { ...existing, pages: releasePages(plan, signatures, existing, hostMin) };
+  }
+  const manifest = releaseManifest(plan, signatures, pubDate, existing);
+  const pages = releasePages(plan, signatures, existing, plan.pageHostMin ?? plan.version);
+  return pages ? { ...manifest, pages } : manifest;
 }
 
 /** latest.json for the release, from the files' signatures. */
@@ -467,7 +560,7 @@ async function main(argv) {
     ? readFileSync(options.notes.slice(1), "utf8")
     : options.notes;
   const plan = planRelease(options, notesText);
-  for (const { path } of [...plan.files, ...plan.attach]) {
+  for (const { path } of [...plan.files, ...plan.pages, ...plan.attach]) {
     if (!existsSync(path) || !statSync(path).isFile()) throw new Error(`No file ${path}`);
   }
   verifyReleaseApks(plan);
@@ -494,7 +587,7 @@ async function main(argv) {
   try {
     const signatures = {};
     const uploads = [];
-    for (const file of plan.files) {
+    for (const file of [...plan.files, ...plan.pages]) {
       const digest = await prehash(file.path);
       const text = signatureText(key, digest, file.name);
       if (!verifySignatureText(publicKeyText(key), digest, text)) {
@@ -514,7 +607,7 @@ async function main(argv) {
 `,
     );
     const pubDate = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
-    const manifest = releaseManifest(plan, signatures, pubDate, current);
+    const manifest = nextManifest(plan, signatures, pubDate, current);
     const manifestText = `${JSON.stringify(manifest, null, 2)}
 `;
     if (asset) {
@@ -594,7 +687,8 @@ The draft ${plan.tag} was created but not published` +
       writeFileSync(join(root, manifestPath), manifestText);
     }
     pushManifest(root, plan);
-    console.log(`Pushed ${plan.manifestPath}: ${Object.keys(manifest.platforms).join(", ")}`);
+    const pageTargets = plan.pages.map(({ target }) => `${target} page`);
+    console.log(`Pushed ${plan.manifestPath}: ${[...(plan.pageOnly ? [] : Object.keys(manifest.platforms)), ...pageTargets].join(", ")}`);
   } finally {
     rmSync(work, { recursive: true, force: true });
   }
