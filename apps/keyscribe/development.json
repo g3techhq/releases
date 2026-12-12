@@ -1,15 +1,31 @@
 {
-  "version": "0.1.0",
-  "notes": "First development build of Keyscribe, for sideloading. Not a store build.\n\nKeyscribe reads sheet music from PDFs and photos and plays it back, follows you as you play, and turns piano recordings into scores, all on the device.\n\n- Android: `keyscribe-0.1.0.apk` (64-bit phones and tablets). `keyscribe-0.1.0-armv7.apk` is the same build for 32-bit tablets.\n- Windows: `Keyscribe_0.1.0_x64-setup.exe` installs for the current user; updates come through the app.\n\nDebug-signed. No accounts yet: everything works without one.",
-  "pub_date": "2026-12-07T05:35:08Z",
+  "version": "0.1.1",
+  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
+  "pub_date": "2026-12-12T23:37:41Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.0/keyscribe-0.1.0.apk",
-      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj1CEiuzB/gqcameVJPaXxcvczGlVWIY2QsBZXVFzV13tTQ6Df1mXHJXcAC8IzgJo/QTyJV/SeBqq2ETqBEcvpQc=\ntrusted comment: timestamp:1796621708\tfile:keyscribe-0.1.0.apk\thashed\nDYz88QZxJkCbBiRCLfv3Bzl7bDS1JEtIt3WYNjuw2ysQu5AEpDbnctSlreJOT8RxMjjixpLpBBjTSZ3CbkF6BA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1.apk",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj9io9HPxzcqGvlwGPz8Tzmu3qMikdBAxmFg4vsYQHjR76u3J2TBzF9fVDsvC/AfPDNPMj8VmWluQOVz6h9vPUgU=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1.apk\thashed\ncYiIc0Dio9hLKNyYiVg9WbDgkwx8IINVRZVI9A1rZjnTjyoefJfWumB7Y/JOCygXv/e7BCs/wv8efMBw9kkhAQ==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.0/Keyscribe_0.1.0_x64-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj/NZVhreXIYgW6+5KPUJdTtxE8y3EOIDbVhPxpWXB/U+mDt7SfmTSaZ6f53PTNTPViz4rg8pECRVY0svs7xFmwM=\ntrusted comment: timestamp:1796621708\tfile:Keyscribe_0.1.0_x64-setup.zip\thashed\naLiQuNsCpaTvBuv4scnV1lEIDwFDLLjs3ZWohmZut3+xWnRksMHXonHsdQFL9V7m1roemivhWinFuSngTYSfBQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj7SUThoDfzVvlfmD7yA+mbrnulAtGZbYQ3j8Xb6q3Fq+zySi6GkjcaIk5lL3ZfX69RHXem6JGbS9uBwl/xdUnQ8=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1-setup.zip\thashed\nFlvTc/FQ8rJnvEJefMwMQCZjAO7S/oHUFAA5Vie+9UUCq4/4JjZPW+4KOD5c4V0euqj9pWicbd2c3LyGu6JgBA==\n"
+    }
+  },
+  "pages": {
+    "android": {
+      "version": "0.1.1",
+      "abi": 1,
+      "host_min": "0.1.1",
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1-page-android.zip",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj0S26qsEIIHqwXMocKws7fSHUNld/efin47aw/b5mERR/kSv+3IWMylAH1/ag1VBhMx+5AkA+vZmr4fYvCvT/QA=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1-page-android.zip\thashed\nNggymXL8pfeMBnieeA2uG4Ghj0t5zVjLpqS4lX40UiKOUH9f6uyJF4uY72HRfs8f3eFAlxLQ4TnVvVsEqnnBAw==\n"
+    },
+    "windows": {
+      "version": "0.1.1",
+      "abi": 1,
+      "host_min": "0.1.1",
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcjxsX6ygGrV5VskjOqyIq5cWUxLWAfDnDaEV50p1sHK1BJPcBPnUynzc4gmm/ihBYM3kSCzA8dvYuHYEfnxOmJA0=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1-page-windows.zip\thashed\n4yihSZ3Hjekfee9TTAF2UeH+utQ46t9JC474MRBx4ycxQpOuoZjxlJYHiJMMSE9GK+TtAEB3Oax8nwMd2e/TBg==\n"
     }
   }
 }
