@@ -1,11 +1,20 @@
 {
-  "version": "0.1.14",
-  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/media-mancer/development.json\n\nChanges since 0.1.13:\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat: sign-in and open-app links in a hosted page\n- feat(auth): g3-auth's Sign in with Apple on Android tables and endpoints\n- feat: run in hosted mode, the web build inside the app's WebView\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-12-12T21:04:34Z",
+  "version": "0.1.15",
+  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
+  "pub_date": "2026-12-12T22:57:55Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.14/media-mancer-0.1.14.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSCjeHnndphQTjMyWDlhhMB6kdfAVVazBQ9T1SYAIJJ6ClrgXjeOsJIIGePfChKhjoJiNPgmVE2qOWqASSRTZZww=\ntrusted comment: timestamp:1797109474\tfile:media-mancer-0.1.14.apk\thashed\n5B7OJsfOlv+b9xJ2upokkZg8Qcuh9sjqTexCP31tMD6zEmUaMeeZFy3HDYsoD3bF0R29qlE3X24rS8TyejcyDA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.15/media-mancer-0.1.15.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSPYedwhu4nbToWYLggPKfYiY0VQXn296pJnnh+fw7CWTLV5AjvYhSSUKNLTgqvt+loy1RUOCy/fffb14HWCBrgE=\ntrusted comment: timestamp:1797116275\tfile:media-mancer-0.1.15.apk\thashed\nojIfqpGsqfZ1Y+1xXuuKCXYhXUf1Cy+3EhK4TwecuS5SjSXs2G/cykZz9TGWY5qUgLTqPaLy61P3/BSbUz2mBA==\n"
+    }
+  },
+  "pages": {
+    "android": {
+      "version": "0.1.15",
+      "abi": 1,
+      "host_min": "0.1.15",
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.15/media-mancer-0.1.15-page-android.zip",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSMcPWWMdnLuJpVhf0haBPYmm/lgCou3UH6IcdZ0++KPXnZ3VMnV5OqRnCyWwiyHKmp3rY8ajolYTRVDX3nbEtw4=\ntrusted comment: timestamp:1797116275\tfile:media-mancer-0.1.15-page-android.zip\thashed\n/mTVEtJOpYzFnKERwh2Qqv3QyaFNfnLY2rZbfrKhGrhZsFmh+LDA7VLOBjY3v3dePxVJV9UennFlAHTazoTRDg==\n"
     }
   }
 }
