@@ -1,11 +1,11 @@
 {
-  "version": "0.1.16",
-  "notes": "Debug-signed development build for sideloading on Android. Not a store release.\n\n- Environment: staging, channel development, distribution direct_android\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Built from a clean clone of main with the committed lockfile\n\nChanges since 0.1.15:\n- feat(mobile): render the board and backdrop with WebGL2\n- docs: record WebGL2 vs Canvas 2D performance on the shipping build\n- Lockfile: g3 libraries moved to their current main (g3-ui 8856032, g3-auth 488d2cb, g3-native-plugins 46044d3, g3-brand 4b2697c)",
-  "pub_date": "2026-12-08T09:49:03Z",
+  "version": "0.1.17",
+  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/swift-circuits/development.json\n\nChanges since 0.1.16:\n- chore(deps): lock g3-native-plugins with public plugin constructors\n- refactor(store): the host holds a plain store handle\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat: run in hosted mode, the web build inside the app's WebView\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
+  "pub_date": "2026-12-12T21:04:09Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.16/swift-circuits-0.1.16.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym34XvNf+yJkANQTqK/31LFiMZaGnqMSdYxJxvmeH/d8J0SFMdw14SDdbaXZepE+g4bLzr6R+CLGpOyDi24tXrw0=\ntrusted comment: timestamp:1796723343\tfile:swift-circuits-0.1.16.apk\thashed\nGUtU1sHGjjdC050vKq48m/S3KIbvtZxD3BMRg19Q13Wx8V9ankyUMsh20PZ48eaKejFgXOgb+V2SDye4YvzZCg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.17/swift-circuits-0.1.17.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbymwyWOvoL/U/Ar0OFvYTIQ73LUn5Kh3qgULfx16c0pRqJyoGg91cjCCaD4+wSkKTks4GqsKLuuxCyNl+i7CwKdgQ=\ntrusted comment: timestamp:1797109449\tfile:swift-circuits-0.1.17.apk\thashed\nRkAtaLgzFJ+lppXcFBPFLyzAxOBAQkHAdclOvWCORwhxuZixIAnTtF5Owq+gFx5pMSxEST6qv4W3K7MieGPfCg==\n"
     }
   }
 }
