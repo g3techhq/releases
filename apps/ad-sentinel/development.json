@@ -1,11 +1,20 @@
 {
-  "version": "0.1.14",
-  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: none (on-device)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/ad-sentinel/development.json\n\nChanges since 0.1.13:\n- chore(deps): lock the fork and g3 crates with hosted mode\n- feat(app): hosted mode\n- refactor: plain-data device types in core, remote's sockets native-only\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.\n- Also attached: the Google TV overlay app (sideload it by hand; it does not update itself).",
-  "pub_date": "2026-12-12T21:08:52Z",
+  "version": "0.1.15",
+  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
+  "pub_date": "2026-12-12T23:13:18Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.14/ad-sentinel-0.1.14.apk",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zcbthQcUlVg18aXfeydA/BhBLadErkQ3V+uIL9V/yfk1Z24XUvjPxwYsCmsf90osYFbd88LT2ufNrUExnqyUEQ4=\ntrusted comment: timestamp:1797109732\tfile:ad-sentinel-0.1.14.apk\thashed\nRdtk22Ynatqi0s5RCOBTYpwLXbwHr/ebqB1DeBF13yh0IipbsXyDge6oUz5bojh6mBa3tzquNVjziKfxGfv4Cg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.15/ad-sentinel-0.1.15.apk",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zT9UonCOY3AbIVCiUG/sjwLqe9nC3VgMngAvV66a/Df1USv9Q8G0zKi/fSTACegJLG1VYaV41Q6XHgBlt/GzvQo=\ntrusted comment: timestamp:1797117198\tfile:ad-sentinel-0.1.15.apk\thashed\nc96AT/xBpF6HDGJ4X5MikVbkkSPCr7EQRgj7ej409CtK/WXIm9gNWpCBDjBaC2VqmmaHFJH+JFaybezo5VsxBw==\n"
+    }
+  },
+  "pages": {
+    "android": {
+      "version": "0.1.15",
+      "abi": 1,
+      "host_min": "0.1.15",
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.15/ad-sentinel-0.1.15-page-android.zip",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zcZLGdYSQbxOIfgi0lbBmeC5tvopW51UW+vxmNxEK+Or9k/SBCv1BTg00zcex8ndktdv8a49qw3U5jbcbACYVwc=\ntrusted comment: timestamp:1797117198\tfile:ad-sentinel-0.1.15-page-android.zip\thashed\nqkaBoXtr+rZn5W5WaTsLxFjXxRzg9QqD6WJfdH9XWergdyqMzogt8KjJSqa6tZDeatEvigeE2q8KYb+H7awODQ==\n"
     }
   }
 }
