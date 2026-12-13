@@ -1,20 +1,21 @@
 {
-  "version": "0.1.16",
-  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
-  "pub_date": "2026-12-12T22:46:35Z",
+  "version": "0.1.17",
+  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build.\n\n- Backend: none\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last release:\n\n- feat(updater): store builds take page updates over the air\n- Built against g3-native-plugins e22ec0e (page updates for store builds).",
+  "pub_date": "2026-12-13T09:56:47Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.16/tally-0.1.16-setup.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8IxnVEavrpcnjFJ9MkF/UXjNOtrt8Ja3peHdTmjsdY2KiH7Drm9mqW6AUxo2GTV+TL2L3UaDzs6xi6TMPZC3hGwA=\ntrusted comment: timestamp:1797115595\tfile:tally-0.1.16-setup.zip\thashed\nSy56507sNORyCNXd/FMG4ahBFq4uwzumVci/aYTFeCpmBEZWD6GVcV7E2U4zr2bDSGJWsdtK7glNU+0l4F+zAw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.17/tally-0.1.17-setup.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8IyyPZovLMap8k+oFLuFnT/jd0irYxB05Au+XQvxcOjvoILFB3tAQIPoyPguoXDiHoAppVi8OpFc4/nQaJJ7MoA0=\ntrusted comment: timestamp:1797155807\tfile:tally-0.1.17-setup.zip\thashed\nmNCTFCs1/PuPGo7lyF/q6oUOtnJlL3gH6fRn9+Ksfc4lLkt4Tes/WL/vHKaEurSJPXsymTYWRuJTE7vetuMtAA==\n"
     }
   },
   "pages": {
     "windows": {
-      "version": "0.1.16",
+      "version": "0.1.17",
       "abi": 1,
-      "host_min": "0.1.16",
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.16/tally-0.1.16-page-windows.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I2yPzDGkaztrB8aKEbmA1plimKQ3Fccp1KvHFtAc82nVWJeO+uJy2505Z7NCkGeUp8DBXLdWQX9kbSPA6engRgA=\ntrusted comment: timestamp:1797115595\tfile:tally-0.1.16-page-windows.zip\thashed\n7yxGYjJUPR6cTemK+rnGnZzecVSJWvnMbq4SEPrL3QCxNk/6jNxOs3py8YJdvX0USPuW59Rh5DU6qatCimpnCg==\n"
+      "host_min": "0.1.17",
+      "host_fingerprint": "3ad5a9d38fdeed0fb3c554b043704b4b",
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.17/tally-0.1.17-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I91ocrxHLyECz330aAO5rLFPlkG7ytFnzZhjKEm1gRwaz+l3v14raycH99q+Bae7L77KDlNduFw/L3WFHSV6JAc=\ntrusted comment: timestamp:1797155807\tfile:tally-0.1.17-page-windows.zip\thashed\nkdMGrsTRZiKrb/Td9iMA/6zqaPRkh6q7tvjdrZPeVQUBLNwzs/VK0V6/q0EGuZ5r35zSWXqoYbLq7zzA4rACDA==\n"
     }
   }
 }
