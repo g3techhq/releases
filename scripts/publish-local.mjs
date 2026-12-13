@@ -5,7 +5,7 @@
 //     [--source <repo@sha>] [--public-key <file or text>] [--name <App name>] \
 //     [--repo <owner/name>] [--manifest commit|asset] [--tag <tag>] \
 //     [--channel development|beta|production] [--prerelease] [--dry-run] \
-//     [--page <target>=<page.zip> ... --page-abi <n> [--page-host-min <x.y.z>] [--page-only]]
+//     [--page <target>=<page.zip> ... --page-abi <n> [--page-host-fingerprint <hex>] [--page-host-min <x.y.z>] [--page-only]]
 //
 // It signs each file with the app's key, creates the release `<app>-v<version>`
 // of g3techhq/releases (or `--repo`) with `gh` as a draft, uploads the files,
@@ -26,8 +26,10 @@
 // A host installs it without asking when it was built for the same page-host
 // protocol (`--page-abi`, dioxus-hosted's `pages::ABI`), the host's version is
 // at least `--page-host-min`, and it is newer than the page the host serves.
-// With a full release the host minimum defaults to the release's own version:
-// its page reaches no older host, whose native side may lack what it calls.
+// `--page-host-fingerprint` (host-fingerprint.mjs) says what the page needs
+// of its host: when it matches the current page's, the new page reaches as
+// far back as that one did, so most releases update older installs' pages
+// too. Otherwise a full release's page reaches only its own version.
 // `--page-only` publishes a page alone (release `<app>-page-v<version>`) for
 // the hosts of the current release (the minimum defaults to its version),
 // keeping the app's builds as they are: for a change to the page only, with
@@ -66,7 +68,7 @@ export const USAGE =
   "--file <platform>=<path> [--file ...] [--attach <path> ...] [--notes <text or @file>] " +
   "[--source <repo@sha>] [--public-key <file|text>] [--name <App name>] " +
   "[--repo <owner/name>] [--manifest commit|asset] [--tag <tag>] [--channel development|beta|production] [--prerelease] [--dry-run] " +
-  "[--page <target>=<page.zip> ... --page-abi <n> [--page-host-min <x.y.z>] [--page-only]]";
+  "[--page <target>=<page.zip> ... --page-abi <n> [--page-host-fingerprint <hex>] [--page-host-min <x.y.z>] [--page-only]]";
 export const MANIFEST_ASSET = `${CHANNEL}.json`;
 const MANIFEST_MODES = new Set(["commit", "asset"]);
 const REPO_NAME = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
@@ -92,6 +94,7 @@ const VALUE_OPTIONS = new Set([
   "channel",
   "page-abi",
   "page-host-min",
+  "page-host-fingerprint",
 ]);
 const LIST_OPTIONS = new Set(["file", "attach", "page"]);
 const FLAGS = new Set(["prerelease", "dry-run", "help", "page-only"]);
@@ -241,8 +244,8 @@ export function planRelease(options, notesText) {
   if (options.pages.length > 0) {
     pageAbi = Number(options["page-abi"]);
     if (!Number.isInteger(pageAbi) || pageAbi < 1) throw new Error("--page needs --page-abi <n>, the host's pages::ABI");
-  } else if (options["page-abi"] !== undefined || options["page-host-min"] !== undefined) {
-    throw new Error("--page-abi and --page-host-min go with --page");
+  } else if (options["page-abi"] !== undefined || options["page-host-min"] !== undefined || options["page-host-fingerprint"] !== undefined) {
+    throw new Error("--page-abi, --page-host-min and --page-host-fingerprint go with --page");
   }
   if (options["page-host-min"] !== undefined && !parseSemver(options["page-host-min"])) {
     throw new Error(`--page-host-min is not semver: ${options["page-host-min"]}`);
@@ -337,6 +340,7 @@ export function planRelease(options, notesText) {
     pages,
     pageAbi,
     pageHostMin: options["page-host-min"],
+    pageHostFingerprint: options["page-host-fingerprint"],
     pageOnly: options.pageOnly,
     notes,
     pageNotes,
@@ -363,18 +367,43 @@ export function checkNewer(version, current) {
 }
 
 /**
- * The manifest's `pages` after this release: the existing ones, with each
- * page published here replacing its target's. `hostMin` is the oldest app
- * version whose host may take them.
+ * The oldest app version whose host may take this release's page for
+ * `target`. `--page-host-min` decides when given. Otherwise a page whose
+ * host fingerprint (host-fingerprint.mjs) matches the current page's reaches
+ * as far back as that one did: the hosts in between have the same native side.
+ * Without a match, a full release's page reaches only its own version and a
+ * page alone only the current release's.
  */
-export function releasePages(plan, signatures, existing, hostMin) {
+export function pageHostMin(plan, before, current) {
+  if (plan.pageHostMin) return plan.pageHostMin;
+  const fingerprint = plan.pageHostFingerprint;
+  if (fingerprint && before?.host_fingerprint === fingerprint && before.abi === plan.pageAbi && before.host_min) {
+    return before.host_min;
+  }
+  return plan.pageOnly ? current.version : plan.version;
+}
+
+/**
+ * The manifest's `pages` after this release: the existing ones, with each
+ * page published here replacing its target's.
+ */
+export function releasePages(plan, signatures, existing) {
   if (plan.pages.length === 0) return existing?.pages;
   const pages = { ...(existing?.pages ?? {}) };
   for (const { target, name } of plan.pages) {
+    const before = existing?.pages?.[target];
+    if (plan.pageOnly && plan.pageHostFingerprint && before?.host_fingerprint && before.host_fingerprint !== plan.pageHostFingerprint) {
+      throw new Error(`The ${target} host has changed since ${existing.version} (its fingerprint differs): publish a full release, not --page-only`);
+    }
+    const hostMin = pageHostMin(plan, before, existing);
+    if (plan.pageOnly && compareSemver(hostMin, existing.version) > 0) {
+      throw new Error(`--page-host-min ${hostMin} is newer than the current release ${existing.version}: no host could take it`);
+    }
     pages[target] = {
       version: plan.version,
       abi: plan.pageAbi,
       host_min: hostMin,
+      ...(plan.pageHostFingerprint ? { host_fingerprint: plan.pageHostFingerprint } : {}),
       url: `${plan.baseUrl}/${encodeURIComponent(name)}`,
       signature: signatures[name],
     };
@@ -386,14 +415,10 @@ export function releasePages(plan, signatures, existing, hostMin) {
 export function nextManifest(plan, signatures, pubDate, existing) {
   if (plan.pageOnly) {
     if (!existing) throw new Error("--page-only needs a current release whose hosts take the page");
-    const hostMin = plan.pageHostMin ?? existing.version;
-    if (compareSemver(hostMin, existing.version) > 0) {
-      throw new Error(`--page-host-min ${hostMin} is newer than the current release ${existing.version}: no host could take it`);
-    }
-    return { ...existing, pages: releasePages(plan, signatures, existing, hostMin) };
+    return { ...existing, pages: releasePages(plan, signatures, existing) };
   }
   const manifest = releaseManifest(plan, signatures, pubDate, existing);
-  const pages = releasePages(plan, signatures, existing, plan.pageHostMin ?? plan.version);
+  const pages = releasePages(plan, signatures, existing);
   return pages ? { ...manifest, pages } : manifest;
 }
 

@@ -202,7 +202,12 @@ with) and `host_min`. In a full release `host_min` is the release's version.
 `--page-only` publishes pages alone (tag `<app>-page-v<version>`, or
 `page-v<version>` with `--manifest asset`) for the hosts of the current
 release, leaving `version` and `platforms` as they are. Every later release
-must be newer than the newest page. g3-native-plugins' updater installs a
+must be newer than the newest page. `--page-host-fingerprint <hex>`
+(`scripts/host-fingerprint.mjs <crate>`: a hash of what the page can reach in
+its host) lets a page reach further back. When it matches the current page's,
+the new page keeps that page's `host_min`, so installs of earlier releases with
+the same native side take it over the air. `--page-only` is refused when the
+fingerprint differs. g3-native-plugins' updater installs a
 page that fits; see its README.
 
 ## Announcing a store release

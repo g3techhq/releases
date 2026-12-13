@@ -372,3 +372,51 @@ test("a page alone keeps the app's builds and goes to the current release's host
   checkNewer("1.2.2", manifest);
   assert.throws(() => planRelease(parseArgs([...args(), "--page", "android=p.zip", "--page-abi", "1", "--page-only"])), /no --file/);
 });
+
+test("a page reaches back as far as the hosts with the same fingerprint", () => {
+  const full = (version, fingerprint) =>
+    planRelease(
+      parseArgs([
+        "--app", "ad-sentinel", "--version", version, "--key", "k",
+        "--file", `android=dist/a-${version}.apk`,
+        "--page", `android=dist/p-${version}.zip`, "--page-abi", "1",
+        ...(fingerprint ? ["--page-host-fingerprint", fingerprint] : []),
+      ]),
+    );
+  const sign = (plan) => Object.fromEntries([...plan.files, ...plan.pages].map(({ name }) => [name, SIGNATURE]));
+  const first = full("1.0.0", "aaa");
+  let feed = nextManifest(first, sign(first), "t", undefined);
+  assert.equal(feed.pages.android.host_min, "1.0.0");
+  assert.equal(feed.pages.android.host_fingerprint, "aaa");
+  // Same native side: 1.1.0's page goes to 1.0.0's hosts too, and on.
+  const second = full("1.1.0", "aaa");
+  feed = nextManifest(second, sign(second), "t", feed);
+  assert.equal(feed.pages.android.host_min, "1.0.0");
+  const third = full("1.2.0", "aaa");
+  feed = nextManifest(third, sign(third), "t", feed);
+  assert.equal(feed.pages.android.host_min, "1.0.0");
+  // A changed host starts again at its own version.
+  const fourth = full("1.3.0", "bbb");
+  feed = nextManifest(fourth, sign(fourth), "t", feed);
+  assert.equal(feed.pages.android.host_min, "1.3.0");
+  // No fingerprint: its own version, as before.
+  const fifth = full("1.4.0");
+  feed = nextManifest(fifth, sign(fifth), "t", feed);
+  assert.equal(feed.pages.android.host_min, "1.4.0");
+});
+
+test("a page alone is refused for a host that has changed", () => {
+  const existing = {
+    version: "1.2.0", platforms: {},
+    pages: { android: { version: "1.2.0", abi: 1, host_min: "1.0.0", host_fingerprint: "aaa", url: "u", signature: SIGNATURE } },
+  };
+  const page = (fingerprint) =>
+    planRelease(
+      parseArgs([
+        "--app", "ad-sentinel", "--version", "1.2.1", "--key", "k", "--page-only",
+        "--page", "android=dist/p.zip", "--page-abi", "1", "--page-host-fingerprint", fingerprint,
+      ]),
+    );
+  assert.equal(nextManifest(page("aaa"), { "p.zip": SIGNATURE }, "t", existing).pages.android.host_min, "1.0.0");
+  assert.throws(() => nextManifest(page("bbb"), { "p.zip": SIGNATURE }, "t", existing), /full release/);
+});
