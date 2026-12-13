@@ -1,31 +1,33 @@
 {
-  "version": "0.1.15",
-  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
-  "pub_date": "2026-12-12T23:02:04Z",
+  "version": "0.1.16",
+  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build.\n\n- Backend: none\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last release:\n\n- feat(updater): store builds take page updates over the air\n- Built against g3-native-plugins e22ec0e (page updates for store builds).",
+  "pub_date": "2026-12-13T09:52:14Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15.apk",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjwU4kSMOJY6FzDph9yhkVmxSs8uU5cGg2Bdr5CTGH9NOMFUeNNHO/3jsHRSsmzbT6S4J1PvPkGtc0NUgZVZX8ww=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15.apk\thashed\nDHBlOqdiX5gjiCypC5Giphfl0IZBVNDuGa38od2mUeqqkjR3eu3fpPUBrvU/ETzskY+SrE9vjoY8QBrBnVCBAw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.16/skicut-0.1.16.apk",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj0RARiEyw/OwFBStMITeJfY50qUGY04K86EPzwuuNmU8fKhcXZz423idjhedxDRDoDqk/AfLQ4i9xxNfBgBAXQY=\ntrusted comment: timestamp:1797155534\tfile:skicut-0.1.16.apk\thashed\nN1Sa9Rc2u1AUMsPbE/vBm9ZZYuuqD8+/hy0IaiZcI1rchdNNQyng9ai/tD5aLxBWaJj+Zt1EGtHe1y6iJ8OcAA==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjxhH7j2//zvd+DGus3uwFI9+hIgsxhwsitfbn80Bd/9JoA8rznUPWtareAO7B9LZvdK0FwTcvfXROJVua/cTqwQ=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15-setup.zip\thashed\n3+Mv6yFfaweKrBdYYrUD7gTRbhih6ZlHz2PW8EWZyuuQCsqbAqum7wm6qrDUwcwq63OJIfBFLt7szy6S1xr5DA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.16/skicut-0.1.16-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Ajx++DLi9vZ68ia4uk0gvWQOz7w6o0BZH8QnOfXTR6vWN2NTvpH+GhKZYAFErdv1w3u4ZpZB7aHNq2PKiaVXCvQQ=\ntrusted comment: timestamp:1797155534\tfile:skicut-0.1.16-setup.zip\thashed\n7EUGjOF5L35QVzZHIP82oT3DRftNEmYjlnRi6T6fWxy/00G5Pdu/aQkExZ0easLH9Y5d20hKFRoeuNgaHdy1DQ==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.15",
+      "version": "0.1.16",
       "abi": 1,
-      "host_min": "0.1.15",
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15-page-android.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj3iNmuValZpPxmBOo7yyDWa6CcQW83LiRl5YjHUD7H3JXCwn9gzDgMD0sgEt691aP43sevSjnLEDcNAj/qoOfwQ=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15-page-android.zip\thashed\nZSQmpxGNQMuiyGJi4cLJpBYl8tnuiGjXNUqxy1LKZn5JNB7IvELuQ4FxgSnAH2Wdg7KHzUyNxXKOG4rpv+6GBA==\n"
+      "host_min": "0.1.16",
+      "host_fingerprint": "09aa9eede1b2b8b35eb780b1a35afa58",
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.16/skicut-0.1.16-page-android.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Aj14krKe6f0VFBU0f1s4eyDKZSnxIn1ckamTVChSWnhENleIZULoTwgCcXlG+p6KEHNJscG2fFtwWEUgLuXK+oA8=\ntrusted comment: timestamp:1797155534\tfile:skicut-0.1.16-page-android.zip\thashed\nxL3j0/pCrZpp3bN/FuJ9LGwjrG9X8JWsMJXn/foUSHHR1hwW00ikLI0SRrQ68bEcnsoJpmCemC68FII0SzffDQ==\n"
     },
     "windows": {
-      "version": "0.1.15",
+      "version": "0.1.16",
       "abi": 1,
-      "host_min": "0.1.15",
-      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.15/skicut-0.1.15-page-windows.zip",
-      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8Ajw+dPuR0W9GDSH73muVDh+8UXncmCjIS6OltJuSWVI7uc/TldVz6gy5FOzvFvslQA/90KiDd32o7vIkEi35EzQg=\ntrusted comment: timestamp:1797116524\tfile:skicut-0.1.15-page-windows.zip\thashed\nM+UlQOho7uuYPfSruqQzfD5IJedr1tVqmO66eRjhbWNHGOLUleEqg0Tc3EQkdZCosYmNhsJz51s2B892FKRmBQ==\n"
+      "host_min": "0.1.16",
+      "host_fingerprint": "09aa9eede1b2b8b35eb780b1a35afa58",
+      "url": "https://github.com/g3techhq/releases/releases/download/skicut-v0.1.16/skicut-0.1.16-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 8F003FE35F5A44D4\nRUTURFpf4z8AjwXuxt3JK5w8/5O3MALmG3UsfJusIOOWP+KZMjcB6nTqQYAHfS78XN6KEzT+B1QIvZzehNAHnZubfOD8RCAZLQg=\ntrusted comment: timestamp:1797155534\tfile:skicut-0.1.16-page-windows.zip\thashed\nP+VBQcrGOk6QT6Vx6f1jgRxKxVrwzETxiPceKkb//M6sUFTOAkdXYdqLmeJ5MAQSjT8evdpr0pzh1R8HeJwzCA==\n"
     }
   }
 }
