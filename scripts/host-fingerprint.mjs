@@ -89,6 +89,26 @@ export function hostCrates(lock) {
     .sort();
 }
 
+/**
+ * The manifest as hashed: all of it but the package's own `version`. Every
+ * release raises that line, a page-only one included, so hashing it made each
+ * release's fingerprint differ from the last and `--page-only` refuse every
+ * page as a changed host. Features and dependencies still count, as does a
+ * `version` in any other table.
+ */
+export function manifestPart(text) {
+  let inPackage = false;
+  return text
+    .replace(/\r\n/g, "\n")
+    .split("\n")
+    .filter((line) => {
+      const header = /^\s*\[([^\]]+)\]\s*$/.exec(line);
+      if (header) inPackage = header[1].trim() === "package";
+      return !(inPackage && /^\s*version\s*=/.test(line));
+    })
+    .join("\n");
+}
+
 /** The parts that are hashed, in order: for the fingerprint and for reading it back. */
 export function fingerprintParts(crateDir, env = process.env) {
   const crate = resolve(crateDir);
@@ -101,7 +121,7 @@ export function fingerprintParts(crateDir, env = process.env) {
       parts.push(`file ${relative(root, join(sources, name)).split(sep).join("/")}\n${text}`);
     }
   }
-  parts.push(`manifest\n${readFileSync(join(crate, "Cargo.toml"), "utf8").replace(/\r\n/g, "\n")}`);
+  parts.push(`manifest\n${manifestPart(readFileSync(join(crate, "Cargo.toml"), "utf8"))}`);
   parts.push(`crates\n${hostCrates(committedLock(root)).join("\n")}`);
   return parts;
 }
