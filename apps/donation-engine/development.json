@@ -1,11 +1,20 @@
 {
-  "version": "0.1.13",
-  "notes": "Development build for sideloading: debug-signed, not a store build.\n\n- Environment: staging, channel development\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: apps/donation-engine/development.json\n\nChanges since 0.1.12:\n- chore(deps): lock the fork and g3 crates with hosted mode (ci/portable.Cargo.lock)\n- feat(auth): g3-auth's Sign in with Apple on Android tables and endpoints\n- feat: hosted mode\n- ci: turn off Dependabot version updates to save Actions minutes\n- ci: make CI manual-only to save Actions minutes\n\nBuilt from a clean clone of main (committed lockfile, no local overrides). The attached build-info JSON records the compiled profile.",
-  "pub_date": "2026-12-12T21:17:41Z",
+  "version": "0.1.14",
+  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
+  "pub_date": "2026-12-13T00:58:41Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.13/donation-engine-0.1.13.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2mmYxbXED7wHIoWacYRHg77R2Qf87kv2G3I2YGClfu/zRlQw70UWWoBmsAawyJm47hMo48+x50CqBGtIp6OvDQc=\ntrusted comment: timestamp:1797110261\tfile:donation-engine-0.1.13.apk\thashed\nKjdsZ9DeohCyJqqXyASUX9r5TMie44AkmhUWiQKxs0L/NGGUqWASVV+mVr8SwN9nlvjhipb4iXUukiSIkI8QAg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.14/donation-engine-0.1.14.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2gvraCfO89gZfwXMVTqB2FwUCR3tF+WK5G4wnyua4VOUA98aaM1GKbOxEr3VH5b/gJJ7/k6+Nhg7JuG8EH+4zQ4=\ntrusted comment: timestamp:1797123521\tfile:donation-engine-0.1.14.apk\thashed\nJpPYE9wAoHMQTDdv4+kfa3GG1K/aku1NiQqF9nrM3sV0Y2LMf2sLkf0w43I3jDIEeLfPBIM38m/jxGkCYRXaCQ==\n"
+    }
+  },
+  "pages": {
+    "android": {
+      "version": "0.1.14",
+      "abi": 1,
+      "host_min": "0.1.14",
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.14/donation-engine-0.1.14-page-android.zip",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2icHcMD9h1SCO7rWaiLUKhjyuNtgJYRiULvIZTYSlKP9m9DpajiT1uQon2RuGI6q391itTIvezxD6n9/+2TDywA=\ntrusted comment: timestamp:1797123521\tfile:donation-engine-0.1.14-page-android.zip\thashed\ne3x0CwubyK0eJzH0mp3M8eOLmUySJop2hOT+KQuAn2VIDZSXxoO00hf8mbgA5lOCUn17VuSY9IFqD2ZkPKH0Ag==\n"
     }
   }
 }
