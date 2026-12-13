@@ -194,7 +194,11 @@ would not serve it.
 
 A hosted app (the web build in the WebView beside a native host) also takes
 its page over the air. `--page <target>=<zip>` (`android`, `ios`, `windows`,
-`darwin`, `linux`) adds a page to the release. The zip comes from
+`darwin`, `linux`) adds a page to the release. A store build's page is keyed by
+its store as well (`android-google_play`, `ios-app_store`). A page is built for
+one distribution, so a store build (g3-brand's `page_updates`) reads only its own
+from its channel's feed (`production.json` for production) and never a direct
+build's. The zip comes from
 `scripts/page-archive.mjs <web-hosted/public> <out.zip>`. It is signed like
 the files and listed under `pages` with `--page-abi`
 (`scripts/page-abi.mjs <crate>` reads it from the dioxus-hosted the app builds

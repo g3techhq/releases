@@ -21,7 +21,8 @@
 // source repository is public.
 //
 // `--page` adds a hosted app's over-the-air page for a platform's host
-// (`android`, `ios`, `windows`, `darwin`, `linux`): its web build, zipped by
+// (`android`, `ios`, `windows`, `darwin`, `linux`, or a store build's
+// `android-google_play`, `ios-app_store`): its web build, zipped by
 // page-archive.mjs and signed like the files, under `pages` in the manifest.
 // A host installs it without asking when it was built for the same page-host
 // protocol (`--page-abi`, dioxus-hosted's `pages::ABI`), the host's version is
@@ -98,7 +99,9 @@ const VALUE_OPTIONS = new Set([
 ]);
 const LIST_OPTIONS = new Set(["file", "attach", "page"]);
 const FLAGS = new Set(["prerelease", "dry-run", "help", "page-only"]);
-const PAGE_TARGET = /^(android|ios|windows|darwin|linux)$/;
+// A direct build's page is `<target>`; a store build's names its store, since
+// a page is built for one distribution (g3-brand's page_updates).
+const PAGE_TARGET = /^(android|ios|windows|darwin|linux)(-(google_play|app_store))?$/;
 
 /** The command line as options. Throws on anything it does not know. */
 export function parseArgs(argv) {
@@ -297,7 +300,7 @@ export function planRelease(options, notesText) {
   const attach = options.attach.map((path) => ({ path, name: asset(path) }));
   const targets = new Set();
   const pages = options.pages.map(({ target, path }) => {
-    if (!PAGE_TARGET.test(target)) throw new Error(`--page ${target}: use android, ios, windows, darwin or linux`);
+    if (!PAGE_TARGET.test(target)) throw new Error(`--page ${target}: use android, ios, windows, darwin or linux, or a store build's android-google_play or ios-app_store`);
     if (targets.has(target)) throw new Error(`--page ${target} is given twice`);
     targets.add(target);
     return { target, path, name: asset(path) };

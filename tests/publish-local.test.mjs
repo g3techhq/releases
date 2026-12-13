@@ -351,6 +351,8 @@ test("a full release lists its page for hosts of its own version", () => {
   assert.equal(manifest.pages.windows.version, "1.1.0");
   assert.throws(() => planRelease(parseArgs(args("--page", "android=p.zip"))), /--page-abi/);
   assert.throws(() => planRelease(parseArgs(args("--page", "phone=p.zip", "--page-abi", "1"))), /android, ios/);
+  assert.throws(() => planRelease(parseArgs(args("--page", "android-amazon=p.zip", "--page-abi", "1"))), /android, ios/);
+  assert.equal(planRelease(parseArgs(args("--page", "android-google_play=p.zip", "--page-abi", "1"))).pages[0].target, "android-google_play");
 });
 
 test("a page alone keeps the app's builds and goes to the current release's hosts", () => {
