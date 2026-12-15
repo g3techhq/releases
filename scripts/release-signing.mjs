@@ -29,7 +29,7 @@ import {
 } from "node:crypto";
 import { createReadStream, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { isMain } from "./is-main.mjs";
 
 const SECRET_PREFIX = "g3-updater-key:v1:";
 
@@ -183,7 +183,7 @@ async function main(argv) {
   throw new Error("Usage: release-signing.mjs keygen <folder> <app> | sign <file>... | public-key");
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+if (isMain(import.meta.url)) {
   main(process.argv.slice(2)).catch((error) => {
     console.error(error.message);
     process.exit(1);

@@ -10,8 +10,8 @@
 // date, so the same page always makes the same archive.
 import { deflateRawSync, crc32 } from "node:zlib";
 import { readdirSync, readFileSync, statSync, writeFileSync, existsSync } from "node:fs";
-import { join, relative, resolve, sep } from "node:path";
-import { fileURLToPath } from "node:url";
+import { join, relative, sep } from "node:path";
+import { isMain } from "./is-main.mjs";
 
 /** Every file under `dir` the page needs, as paths relative to it with `/`. */
 export function pageFiles(dir) {
@@ -80,7 +80,7 @@ export function zipPage(dir, files = pageFiles(dir)) {
   return Buffer.concat([...locals, central, end]);
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+if (isMain(import.meta.url)) {
   const [dir, out] = process.argv.slice(2);
   if (!dir || !out) {
     console.error("Usage: node scripts/page-archive.mjs <page directory> <out.zip>");

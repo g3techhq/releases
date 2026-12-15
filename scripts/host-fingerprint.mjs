@@ -21,8 +21,8 @@ import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve, sep } from "node:path";
-import { fileURLToPath } from "node:url";
 import { pageAbi } from "./page-abi.mjs";
+import { isMain } from "./is-main.mjs";
 
 const HOST_MARKERS = [
   /#\[host\]/,
@@ -132,7 +132,7 @@ export function hostFingerprint(crateDir, env = process.env) {
   return hash.digest("hex").slice(0, 32);
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+if (isMain(import.meta.url)) {
   try {
     const dir = process.argv[2] ?? ".";
     if (process.argv.includes("--list")) {

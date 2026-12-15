@@ -8,8 +8,8 @@
 // the build used (a local checkout too, through a path override).
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+import { isMain } from "./is-main.mjs";
 
 export function pageAbi(directory, env = process.env) {
   const result = spawnSync("cargo", ["metadata", "--format-version", "1"], {
@@ -27,7 +27,7 @@ export function pageAbi(directory, env = process.env) {
   return Number(abi);
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+if (isMain(import.meta.url)) {
   try {
     console.log(pageAbi(process.argv[2] ?? "."));
   } catch (error) {

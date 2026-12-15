@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildManifest } from './release-manifest.mjs';
 import { checkNewer, newerRelease, verifyProductionApk } from './publish-local.mjs';
+import { isMain } from './is-main.mjs';
 
 const lines = text => (text ?? '').split(/\r?\n/).map(line => line.trim()).filter(Boolean);
 const pair = line => {
@@ -49,4 +50,4 @@ function main() {
     if (process.env.CHANNEL === 'production' && name.toLowerCase().endsWith('.apk')) verifyProductionApk(file);
   }
 }
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+if (isMain(import.meta.url)) main();

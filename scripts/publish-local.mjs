@@ -54,6 +54,7 @@ import { tmpdir } from "node:os";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildManifest } from "./release-manifest.mjs";
+import { isMain } from "./is-main.mjs";
 import {
   parseSecret,
   prehash,
@@ -722,7 +723,7 @@ The draft ${plan.tag} was created but not published` +
   }
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+if (isMain(import.meta.url)) {
   main(process.argv.slice(2)).catch((error) => {
     console.error(error.message);
     if (process.argv.length <= 2) console.error(USAGE);

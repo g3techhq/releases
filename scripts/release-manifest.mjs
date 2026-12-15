@@ -16,7 +16,7 @@
 // can be announced as each goes live.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+import { isMain } from "./is-main.mjs";
 
 const SEMVER = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/;
 const TARGET = "(android|ios|windows|darwin|linux)";
@@ -141,7 +141,7 @@ function main(argv) {
   console.log(`Wrote ${options.out}: ${Object.keys(manifest.platforms).join(", ")}`);
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+if (isMain(import.meta.url)) {
   try {
     main(process.argv.slice(2));
   } catch (error) {
