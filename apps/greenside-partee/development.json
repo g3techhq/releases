@@ -1,21 +1,21 @@
 {
-  "version": "0.1.17",
-  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build.\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last release:\n\n- feat(updater): store builds take page updates over the air\n- Built against g3-native-plugins e22ec0e (page updates for store builds).",
-  "pub_date": "2026-12-13T09:30:20Z",
+  "version": "0.1.18",
+  "notes": "Debug-signed development build for sideloading; not a store build.\n\nStaging profile: backend https://staging.greensidepartee.com, catalog https://staging-catalog.g3tech.net, payments https://staging-pay.g3tech.net, update feed apps/greenside-partee/development.json.\n\nChanges since the previous release:\n- chore(release): greenside-partee 0.1.18\n- chore(deps): lock the g3 crates' new releases\n- feat(import): pick each club's first real preview picture\n- refactor(telemetry): log through the shared g3-telemetry crate\n- chore(deps): the g3 crates' crates.io releases\n- refactor: native plugins through callbacks",
+  "pub_date": "2026-12-15T09:42:17Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.17/greenside-partee-0.1.17.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DurT3XLiUV6ORcAc25aejR1o9i5TyFlFALUR5Ng1QtWXyqO8s7j3iKe5vnOG2EublwyE5OhWtht+lpA8XeD+1wk=\ntrusted comment: timestamp:1797154220\tfile:greenside-partee-0.1.17.apk\thashed\nIDtpRBLKp6yCAr/Uy5JD4HYBQPY2YptXtVR4dVAc3yDs9loASYPCJS4rYPA2E19jklc7946Um3L7KOQ+pakfBA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.18/greenside-partee-0.1.18.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DqxikYrm/SgnR8BOoSaL/Tx9PT8Zp4If1KvZTBVQK7IV3ATSslGC1NLcai6ocUlWRHGr+9Hstt0+k4Tt4G4mzgs=\ntrusted comment: timestamp:1797327737\tfile:greenside-partee-0.1.18.apk\thashed\nyrz1gFB5RnFs1JE0Iu/HQzGoj8uyTPHoAvkkP0ro6rNdRLugMaS6/VFN7VEPI1ukmYTJkxoFMKd/MP9w9KF2AA==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.17",
+      "version": "0.1.18",
       "abi": 1,
-      "host_min": "0.1.17",
-      "host_fingerprint": "6aa088d6729aebdaf26a8d146d53d083",
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.17/greenside-partee-0.1.17-page-android.zip",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DoF0Mg5gN6pE3VeyRNBG8LjmnN5wC5d/T6J6ljsCzBhMwx4gt9xphFVlB29LCc0HF1iqYgcUJLVGfX9ZuWh1wg8=\ntrusted comment: timestamp:1797154220\tfile:greenside-partee-0.1.17-page-android.zip\thashed\nkfHOVPP+DgmEMUtcE4V0CRI5wE3+GosVPggDAcKFa24/iPcHOCFtY6iDysOqqu5fbUkBkhqvRuGoBDmSIdvSCA==\n"
+      "host_min": "0.1.18",
+      "host_fingerprint": "5cffe4a3525d1e7b5c69a23e3a51184c",
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.18/greenside-partee-0.1.18-page-android.zip",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DnkQW64/Y96avYZy0zwVqRrDRGpXvRvT+ToawRQxK69UNZsv6qzjCCqSbEpYLNjD98YK4TRx+r3KNtXyJcIIdwU=\ntrusted comment: timestamp:1797327737\tfile:greenside-partee-0.1.18-page-android.zip\thashed\nvxwxt5wg5br5yg0YRbs43vaQY5Q+ctB1VeMAd/QDNmRIRrcOIqR0UfiSzwMvGGDSsZ1WvQJ1K5kf64FL3skSCA==\n"
     }
   }
 }
