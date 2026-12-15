@@ -1,21 +1,21 @@
 {
-  "version": "0.1.16",
-  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build.\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last release:\n\n- feat(updater): store builds take page updates over the air\n- Built against g3-native-plugins e22ec0e (page updates for store builds).",
-  "pub_date": "2026-12-13T09:23:17Z",
+  "version": "0.1.17",
+  "notes": "Debug-signed development build for sideloading; not a store build.\n\nStaging profile: backend https://staging-mediamancer.g3tech.net, catalog https://staging-catalog.g3tech.net, payments https://staging-pay.g3tech.net, update feed apps/media-mancer/development.json.\n\nChanges since the previous release:\n- chore(release): media-mancer 0.1.17\n- refactor(telemetry): log through the shared g3-telemetry crate\n- chore(deps): drop the dioxus-cookie patch\n- chore(deps): the g3 crates' crates.io releases\n- refactor: native plugins through callbacks",
+  "pub_date": "2026-12-15T09:33:30Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.16/media-mancer-0.1.16.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSIk1nRL8AgCL5QSBgkvuWaDMFJ+4/weHPTv4+rH/1UkvlSv/BPxxOr0CITl4/rwSS7Fzdzc2Hh308L/JnfA+1Q4=\ntrusted comment: timestamp:1797153797\tfile:media-mancer-0.1.16.apk\thashed\n24G0THm2pmxICujadXHgczM2Uniid2RI2DGkDqEGGMQEhHY1meHwkBrfdm7Qqr5qEEwEeJEbB4f4TcM2cApnCQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.17/media-mancer-0.1.17.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSMKOyp8UgaJUnCSvH5P4vapgS1Lz3/Gb2NauzDR9oUF/kuySAaKBmSON1kbzO/vLc/sMADaG03Gka9PTOpaGEwo=\ntrusted comment: timestamp:1797327210\tfile:media-mancer-0.1.17.apk\thashed\nacTuLtnc+3ygQwI5yNQa0GMak4d66kjs2/1IhcgNvoPhOYUx9pjl8BPlLRNEwx340ev3XD1O0zMjExvc+avWDg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.16",
+      "version": "0.1.17",
       "abi": 1,
-      "host_min": "0.1.16",
-      "host_fingerprint": "6dbc47bae7f907333297d8afb53c8978",
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.16/media-mancer-0.1.16-page-android.zip",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSD9BZ8OckvnzhIimbyhzmGNV87yY0VPH7ScOCriBKGuGBfdDwP9w3brmtFJ14JU5UOlhOsJG3aHKL8kUvBooFAg=\ntrusted comment: timestamp:1797153797\tfile:media-mancer-0.1.16-page-android.zip\thashed\nm9N7btvTn2CW666U7d96btY4euH3jPHhZvEWvY5xUtuUt/50PkZpyhQD8ftWjfQ5PGA+sX0wLYiNL/EhsRUxDw==\n"
+      "host_min": "0.1.17",
+      "host_fingerprint": "61dc655892b50e8207a457a3743c8c8f",
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.17/media-mancer-0.1.17-page-android.zip",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSD/LB4+p/W5eX2PH1ri40FVBP/PV2cBeho2PpQfNQIILnPR1clr9AaWKvjeW93S+Uh/BHu/tStlqpuNzUIg+kAE=\ntrusted comment: timestamp:1797327210\tfile:media-mancer-0.1.17-page-android.zip\thashed\neNtCQyd1JrDNRxqi4FyURLd33k0pS7ExHcRZ2gB0A+Xfo1KOnU5aXrx2Z7A2d3eN94YPMxOfP4b7QXUTxw3+Bg==\n"
     }
   }
 }
