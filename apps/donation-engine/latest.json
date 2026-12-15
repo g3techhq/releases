@@ -1,21 +1,21 @@
 {
-  "version": "0.1.15",
-  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build.\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last release:\n\n- feat(updater): store builds take page updates over the air\n- Built against g3-native-plugins e22ec0e (page updates for store builds).",
-  "pub_date": "2026-12-13T09:41:10Z",
+  "version": "0.1.16",
+  "notes": "Debug-signed development build for sideloading; not a store build.\n\nStaging profile: backend https://staging-donationengine.g3tech.net, catalog https://staging-catalog.g3tech.net, payments https://staging-pay.g3tech.net, update feed apps/donation-engine/development.json.\n\nChanges since the previous release:\n- chore(release): donation-engine 0.1.16\n- refactor(telemetry): log through the shared g3-telemetry crate\n- chore(deps): drop the dioxus-cookie patch\n- chore(deps): the g3 crates' crates.io releases\n- refactor: native plugins through callbacks",
+  "pub_date": "2026-12-15T09:30:03Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.15/donation-engine-0.1.15.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2hEPrvFiM1OJbn3MdaGUrgUd9lslPiUCOHyc5VfEmfFvaALHQ1v5QPyHjW/iR7ynVfrfw1JVtD+lMIhhLSLkggs=\ntrusted comment: timestamp:1797154870\tfile:donation-engine-0.1.15.apk\thashed\nFZiYTZQnDpHhXPs8FvZUcp/A24GQEI0Rrp7MuZgu1bciKCLp0G9ZxqvACR6W3DbbTvmfMfYU6GgwLHCwzKOODQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.16/donation-engine-0.1.16.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2vT5KlZiCPf6w9/z/2nkivBGgtZo/aDIiGqd1jbiZ8aLyKcxz/8Z/7u9LmyacAr6ybG/Fjw6xcQ1tRKwc6eppQk=\ntrusted comment: timestamp:1797327003\tfile:donation-engine-0.1.16.apk\thashed\nJf1Kj4jwjcLB7LA+aRO7nK7ZNAzylUPhgps+wVvX25u8EwGJMN1zL43R4aRKwroTHHRBcn/AM4ZQB3gi3Qp1CQ==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.15",
+      "version": "0.1.16",
       "abi": 1,
-      "host_min": "0.1.15",
-      "host_fingerprint": "9e740215b4ed7c7e7e41b3aedc619640",
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.15/donation-engine-0.1.15-page-android.zip",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2hRHAnACFw4xQZA83LUgaYoB3hNHmSrGtcfoVxlewnzccGpfgMObfX6iNpcJlhvLFIWI8NIOftVB7tBvUtZKHQM=\ntrusted comment: timestamp:1797154870\tfile:donation-engine-0.1.15-page-android.zip\thashed\npZ0Lr7sGsknmiBVaBfCOavtD6CBhNTFzycZfIv9gMvNXcdCM9Qc2w5Gj0K0y1Kq9Uv6t/SR1aehGk/Gxnc2eDw==\n"
+      "host_min": "0.1.16",
+      "host_fingerprint": "fb8bd01acca37612abc3399eaa965248",
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.16/donation-engine-0.1.16-page-android.zip",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2m77UxO1FwJMYByJX1J6EVjcxfclrX5ON25XVjCQ6qlSdNpfT9pLNKqBiTR4sjkM/3KeOyvNS+kI5BsaviuFXgg=\ntrusted comment: timestamp:1797327003\tfile:donation-engine-0.1.16-page-android.zip\thashed\nr3zJJSGFKJ9NfeDFZ8KhTvM4oR9eGtSQZAnKd/gGREbSK8YJOXHekR1Q1eFG9UOwtXEcxEt9aSi3srndEPWNCg==\n"
     }
   }
 }
