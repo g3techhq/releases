@@ -1,21 +1,21 @@
 {
-  "version": "0.1.18",
-  "notes": "Debug development build for sideloading on Windows; not a store build.\n\nStaging profile: no backend, catalog https://staging-catalog.g3tech.net, payments https://staging-pay.g3tech.net, update feed apps/tally/development.json.\n\nChanges since the previous release:\n- chore(release): tally 0.1.18\n- chore(deps): the g3 crates' crates.io releases\n- refactor: wait on the updater's state instead of polling it",
-  "pub_date": "2026-12-15T09:50:14Z",
+  "version": "0.1.19",
+  "notes": "Debug-signed development build for sideloading; not a store build.\n\nStaging profile: no backend, catalog https://staging-catalog.g3tech.net, payments https://staging-pay.g3tech.net, update feed apps/tally/development.json.\n\nChanges since 0.1.18:\n- chore(release): tally 0.1.19\n- chore(deps): take the g3 crates from crates.io",
+  "pub_date": "2026-12-16T15:22:04Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.18/tally-0.1.18-setup.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I35VtRfnqf7uirO9CeI/qPO7A2dmzv1TNTj6tWEV8hyktmeG6Y4C8+taVLn4KZVszmQUfncnI/RXgld84Wh//QQ=\ntrusted comment: timestamp:1797328214\tfile:tally-0.1.18-setup.zip\thashed\nUdJFbwvYrMJ1hDvvIT+iRArELjKiOIeUHqktI+h1mO7SDL0nbM4766SfBM5+vVRXzHYDdIBta30jIfoD9jpABg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.19/tally-0.1.19-setup.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I0E9aRluxfYSGqjaZhXemZlwskN+63XDHJPbvvtkk33GAcbmQITtLYHQWbnaOaTXZK3JdyVpAp3LmPnsuVt6MAM=\ntrusted comment: timestamp:1797434524\tfile:tally-0.1.19-setup.zip\thashed\nqMr/oxZxIRnXIRK0HSYBytzRJi1WULGrHeM3ryrmbbKxBf3lXZpWvgFHDaC+dnrvFHIag8MB53NUZ4q1NyBPCQ==\n"
     }
   },
   "pages": {
     "windows": {
-      "version": "0.1.18",
+      "version": "0.1.19",
       "abi": 1,
-      "host_min": "0.1.18",
-      "host_fingerprint": "015ded2417a18d34a1e0b8f9b4cf6bb6",
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.18/tally-0.1.18-page-windows.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I85970Xgfk3kt2dWbHhIE0nxWJW29CBXZD5BhqqtWPgkQuRXpviyApB+dqbbo7nwGtN4/xANMCi4VwBB1c9URQE=\ntrusted comment: timestamp:1797328214\tfile:tally-0.1.18-page-windows.zip\thashed\nk39RRoLaD6N+UioZVLoFlSZnewR1fRII4sucL78mUxhx4/BtaM5BJ31xn+hhKodtVR3NfaShw2+yrGhy3if6AQ==\n"
+      "host_min": "0.1.19",
+      "host_fingerprint": "cc537667b4f83ba0f8530f805d08b5f2",
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.19/tally-0.1.19-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I+GLkOb8FCUDhYQSHeTpgFomBokR14NkqH1j9tcYEeRlHFyNq+K3Q/yOxiFKv02xtes78g8Xhham3GWX9IVChwA=\ntrusted comment: timestamp:1797434524\tfile:tally-0.1.19-page-windows.zip\thashed\niUy2GEUUwPk0FupoHZQp5qOQJYxY5/gtqv1aH/2tnR+wOlAncVL3hOyvzrtfTsf+UQEpw4PH34VvKoEajRxTAw==\n"
     }
   }
 }
