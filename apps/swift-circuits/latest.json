@@ -1,21 +1,21 @@
 {
-  "version": "0.1.20",
-  "notes": "Debug-signed development build for sideloading; not a store build.\n\nStaging profile: backend https://staging-swiftcircuits.g3tech.net, catalog https://staging-catalog.g3tech.net, payments https://staging-pay.g3tech.net, update feed apps/swift-circuits/development.json.\n\nChanges since 0.1.19:\n- chore(release): swift-circuits 0.1.20\n- refactor(telemetry): log through the shared g3-telemetry crate\n- chore(deps): drop the dioxus-cookie patch\n- chore(deps): the g3 crates' crates.io releases\n- refactor: native plugins through callbacks",
-  "pub_date": "2026-12-15T09:13:11Z",
+  "version": "0.1.21",
+  "notes": "Debug-signed development build for sideloading; not a store build.\n\nStaging profile: backend https://staging-swiftcircuits.g3tech.net, catalog https://staging-catalog.g3tech.net, payments https://staging-pay.g3tech.net, update feed apps/swift-circuits/development.json.\n\nChanges since 0.1.20:\n- chore(release): swift-circuits 0.1.21\n- chore(deps): take the g3 crates from crates.io\n- chore(deps): lock the fixed iOS deep links and the fork's hosted pages\n- chore(deps): take g3-telemetry from crates.io",
+  "pub_date": "2026-12-16T14:09:42Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.20/swift-circuits-0.1.20.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym2UT+fhQjlr1aZbJvJ/R6ATH7LFMQpA7XI8hGeGYYaRQObzbs+VztKvhAoBekONlol4i+gK9YrJ0XVBNPPdBcg0=\ntrusted comment: timestamp:1797325991\tfile:swift-circuits-0.1.20.apk\thashed\npliSD/YRxhtSAdw/3X/N8j45ZYKGIOyvDkVvWEuwdtqQqV8evl3T5iR59yp5pDAhv3qaVl7Lg26Ooet8ZyZ+CQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.21/swift-circuits-0.1.21.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym7+Qn9CFeLVi/A0GtnpEfvYUxz0Zo7+odtsLj0uKazGW5ESq7dBVypFGkoa9DDeXFAyHHPEgf5a9UHGe4vFJHQ8=\ntrusted comment: timestamp:1797430181\tfile:swift-circuits-0.1.21.apk\thashed\ntDCQ8M2vqAa1Rgq4xxRzQc0m5G8OXfgCTDu4In4dciI21vOsSYjqktMynX3AXC8fm+PxkCatxeTAdiyvb/ARAg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.20",
+      "version": "0.1.21",
       "abi": 1,
-      "host_min": "0.1.20",
-      "host_fingerprint": "1ee0f60794d9355b878c6a4322635cf8",
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.20/swift-circuits-0.1.20-page-android.zip",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym9SJ+mjbr+JdC4lPLoLqWUMeYY0ooFqSZvBY1Vi4U43OMfdEQ9F8LjR1fiWaOdnIaJo+docEWRnGnCWPxQo5Owo=\ntrusted comment: timestamp:1797325991\tfile:swift-circuits-0.1.20-page-android.zip\thashed\nD5AWprFw0Y9x50w3r0V4sU5RagoywHBEjtUUFbQ2NjK1kASG4Lup37iM/dziVkP/e8RQvvS3CpdgDcamk/O2CA==\n"
+      "host_min": "0.1.21",
+      "host_fingerprint": "5b0dd494f1c515d8bb021b659d7b7085",
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.21/swift-circuits-0.1.21-page-android.zip",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym1an1a7ORWT6hkfx9L7KNPM+j53iOIbbYLg6I7cNBfnhrxOCycbJ6MpwN7LDq5hN40mjDXBs0SXdBrwYpoc3Bgk=\ntrusted comment: timestamp:1797430182\tfile:swift-circuits-0.1.21-page-android.zip\thashed\n2yOYNgsDhheBPy/5STiII7zlEJpx1ZsliGQEf7ijsVAvFQzvz57MPpKorjp8qlb6Xt1u/9sRiwUEF1LpxNAbBQ==\n"
     }
   }
 }
