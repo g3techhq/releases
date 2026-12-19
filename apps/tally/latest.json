@@ -1,21 +1,21 @@
 {
-  "version": "0.1.20",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: none (client-only app)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development channel\n\nChanges since the previous release:\n- chore(release): tally 0.1.20\n- chore(deps): lock g3-native-plugins 0.7 and the g3 crates that moved with it\n- refactor: move to g3-native-plugins 0.7",
-  "pub_date": "2026-12-18T10:34:11Z",
+  "version": "0.1.21",
+  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last development release:\n- feat(scripts): issue a free Tally license key from SurrealQL\n- style: sort the ControlSize imports\n- chore: lock the g3-ui 0.9 releases from crates.io\n- refactor: ButtonSize is ControlSize in g3-ui 0.9\n- refactor: confirm an empty account's deletion with confirm_destructive\n- refactor: move to g3-ui 0.9\n- Built against g3-ui 0.9, g3-route-transitions 0.7.1, g3-auth 0.5, g3-charts 0.3 and g3-brand 0.2 where used.",
+  "pub_date": "2026-12-19T09:50:26Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.20/tally-0.1.20-setup.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I+6Jl5J7BMVdaoT3QjpeNgHHCKt6Cgo+ngPt9Ll67LvwbVE9nugt0r+89AEVhH++AAWjM/bIGiCNPafj0kpoug4=\ntrusted comment: timestamp:1797590051\tfile:tally-0.1.20-setup.zip\thashed\nzeWTd6OHhgFB/gYv9H7wKFz5IEieBGiAFMpOHxrt7paT365UWASD9Wd6WBp4+hbIm5tLiou7/Rhtsfh7sRPzBQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.21/tally-0.1.21-setup.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I+HiUJL/NFcGXYsVu6r55/tXoBjwG7PL5saVpkoOuFVLt+WK+Fh13m7s54XJjli0fQ+VBLMGTHNwSfqt8WBjKAk=\ntrusted comment: timestamp:1797673826\tfile:tally-0.1.21-setup.zip\thashed\nH66JfhMhnNpPsYD8JitdiTWmO4M+pmqr6TZjtgctvcTOEWISifHP2qx65aHBDb+Up8iRr1GzYmr4pFd4AUS9CQ==\n"
     }
   },
   "pages": {
     "windows": {
-      "version": "0.1.20",
+      "version": "0.1.21",
       "abi": 1,
-      "host_min": "0.1.20",
-      "host_fingerprint": "e541aa3467807374bb34612ff9a8d265",
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.20/tally-0.1.20-page-windows.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I4YUYtj4QnS7UTLRFCHo8sE2Y+SA9Or7DzSYogTHUAX6IzgZ2RA3F42UA9fQG5N0jDGbhL4vf7DVdMUZ3mDA3gk=\ntrusted comment: timestamp:1797590051\tfile:tally-0.1.20-page-windows.zip\thashed\nKUXkEj25pCymWDEPsasEAhxiycfc8/Usk+LeJwEOCW2tLV6bJUUPYpn5hWA2kKGd8D6JCs0wyEAEEonMbAatDg==\n"
+      "host_min": "0.1.21",
+      "host_fingerprint": "350940da958f26fac1c1381c981ddab3",
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.21/tally-0.1.21-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8IwAbTIjwK6x1ffXlVvSQgf2CCRtd/dVjh3R14eIlwQaQHGvPJHA/ZiV/OWsOZ+fsQvI1knQj+kuvbvrk9147XAw=\ntrusted comment: timestamp:1797673826\tfile:tally-0.1.21-page-windows.zip\thashed\nVyCRiXaOWplMwXFGSgeOdRmL283leODLGA6Agcz6VRdwhHyOME7haRNiLsrrP5BNRdgNcVDjQcX1lCAY6HvoDg==\n"
     }
   }
 }
