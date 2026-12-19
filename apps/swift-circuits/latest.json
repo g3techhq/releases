@@ -1,21 +1,21 @@
 {
-  "version": "0.1.22",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development channel\n\nChanges since the previous release:\n- chore(release): swift-circuits 0.1.22\n- chore(deps): lock g3-native-plugins 0.7 and the g3 crates that moved with it\n- test: run the hosted save-key test only where is_save_key exists\n- refactor: move to g3-native-plugins 0.7 handles",
-  "pub_date": "2026-12-18T09:48:33Z",
+  "version": "0.1.23",
+  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last development release:\n- style: sort the ControlSize imports\n- chore: lock the g3-ui 0.9 releases from crates.io\n- refactor: ButtonSize is ControlSize in g3-ui 0.9\n- refactor: move to g3-ui 0.9\n- Built against g3-ui 0.9, g3-route-transitions 0.7.1, g3-auth 0.5, g3-charts 0.3 and g3-brand 0.2 where used.",
+  "pub_date": "2026-12-19T09:23:55Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.22/swift-circuits-0.1.22.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym++xz/NEj4dDrJ8TR/phKKhORfRdhqaM1m1E0QEF6+ycFd+taeXduSpwcKNoaLVX3Sr6GiKUCQPloiXi72K06wo=\ntrusted comment: timestamp:1797587313\tfile:swift-circuits-0.1.22.apk\thashed\nfakUKWHM8IsHI3vJXU19LQZAxkLdSbEXrspnbz6DaEB5zPSeBKUu0XCRSrCYXA+z+eTNTH7hYUNbJI3bysetAw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.23/swift-circuits-0.1.23.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym+btaY4XArQ1B4o/S7/zpYHR0ceRm6p570g4YWnEO1LH26m8QWBIkjpykEnYmm3iCBUQNxgjy8hLKznm6XHNEgg=\ntrusted comment: timestamp:1797672235\tfile:swift-circuits-0.1.23.apk\thashed\nlkACix9URK+fw5k3OmFwobr0gRaMXkMqM2SnlCx5XMzV641SvECu5Z07bdY4HmZrXpd5X8cLzrc34qM4NWY3Dg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.22",
+      "version": "0.1.23",
       "abi": 1,
-      "host_min": "0.1.22",
-      "host_fingerprint": "0b6a85019e06679e84a1d4b79ed01c0d",
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.22/swift-circuits-0.1.22-page-android.zip",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym7QrGMgqU4rNmtFScRDg9h5MrV/tiqkTejW1qOQPjPvNMZz+ibqzaa4LHUO/S/hUCf6/KGzzKOwEs25LAdvZtQ0=\ntrusted comment: timestamp:1797587313\tfile:swift-circuits-0.1.22-page-android.zip\thashed\nsmZ9lvlVr3FAsepoAhNAEwrEBC7p2/oFKGMxZkovEWOCeAF7I7U7Mkoa+JaOcUZb/SGPialKbs00qWQcPxkgDQ==\n"
+      "host_min": "0.1.23",
+      "host_fingerprint": "aaa384a3e3a6e7b1454a850479799f65",
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.23/swift-circuits-0.1.23-page-android.zip",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbymxR/M/KySX/JwP/n3cNO6VobUZwcM93e8Gt0KQJXMqFQ1+1Seo3NSHX6Wrxp1TEZn9yXsx4luJXlkmWCO/nGQQM=\ntrusted comment: timestamp:1797672235\tfile:swift-circuits-0.1.23-page-android.zip\thashed\nG0++AFtBAKB7523XVDwFIQEQgULLhXnO04m9FKjh5Loe4UZGNCGjJ+x9/8spIDWVzb4bnHZx7gabQqN5OF4iCA==\n"
     }
   }
 }
