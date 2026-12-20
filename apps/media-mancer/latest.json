@@ -1,21 +1,21 @@
 {
-  "version": "0.1.20",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last development release:\n- chore: lock the g3-ui 0.9 releases from crates.io\n- refactor: ButtonSize is ControlSize in g3-ui 0.9\n- refactor: let AppWrapper set the transition platform\n- refactor: move to g3-ui 0.9, g3-auth 0.5 and g3-brand 0.2\n- Built against g3-ui 0.9, g3-route-transitions 0.7.1, g3-auth 0.5, g3-charts 0.3 and g3-brand 0.2 where used.",
-  "pub_date": "2026-12-19T09:30:38Z",
+  "version": "0.1.21",
+  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build (no Play Store, App Store or TestFlight).\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n- Compiled against pushed g3 library mains: g3-ui@0c5caba, g3-native-plugins@37a7033\n\nChanges since the previous development build:\n- chore(release): media-mancer 0.1.21 (77db0ba)\n- fix(shell): follow g3-ui's rail at 64rem (ff6421c)\n- perf(db): index the shelves' orderings so browsing stops scanning media (65dfb13)\n- feat(brand): let Cloudflare cache the public app catalog for a minute (d362c81)\n- chore(deps): g3-auth 0.5.1, its queries named in traces (1c6e177)\n- fix(docker): give the cook the patched crates (30f7128)\n- feat(telemetry): name every query in traces (3ebcce8)\n- feat(telemetry): one trace from the page to the database (010c853)",
+  "pub_date": "2026-12-20T10:06:34Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.20/media-mancer-0.1.20.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSOppIwX4qL/I+E50hTF/JBo+dZPuNHoq9+f0/l72z7WZzXC8XqY4n9EhHlG46mA62OnZvjQrgiCTg9JZDD+/tgs=\ntrusted comment: timestamp:1797672638\tfile:media-mancer-0.1.20.apk\thashed\nIUbfWHQRelyOwljv+msGOu2EQmKSmbjZ1odXONhpNTjU0IG7NA5lr0+EcTBKg2lMyjNeDlVXgKHn+oaCCaddAA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.21/media-mancer-0.1.21.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSMHqWJ6tY77DEtUBkxDcaSBQZ96vyRMj0sspo3DvuAS5jvaXaI4W/a9okItoh7P0eX+erIUqoiznu+ic2yjDQQY=\ntrusted comment: timestamp:1797761194\tfile:media-mancer-0.1.21.apk\thashed\n7WkcTh7ItQRRN+wQK0ZCfmDA9M/MHec9mq2B/CHg3q8kQLtib8F88/oz/a1lYff8CCo8znYMat+exIXaTXyCCQ==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.20",
+      "version": "0.1.21",
       "abi": 1,
-      "host_min": "0.1.20",
-      "host_fingerprint": "fbcca850afe4283f34cebe603ba7428d",
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.20/media-mancer-0.1.20-page-android.zip",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSO8J+5S0D99GBK+KUOpUXkoBeHkMLKl6LAYQgzBQjkZISrER8IwR4Y2nhNK/S8J//V91hwtp07ERn4yBS0qAVQw=\ntrusted comment: timestamp:1797672638\tfile:media-mancer-0.1.20-page-android.zip\thashed\nT9TmOgxaAzQtnMsgRyhYHo2zVYEhqusR4Rwvg9VeXfdPlfrebnCZYlTRmtyL7fkH0lLWamUbv84qeATLnDvrAg==\n"
+      "host_min": "0.1.21",
+      "host_fingerprint": "6e24eededa1c38f14c14b5cb7f1d4f3d",
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.21/media-mancer-0.1.21-page-android.zip",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSFC9gKhvQ0Qd+D9TD8qw8qihMyaCGV8V7Q0H8DN1Uh25hC/FDLOiIxSLv/Qi684YYj5UL+jsxMYOzcffWwf0Sgs=\ntrusted comment: timestamp:1797761194\tfile:media-mancer-0.1.21-page-android.zip\thashed\nYNK6xCTR2uJpQg5/JB24Wl2vFhMh/xxY8BWWsCdM0QIsbcCASk5OdLgjh3B9KclIds1AWGd/H6Ryu01iS+drCg==\n"
     }
   }
 }
