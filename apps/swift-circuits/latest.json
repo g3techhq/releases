@@ -1,21 +1,21 @@
 {
-  "version": "0.1.23",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last development release:\n- style: sort the ControlSize imports\n- chore: lock the g3-ui 0.9 releases from crates.io\n- refactor: ButtonSize is ControlSize in g3-ui 0.9\n- refactor: move to g3-ui 0.9\n- Built against g3-ui 0.9, g3-route-transitions 0.7.1, g3-auth 0.5, g3-charts 0.3 and g3-brand 0.2 where used.",
-  "pub_date": "2026-12-19T09:23:55Z",
+  "version": "0.1.24",
+  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build (no Play Store, App Store or TestFlight).\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n- Compiled against pushed g3 library mains: g3-ui@0c5caba, g3-native-plugins@37a7033\n\nChanges since the previous development build:\n- chore(release): swift-circuits 0.1.24 (b08601e)\n- feat(brand): let Cloudflare cache the public app catalog for a minute (75a8455)\n- chore(deps): g3-auth 0.5.1 and g3-payments 0.1.1, their queries named in traces (8fc5833)\n- chore: check shell scripts out with LF line endings (d2b1025)\n- feat(telemetry): one trace from the page to the database (901cd05)",
+  "pub_date": "2026-12-20T10:33:09Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.23/swift-circuits-0.1.23.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym+btaY4XArQ1B4o/S7/zpYHR0ceRm6p570g4YWnEO1LH26m8QWBIkjpykEnYmm3iCBUQNxgjy8hLKznm6XHNEgg=\ntrusted comment: timestamp:1797672235\tfile:swift-circuits-0.1.23.apk\thashed\nlkACix9URK+fw5k3OmFwobr0gRaMXkMqM2SnlCx5XMzV641SvECu5Z07bdY4HmZrXpd5X8cLzrc34qM4NWY3Dg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.24/swift-circuits-0.1.24.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym6PnQWBJGRCD1tqnjY0VV2tHOwWLH7E2zv/xMWOkyo8GBs4FpUaOkKAS4+vGlZOWCYXlx57G0x0AR6meSRp0rAs=\ntrusted comment: timestamp:1797762789\tfile:swift-circuits-0.1.24.apk\thashed\njvHM7DaPW15cc/BBewJDzkIUfChFvEIpXlgcJIQf1EWQwPOTg4bia42pUdMojZrADBfqMgZ/UluDm6QtOLxyAA==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.23",
+      "version": "0.1.24",
       "abi": 1,
-      "host_min": "0.1.23",
-      "host_fingerprint": "aaa384a3e3a6e7b1454a850479799f65",
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.23/swift-circuits-0.1.23-page-android.zip",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbymxR/M/KySX/JwP/n3cNO6VobUZwcM93e8Gt0KQJXMqFQ1+1Seo3NSHX6Wrxp1TEZn9yXsx4luJXlkmWCO/nGQQM=\ntrusted comment: timestamp:1797672235\tfile:swift-circuits-0.1.23-page-android.zip\thashed\nG0++AFtBAKB7523XVDwFIQEQgULLhXnO04m9FKjh5Loe4UZGNCGjJ+x9/8spIDWVzb4bnHZx7gabQqN5OF4iCA==\n"
+      "host_min": "0.1.24",
+      "host_fingerprint": "5e7fe85604c1021c0dcee94c6cfb8b8f",
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.24/swift-circuits-0.1.24-page-android.zip",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym5xPdAKRewP8Q9HjE2s6KxNRasx2MLSVJ2+/Uxe0jyytDBQp5m0nNeLfgzdoBMMIq3WPVwUhrFUjrho6n9a1rQk=\ntrusted comment: timestamp:1797762789\tfile:swift-circuits-0.1.24-page-android.zip\thashed\nW8/j5sKyEWC8P54HniX8n4+ETYaGaw+doPl/+ST0R9kvJHGX0/hGBfHInWi9vA0sSMrqYRytymH4slv0nhBSAQ==\n"
     }
   }
 }
