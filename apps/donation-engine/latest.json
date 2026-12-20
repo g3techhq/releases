@@ -1,21 +1,21 @@
 {
-  "version": "0.1.19",
-  "notes": "Debug-signed development build for sideloading (staging). Not a store build.\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n\nChanges since the last development release:\n- fix(deny): update advisory crates and ignore the unfixable ones\n- chore: lock the g3-ui 0.9 releases from crates.io\n- refactor: ButtonSize is ControlSize in g3-ui 0.9\n- chore(deps): move to g3-ui 0.9, g3-auth 0.5, g3-charts 0.3, g3-brand 0.2\n- Built against g3-ui 0.9, g3-route-transitions 0.7.1, g3-auth 0.5, g3-charts 0.3 and g3-brand 0.2 where used.",
-  "pub_date": "2026-12-19T09:32:53Z",
+  "version": "0.1.20",
+  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build (no Play Store, App Store or TestFlight).\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n- Compiled against pushed g3 library mains: g3-ui@0c5caba, g3-native-plugins@37a7033\n\nChanges since the previous development build:\n- chore(release): donation-engine 0.1.20 (fcd2821)\n- feat(brand): let Cloudflare cache the public app catalog for a minute (9d0290e)\n- chore(deps): g3-auth 0.5.1, its queries named in traces (5b91d63)\n- fix(docker): give the cook the patched crates (255fcbb)\n- feat(telemetry): one trace from the page to the database (1a15dee)",
+  "pub_date": "2026-12-20T10:22:51Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.19/donation-engine-0.1.19.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2rWvPY0HAk0Hg1ywJCdftK25J6LTOWMfepDMEMopvChP9mTElfzxIhHrDBvtHpUAkWLKHRn3M+HB3TDY2aR33QY=\ntrusted comment: timestamp:1797672773\tfile:donation-engine-0.1.19.apk\thashed\nADnJJgK+ykvEh5fUPbTjYFCUh8qGcJ/8clGCLClYrE23Lw0k27TxJFvWTiQn4HU83PlqOOTLYz89OrY1thGUAQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.20/donation-engine-0.1.20.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2k9a6f+zaqEinMNpuhErZsptpW2eyixn6XqoNBPI8xBXgNZ358V+g4aYEazJWI21OQ0chxfHgL82RQHjEvLXmgM=\ntrusted comment: timestamp:1797762171\tfile:donation-engine-0.1.20.apk\thashed\nwWZOQ4Mdup4QtbSSmkYnrEiBCGmqlU5phHzc5hLuesybZdw7fjeehMXWMzBiFDSOVegs1EJON/IXMw50k99tCQ==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.19",
+      "version": "0.1.20",
       "abi": 1,
-      "host_min": "0.1.19",
-      "host_fingerprint": "a691d0ea376b605d963833bd476b3c79",
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.19/donation-engine-0.1.19-page-android.zip",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2tLnASAjssIc6O/pqUbonB94ixxCMjCX2YS/3GO1VgHf0YACofWzcf7u637U2wJ89xLPcyqwuY9vaRgcaHDKeg8=\ntrusted comment: timestamp:1797672773\tfile:donation-engine-0.1.19-page-android.zip\thashed\nM+3iNRh9CcF8ORfZWgT7n8H48tNVsAFCpF697OFA64U25yXsHu5LBDqDgY+i5hThvJRD6A8s6yAsDTa56CP7Dw==\n"
+      "host_min": "0.1.20",
+      "host_fingerprint": "c1eda782137653988373851e7d122eab",
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.20/donation-engine-0.1.20-page-android.zip",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2pfg2phGVf0eQVBelgBFpNpAKGEtnHRZtS/Fg3KHq1RhE3gwDHzWnLyCpt7qUTTB0Ywa5BFb8klzwyJA2Po7bAo=\ntrusted comment: timestamp:1797762171\tfile:donation-engine-0.1.20-page-android.zip\thashed\nsUSkgQKbZN8934m/QrJeugcTKSNUtOMocWQWbQpUl6+lwD7ukk0AE1oR+41Ge51vxbh/gKjnxLKHAg294n5LDQ==\n"
     }
   }
 }
