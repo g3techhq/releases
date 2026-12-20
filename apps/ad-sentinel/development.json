@@ -1,21 +1,21 @@
 {
-  "version": "0.1.20",
+  "version": "0.1.21",
   "notes": "Debug-signed dev build for sideloading, with the in-app updater; not for Play.\nNo backend: the app reads only the staging catalog (https://staging-catalog.g3tech.net).\nAlso attached: the Google TV overlay app (sideload it; it does not update itself).",
-  "pub_date": "2026-12-19T09:42:26Z",
+  "pub_date": "2026-12-20T11:39:53Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.20/ad-sentinel-0.1.20.apk",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zVJOrBSWmfimOAYSf3ohzwa68cb9YEjsUT1tBXqmN8pctGkXB+6vkVEQgBnN7fMPONrwMHdDXj1oR357KpnMMAA=\ntrusted comment: timestamp:1797673346\tfile:ad-sentinel-0.1.20.apk\thashed\ns6b6r+zIdmZduPAtoNBb7+UOar94O5LJc3UVrvcRahCLhB6n7Pwux3EKyourqjWHpyM/8BuXfSrlhGaTExl/Dw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.21/ad-sentinel-0.1.21.apk",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zU1Og8kMOiVYTSYrBxUX5q4yuVu72QGOSijkuamiqfOb6oTsbWdZeUzq4hVPqte89UghvfHQfmPTxNlOmcBPEws=\ntrusted comment: timestamp:1797766793\tfile:ad-sentinel-0.1.21.apk\thashed\nk6bTDxZr6qcoOIYPiTnuNgqA78ZLIV9SwN27HpFCl82ChdMKf8rG+VhV3J+f515EUHIZLnZnSjjO7bpGtkaMCA==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.20",
+      "version": "0.1.21",
       "abi": 1,
       "host_min": "0.1.20",
       "host_fingerprint": "85c95dfa3ad664b7ad907f60d7996a09",
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.20/ad-sentinel-0.1.20-page-android.zip",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zf7updI3kGNTZji7mcfvf7vefBkczhWs2qp+vjLviokjGcodn9MFRbfEvIj3+ShKEXlX95srF6PON1jRqRkqngg=\ntrusted comment: timestamp:1797673346\tfile:ad-sentinel-0.1.20-page-android.zip\thashed\nzUEVU1Yj8GwgydKJXEkvWgEeMbQMc+W6TZviyVTEHFktTwgYg/GzpCsWijxMEr2xWJBbAcaW6/4aAs4DyoicCQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.21/ad-sentinel-0.1.21-page-android.zip",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zf2wSTNhtI93C+R3RM//63QaobUfz/+qXo+A8Z+bL8OaE4ZDeO857ng9T3zk2/qIKBVGr7Um2i9ayT0BaZ0TJwA=\ntrusted comment: timestamp:1797766793\tfile:ad-sentinel-0.1.21-page-android.zip\thashed\njvvJkx1pxf3TjiznEZqlxaven/dX+LEqM22T2M+IrPKo1fQuZlgH3/uULOCSgU5z8hOrkBGwdmcv+pcNzP7sBw==\n"
     }
   }
 }
