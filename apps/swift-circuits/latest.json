@@ -1,21 +1,21 @@
 {
-  "version": "0.1.24",
-  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build (no Play Store, App Store or TestFlight).\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n- Compiled against pushed g3 library mains: g3-ui@0c5caba, g3-native-plugins@37a7033\n\nChanges since the previous development build:\n- chore(release): swift-circuits 0.1.24 (b08601e)\n- feat(brand): let Cloudflare cache the public app catalog for a minute (75a8455)\n- chore(deps): g3-auth 0.5.1 and g3-payments 0.1.1, their queries named in traces (8fc5833)\n- chore: check shell scripts out with LF line endings (d2b1025)\n- feat(telemetry): one trace from the page to the database (901cd05)",
-  "pub_date": "2026-12-20T10:33:09Z",
+  "version": "0.1.25",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging-swiftcircuits.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.24:\n- fix(release): every workspace member's lock entry at 0.1.25\n- chore(release): swift-circuits 0.1.25\n- fix(deps): add the SurrealDB 4.1.2 patch series\n- chore(deps): SurrealDB 4.1.2\n- feat(server): pool SurrealDB connections (g3-auth 0.6)\n- fix(server): wait for SurrealDB at startup, then exit instead of serving offline\n- perf(legal): send the page only the documents its set names\n- chore(deps): g3-telemetry 0.1.2, request lines only for refusals, faults and slow requests",
+  "pub_date": "2026-12-21T11:43:49Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.24/swift-circuits-0.1.24.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym6PnQWBJGRCD1tqnjY0VV2tHOwWLH7E2zv/xMWOkyo8GBs4FpUaOkKAS4+vGlZOWCYXlx57G0x0AR6meSRp0rAs=\ntrusted comment: timestamp:1797762789\tfile:swift-circuits-0.1.24.apk\thashed\njvHM7DaPW15cc/BBewJDzkIUfChFvEIpXlgcJIQf1EWQwPOTg4bia42pUdMojZrADBfqMgZ/UluDm6QtOLxyAA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.25/swift-circuits-0.1.25.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym/NSpnCq2IyicZy+Sth7DbiMKuEtGlyBA5BWuVQI6nmo2fSfhvNQmkKgfhgMohTO8J8ehIPImQOevyIjcmo2wgM=\ntrusted comment: timestamp:1797853429\tfile:swift-circuits-0.1.25.apk\thashed\nN4gqjlrUONJclRyxaUri2e+pYgJJ4gz+ofxUDX/B/hEJGEXffr+ZLyYb9bzLWMBjC+DZS5Km/ie2hCAnso0gBQ==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.24",
+      "version": "0.1.25",
       "abi": 1,
-      "host_min": "0.1.24",
-      "host_fingerprint": "5e7fe85604c1021c0dcee94c6cfb8b8f",
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.24/swift-circuits-0.1.24-page-android.zip",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym5xPdAKRewP8Q9HjE2s6KxNRasx2MLSVJ2+/Uxe0jyytDBQp5m0nNeLfgzdoBMMIq3WPVwUhrFUjrho6n9a1rQk=\ntrusted comment: timestamp:1797762789\tfile:swift-circuits-0.1.24-page-android.zip\thashed\nW8/j5sKyEWC8P54HniX8n4+ETYaGaw+doPl/+ST0R9kvJHGX0/hGBfHInWi9vA0sSMrqYRytymH4slv0nhBSAQ==\n"
+      "host_min": "0.1.25",
+      "host_fingerprint": "c4b0458198798716cdae90eb3ff97567",
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.25/swift-circuits-0.1.25-page-android.zip",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbymwTqy8yAyLYdgR43xARhubOt6KH07Erv0KXPOdxtkyfkgBIALO01jh2u9hn25VStqKtSoj6cPq8za3feBZVFkAI=\ntrusted comment: timestamp:1797853429\tfile:swift-circuits-0.1.25-page-android.zip\thashed\nCXRsHohtXvsvahOV+HPmFztEJYLKXHPIqPE6u8MEw3b7BLgQy+5LKUAqTacRwF5ioiXFH1klMuh7v44/dSztCA==\n"
     }
   }
 }
