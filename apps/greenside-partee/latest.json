@@ -1,21 +1,21 @@
 {
-  "version": "0.1.22",
-  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build (no Play Store, App Store or TestFlight).\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n- Compiled against pushed g3 library mains: g3-ui@0c5caba, g3-native-plugins@37a7033\n\nChanges since the previous development build:\n- chore(release): greenside-partee 0.1.22 (c416ac1)\n- fix(live-game): keep the scorecards on a grid (c36e1c9)\n- feat(brand): let Cloudflare cache the public app catalog for a minute (12d572d)\n- chore(deps): g3-auth 0.5.1 and g3-payments 0.1.1, their queries named in traces (621c026)\n- fix(docker): give the cook the patched crates (ed777fe)\n- feat(telemetry): one trace from the page to the database (3c0de4b)",
-  "pub_date": "2026-12-20T09:53:46Z",
+  "version": "0.1.23",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.22:\n- chore(release): greenside-partee 0.1.23\n- chore(deps): SurrealDB 4.1.2\n- feat(server): pool SurrealDB connections (g3-auth 0.6)\n- perf(db): index the relations and start game lookups from them\n- perf(legal): send the page only the documents its set names\n- build(docker): cache target/ in BuildKit instead of cooking with cargo-chef\n- chore(deps): g3-telemetry 0.1.2, request lines only for refusals, faults and slow requests",
+  "pub_date": "2026-12-21T11:04:40Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.22/greenside-partee-0.1.22.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DvF0BxAXHIfmsvS7AtAGXEHoiXs95Tulc+KK/ypEGhzComHGA+r1+CLdtTQ3P4XA22BZCDBBY1UpW0oxTFRI3wo=\ntrusted comment: timestamp:1797760426\tfile:greenside-partee-0.1.22.apk\thashed\nzq858oS/0EoEC2uUENbZuTS79UE/xWEmpDrMCrVPsEJF81tGtHr6k9MxzbbNWnxaKtkgCMN/gI5G8A1Xr6fuDg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.23/greenside-partee-0.1.23.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DgElU3X5TTjwYOEPL7cAqSK60kwyLUZsffk1TpScdrAsd79+rTtRuUPbc6iZRrRxcdlXT2oefIyE+izWTO9khwY=\ntrusted comment: timestamp:1797851080\tfile:greenside-partee-0.1.23.apk\thashed\nE6wQc9PaWeMJGxwPKy1KJjPy/qKNQnCBIbi9ic1eyGwhT+Dy52bfJuCi126d31oOKUzpRDVRwAZuHs8urxhbAw==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.22",
+      "version": "0.1.23",
       "abi": 1,
-      "host_min": "0.1.22",
-      "host_fingerprint": "91631c1c6acf791e75734a568cb79ac6",
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.22/greenside-partee-0.1.22-page-android.zip",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DjUk7v/jvn9JQ0TGpdfDAwBF1kcyc6S+B1odnqpD90HHwyFm2k0LbJuHUMrl4NSl8PprrJbCsPz2aMyvwL3KRg4=\ntrusted comment: timestamp:1797760426\tfile:greenside-partee-0.1.22-page-android.zip\thashed\nAtz6v4G5ru87+ppqM5v3FK5BDY6uSkn25+iZQ2USliPE+DN+kK7WZjoqrQ0HigMjqKfXk5/A8ZHvpbAwJL8zBQ==\n"
+      "host_min": "0.1.23",
+      "host_fingerprint": "ac3e9aa914cc0e889bceca0e948c6c07",
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.23/greenside-partee-0.1.23-page-android.zip",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4Dqk+sW4EBQ9iL6Accq7pcgVApoA0blX4OyAUV4sTjsNnpTxZvVmhr+X3Q4jmWnBztSDOijnwn+9oJNn7ODAt8AI=\ntrusted comment: timestamp:1797851080\tfile:greenside-partee-0.1.23-page-android.zip\thashed\nc11PguPmGjke53mqJF8qxreqEUqxkJcPYGTqmTi6gwcG4Yomp+xfYsknZ6mVLqEiQjy7a39Xdq3P2YTii+56Bw==\n"
     }
   }
 }
