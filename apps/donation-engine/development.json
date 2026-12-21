@@ -1,21 +1,21 @@
 {
-  "version": "0.1.20",
-  "notes": "Debug-signed development build for sideloading, targeting staging. Not a store build (no Play Store, App Store or TestFlight).\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development\n- Compiled against pushed g3 library mains: g3-ui@0c5caba, g3-native-plugins@37a7033\n\nChanges since the previous development build:\n- chore(release): donation-engine 0.1.20 (fcd2821)\n- feat(brand): let Cloudflare cache the public app catalog for a minute (9d0290e)\n- chore(deps): g3-auth 0.5.1, its queries named in traces (5b91d63)\n- fix(docker): give the cook the patched crates (255fcbb)\n- feat(telemetry): one trace from the page to the database (1a15dee)",
-  "pub_date": "2026-12-20T10:22:51Z",
+  "version": "0.1.21",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.20:\n- chore(deps): SurrealDB 4.1.2\n- chore(release): donation-engine 0.1.21\n- chore(deps): SurrealDB 4.1.2\n- feat(server): pool SurrealDB connections (g3-auth 0.6)\n- perf(db): index the return token so /donated stops reading every run\n- perf(legal): send the page only the documents its set names\n- build(docker): cache target/ in BuildKit instead of cooking with cargo-chef\n- chore(deps): g3-telemetry 0.1.2, request lines only for refusals, faults and slow requests",
+  "pub_date": "2026-12-21T11:19:19Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.20/donation-engine-0.1.20.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2k9a6f+zaqEinMNpuhErZsptpW2eyixn6XqoNBPI8xBXgNZ358V+g4aYEazJWI21OQ0chxfHgL82RQHjEvLXmgM=\ntrusted comment: timestamp:1797762171\tfile:donation-engine-0.1.20.apk\thashed\nwWZOQ4Mdup4QtbSSmkYnrEiBCGmqlU5phHzc5hLuesybZdw7fjeehMXWMzBiFDSOVegs1EJON/IXMw50k99tCQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.21/donation-engine-0.1.21.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2oygdhjpD6HKJyoH+jO0hVX1UlF1bmIfnTNfh51CD6/mroHN04G3XEQtuEbKIBXGGSgSjXUj5KtOkBgMMebpoAI=\ntrusted comment: timestamp:1797851959\tfile:donation-engine-0.1.21.apk\thashed\nLZAlYMThaF7o7zQboClO8/IJEgc13ZItUMDUGKvydI5M035xuYqHMtUrzrJNCx6anxiqEXy50SkpG6OVYVQgBg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.20",
+      "version": "0.1.21",
       "abi": 1,
-      "host_min": "0.1.20",
-      "host_fingerprint": "c1eda782137653988373851e7d122eab",
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.20/donation-engine-0.1.20-page-android.zip",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2pfg2phGVf0eQVBelgBFpNpAKGEtnHRZtS/Fg3KHq1RhE3gwDHzWnLyCpt7qUTTB0Ywa5BFb8klzwyJA2Po7bAo=\ntrusted comment: timestamp:1797762171\tfile:donation-engine-0.1.20-page-android.zip\thashed\nsUSkgQKbZN8934m/QrJeugcTKSNUtOMocWQWbQpUl6+lwD7ukk0AE1oR+41Ge51vxbh/gKjnxLKHAg294n5LDQ==\n"
+      "host_min": "0.1.21",
+      "host_fingerprint": "ae963714ab6a71dd9ab530758ff7c780",
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.21/donation-engine-0.1.21-page-android.zip",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2hYKBhWW3ScckrZLNyVQdJNyfYirFLlUeTLK/MrMpl9ztM6YSvnEbD+eSAYlFZ/1Q04sVS1tFuOioWWfEXLF0AI=\ntrusted comment: timestamp:1797851959\tfile:donation-engine-0.1.21-page-android.zip\thashed\nlfBnuP32HwqihFa+0ih9UTd+IU/jyDPS1Bq0WqCOVMSw2Qgg6XTTG5t8ZymWpNK5aNAzAr8kGAsZ7v17mBq2CA==\n"
     }
   }
 }
