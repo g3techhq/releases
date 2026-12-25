@@ -1,31 +1,33 @@
 {
-  "version": "0.1.1",
-  "notes": "Development build for staging, for direct install. Not a store release.\n\n- Hosted: the app's web build now runs inside the WebView, beside a native host.\n- Over-the-air pages: this release carries its page beside the app, and later page-only releases install without a new app (served from the next launch).",
-  "pub_date": "2026-12-12T23:37:41Z",
+  "version": "0.1.2",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: none (this build has no server)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.1:\n- Doubtful bars are listed beside the music, and incoming notes line up with the keys.\n- Photographed pages are leveled by their staves, and the reader was trained on real photos.\n- Practice follows a player who goes back a few bars. \"Listening\" waits for the microphone.\n- After the trial, viewing and export stay; playing needs the app. New look and icons.",
+  "pub_date": "2026-12-25T18:04:58Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1.apk",
-      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj9io9HPxzcqGvlwGPz8Tzmu3qMikdBAxmFg4vsYQHjR76u3J2TBzF9fVDsvC/AfPDNPMj8VmWluQOVz6h9vPUgU=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1.apk\thashed\ncYiIc0Dio9hLKNyYiVg9WbDgkwx8IINVRZVI9A1rZjnTjyoefJfWumB7Y/JOCygXv/e7BCs/wv8efMBw9kkhAQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.2/keyscribe-0.1.2.apk",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj14UzoTv5cjvhfda8V520Pke4j+ebWEOZtQwsMRcS0pVuuNWkjj23WBPmwiNayagHJWTqj4kIAll0iB9KCQOYwU=\ntrusted comment: timestamp:1798221898\tfile:keyscribe-0.1.2.apk\thashed\nM1/oXA52yDNuIhltIH3Azv5OYCo1n9iaDurYLQL7cThCEL/RkhlVioHkpSmjh5hVMy/cXhPyo7yqThB4wy5HDQ==\n"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1-setup.zip",
-      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj7SUThoDfzVvlfmD7yA+mbrnulAtGZbYQ3j8Xb6q3Fq+zySi6GkjcaIk5lL3ZfX69RHXem6JGbS9uBwl/xdUnQ8=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1-setup.zip\thashed\nFlvTc/FQ8rJnvEJefMwMQCZjAO7S/oHUFAA5Vie+9UUCq4/4JjZPW+4KOD5c4V0euqj9pWicbd2c3LyGu6JgBA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.2/keyscribe-0.1.2-setup.zip",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj34tRfnyBK1AfDlh+hZ3PplZNSky76yYt3D0aCExb2sLTnp3JbJ7t6gK1qDk45j09qNWvWAiGw0SCA4w7COuCg0=\ntrusted comment: timestamp:1798221898\tfile:keyscribe-0.1.2-setup.zip\thashed\nC0taA5HB+UCNgNQt8E74iZkMW0ebShsUS/DkWDTj+vL4F0+FIgGjYoE20wH3SGh0Ns9qT5gSHrn0pgV3W9dxDg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.1",
+      "version": "0.1.2",
       "abi": 1,
-      "host_min": "0.1.1",
-      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1-page-android.zip",
-      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj0S26qsEIIHqwXMocKws7fSHUNld/efin47aw/b5mERR/kSv+3IWMylAH1/ag1VBhMx+5AkA+vZmr4fYvCvT/QA=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1-page-android.zip\thashed\nNggymXL8pfeMBnieeA2uG4Ghj0t5zVjLpqS4lX40UiKOUH9f6uyJF4uY72HRfs8f3eFAlxLQ4TnVvVsEqnnBAw==\n"
+      "host_min": "0.1.2",
+      "host_fingerprint": "9a9acc39e6d34a3fb23e9932a9058dd1",
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.2/keyscribe-0.1.2-page-android.zip",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj0/ws37YuvGYcp8eLou1qta1kvJ/RIS9sHsQBCMpNIZJwRvUcQxVvOFFlZTeigi+ZoiwTms8YDHSISxK789AagI=\ntrusted comment: timestamp:1798221898\tfile:keyscribe-0.1.2-page-android.zip\thashed\npEUO5Lq4WxAAd4AiUhnlPQMo40GkAm2ABVsFKTOPQWnwVf46jDWzGDQYFST6xHrsdoV2Npzo0EEUCTdmN0G1Bw==\n"
     },
     "windows": {
-      "version": "0.1.1",
+      "version": "0.1.2",
       "abi": 1,
-      "host_min": "0.1.1",
-      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.1/keyscribe-0.1.1-page-windows.zip",
-      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcjxsX6ygGrV5VskjOqyIq5cWUxLWAfDnDaEV50p1sHK1BJPcBPnUynzc4gmm/ihBYM3kSCzA8dvYuHYEfnxOmJA0=\ntrusted comment: timestamp:1797118661\tfile:keyscribe-0.1.1-page-windows.zip\thashed\n4yihSZ3Hjekfee9TTAF2UeH+utQ46t9JC474MRBx4ycxQpOuoZjxlJYHiJMMSE9GK+TtAEB3Oax8nwMd2e/TBg==\n"
+      "host_min": "0.1.2",
+      "host_fingerprint": "9a9acc39e6d34a3fb23e9932a9058dd1",
+      "url": "https://github.com/g3techhq/releases/releases/download/keyscribe-v0.1.2/keyscribe-0.1.2-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 8F1C20EFE82A344A\nRURKNCro7yAcj7zlKZx79PVhKu6dbqMDN0fmz2DjgX3ixe5hHuOogDAWu4wdkuwudRH1Lmwhacw95YOlMA4yjVQzcqBEnHGPEQk=\ntrusted comment: timestamp:1798221898\tfile:keyscribe-0.1.2-page-windows.zip\thashed\nndXK/tMyvHGebfFzXOi6lnZI9+SB+J7Tz8qSr5nAVzFGC9iprmarCQBZCehQLRWlUBgSJC/C81LBrdyOkYKsBg==\n"
     }
   }
 }
