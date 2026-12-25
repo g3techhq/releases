@@ -1,21 +1,21 @@
 {
-  "version": "0.1.23",
-  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.22:\n- chore(release): greenside-partee 0.1.23\n- chore(deps): SurrealDB 4.1.2\n- feat(server): pool SurrealDB connections (g3-auth 0.6)\n- perf(db): index the relations and start game lookups from them\n- perf(legal): send the page only the documents its set names\n- build(docker): cache target/ in BuildKit instead of cooking with cargo-chef\n- chore(deps): g3-telemetry 0.1.2, request lines only for refusals, faults and slow requests",
-  "pub_date": "2026-12-21T11:04:40Z",
+  "version": "0.1.24",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.23:\n- Security: the app now checks the server's certificate. Every earlier version accepted any certificate.\n- A round ended early, or left, settles its bet on the holes that were finished.\n- Scores wait on the phone until they are sent, and a launch without signal opens with its player.\n- The course map follows quick taps and asks for the location once.\n- Return on the keyboard sends the sign-in forms; account data and receipts are handed over as files.\n- New look, icons and start colors.\n\nMade for the matching server version; an older staging server may refuse some pages.",
+  "pub_date": "2026-12-25T18:27:20Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.23/greenside-partee-0.1.23.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DgElU3X5TTjwYOEPL7cAqSK60kwyLUZsffk1TpScdrAsd79+rTtRuUPbc6iZRrRxcdlXT2oefIyE+izWTO9khwY=\ntrusted comment: timestamp:1797851080\tfile:greenside-partee-0.1.23.apk\thashed\nE6wQc9PaWeMJGxwPKy1KJjPy/qKNQnCBIbi9ic1eyGwhT+Dy52bfJuCi126d31oOKUzpRDVRwAZuHs8urxhbAw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.24/greenside-partee-0.1.24.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4Dj99I5C1OZyM55hbfBrviJl9aBzsPewSPpjAqPRZ5YtlbVLJPDnveDOxDoZ+/RR732NuBY7preF1YThXIypuFAo=\ntrusted comment: timestamp:1798223240\tfile:greenside-partee-0.1.24.apk\thashed\nvxK4XlW0wcgHuwPPfVxUBLN5avLti9XsEhF0iTJ44lY2IFrWDTWmp/WTkn0FklDgqZS3x0wgq2ZDOLGr0HxUAg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.23",
+      "version": "0.1.24",
       "abi": 1,
-      "host_min": "0.1.23",
-      "host_fingerprint": "ac3e9aa914cc0e889bceca0e948c6c07",
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.23/greenside-partee-0.1.23-page-android.zip",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4Dqk+sW4EBQ9iL6Accq7pcgVApoA0blX4OyAUV4sTjsNnpTxZvVmhr+X3Q4jmWnBztSDOijnwn+9oJNn7ODAt8AI=\ntrusted comment: timestamp:1797851080\tfile:greenside-partee-0.1.23-page-android.zip\thashed\nc11PguPmGjke53mqJF8qxreqEUqxkJcPYGTqmTi6gwcG4Yomp+xfYsknZ6mVLqEiQjy7a39Xdq3P2YTii+56Bw==\n"
+      "host_min": "0.1.24",
+      "host_fingerprint": "9e6f9247cbac171af299bc8a2aae25cd",
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.24/greenside-partee-0.1.24-page-android.zip",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DksASis73WIVSHDXeiIiyUzdRyma/4cM/g9EJA3uRhagP6EKIRiwAbAb8NgLxY/sedKNfJhwKAtl3zmd/WeQtQo=\ntrusted comment: timestamp:1798223240\tfile:greenside-partee-0.1.24-page-android.zip\thashed\n74FhMY88rKMbouScqTrI53mdUSPtCtNNR8bSgwYFIFQuP9M+/OHTD2UOk09J5uhpx9lZEq4gsrhZh2gr1pwwAw==\n"
     }
   }
 }
