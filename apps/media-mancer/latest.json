@@ -1,21 +1,21 @@
 {
-  "version": "0.1.22",
-  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.21:\n- chore(release): media-mancer 0.1.22\n- chore(deps): SurrealDB 4.1.2\n- feat(server): pool SurrealDB connections (g3-auth 0.6)\n- perf(legal): send the page only the documents its set names\n- build(docker): cache target/ in BuildKit instead of cooking with cargo-chef\n- chore(deps): g3-telemetry 0.1.2, request lines only for refusals, faults and slow requests\n- perf(auth): keep signed-in accounts in memory; the epoch check still revokes\n- perf(legal): remember full agreements for a minute instead of querying each request\n- perf(search): find catalog titles through a full-text index",
-  "pub_date": "2026-12-21T11:32:34Z",
+  "version": "0.1.23",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging-mediamancer.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.22:\n- Security: the app now checks the server's certificate. Every earlier version accepted any certificate.\n- Quick ratings to start with, and Ratings is its own tab. Review drafts are kept.\n- The content filter no longer refuses Russian, Greek, Thai and other languages. What you report disappears for you at once.\n- Exports and receipts are handed over as files. Back, sign-in and sign-out leave no pages that can't load.\n- New look, icons and start colors.\n\nMade for the matching server version; an older staging server may refuse some pages.",
+  "pub_date": "2026-12-25T18:46:31Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.22/media-mancer-0.1.22.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSJdgxHzxuhhrxhaSQkV/4Z0xXgpapakQghcYTHjSlLF6QYCECEA/kVPRcH312kZRJbmAFJQyz8ws4J23LruwmAQ=\ntrusted comment: timestamp:1797852754\tfile:media-mancer-0.1.22.apk\thashed\nKki/TeZiZnuaJhEOTnrBhqr51dyU0jKiUny7ys5BXTCMG2VEoRm8KCW/Z1LXdi1b73ws2S1XCSl6A0WuwCNKDQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.23/media-mancer-0.1.23.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSPYuQUKVdvMohIH6aldQ47lZm5Vn5RUdLczyKNYo/QrPZxB2FisN0Y0R92YD6Wgjs79GvTLdYOrc3A/ceTxKxwo=\ntrusted comment: timestamp:1798224391\tfile:media-mancer-0.1.23.apk\thashed\n29IHJx/aCan5BY7p+wp3OB2HnSKHja1MQnVF7OKgliWsv62keiWKwo8+GhSm421dfzGhBTVf0dCQSi5VMyhLDQ==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.22",
+      "version": "0.1.23",
       "abi": 1,
-      "host_min": "0.1.22",
-      "host_fingerprint": "81f90b98c05b10b84d1e518de976c5cb",
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.22/media-mancer-0.1.22-page-android.zip",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSPR51PBnLArGcj84ufuPdVdiOXr3FQEA1/qxkWW8PSV9PHeZp5f7tpeI+Why6T7ca6NXSYrycKsQWwTyzvjSrAo=\ntrusted comment: timestamp:1797852754\tfile:media-mancer-0.1.22-page-android.zip\thashed\nXIPcTBG/gM6vr9szi7xVOxH4Yx32iUHqpzIybOQNiOBXNUdZpxt3bTaOWCmH6J/oqW2aVnUA4s3pNmypr80LCw==\n"
+      "host_min": "0.1.23",
+      "host_fingerprint": "a40480ed0e3f7552d864fe6a17abd404",
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.23/media-mancer-0.1.23-page-android.zip",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSNxDL12u7qLD7GV5hjL42VjcVsCCekyjl850clLZ+itM5vSeoFIJMvXbvcmmhV85/zWlx8dSUlLULW92vTmHIAI=\ntrusted comment: timestamp:1798224391\tfile:media-mancer-0.1.23-page-android.zip\thashed\nAFSrb/Ae57sIzonKkadJbZ3WgCCeQ0ZqZAA547NuB66SL3+qDWaq3+cFfWoahUqR2Xq+6WVsbW3UUoQzDHDJAg==\n"
     }
   }
 }
