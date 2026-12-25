@@ -1,21 +1,21 @@
 {
-  "version": "0.1.21",
-  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.20:\n- chore(deps): SurrealDB 4.1.2\n- chore(release): donation-engine 0.1.21\n- chore(deps): SurrealDB 4.1.2\n- feat(server): pool SurrealDB connections (g3-auth 0.6)\n- perf(db): index the return token so /donated stops reading every run\n- perf(legal): send the page only the documents its set names\n- build(docker): cache target/ in BuildKit instead of cooking with cargo-chef\n- chore(deps): g3-telemetry 0.1.2, request lines only for refusals, faults and slow requests",
-  "pub_date": "2026-12-21T11:19:19Z",
+  "version": "0.1.22",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging-donationengine.g3tech.net\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.21:\n- Security: the app now checks the server's certificate. Every earlier version accepted any certificate.\n- A plan shows its groups, and each group has its own page. One Every.org checkout can pay for the whole plan.\n- \"I donated\" and \"Skip\" act on the charity on screen; exports are handed over as files.\n- Sign-in links, sign-out, Back and scroll places behave. A start without the server opens with its user once it is back.\n\nMade for the matching server version; an older staging server may refuse some pages.",
+  "pub_date": "2026-12-25T18:35:43Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.21/donation-engine-0.1.21.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2oygdhjpD6HKJyoH+jO0hVX1UlF1bmIfnTNfh51CD6/mroHN04G3XEQtuEbKIBXGGSgSjXUj5KtOkBgMMebpoAI=\ntrusted comment: timestamp:1797851959\tfile:donation-engine-0.1.21.apk\thashed\nLZAlYMThaF7o7zQboClO8/IJEgc13ZItUMDUGKvydI5M035xuYqHMtUrzrJNCx6anxiqEXy50SkpG6OVYVQgBg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.22/donation-engine-0.1.22.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2pFnXnx0ZvENuTZNLg9B2lwyy3JlzOElbOYEsjKzNqo3fxO2+vvkUmrglCB8ZYBDr49F4CyEkX/HypKt1QLbJQs=\ntrusted comment: timestamp:1798223743\tfile:donation-engine-0.1.22.apk\thashed\neBR2kFyXPuLbo9LgU6iQwvRUzV3yoMVeu6PIcZ5xfSW4GNfHMAu4238cQdKtTpv5qsVC4WttFfb9M7Mg+fBeAw==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.21",
+      "version": "0.1.22",
       "abi": 1,
-      "host_min": "0.1.21",
-      "host_fingerprint": "ae963714ab6a71dd9ab530758ff7c780",
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.21/donation-engine-0.1.21-page-android.zip",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2hYKBhWW3ScckrZLNyVQdJNyfYirFLlUeTLK/MrMpl9ztM6YSvnEbD+eSAYlFZ/1Q04sVS1tFuOioWWfEXLF0AI=\ntrusted comment: timestamp:1797851959\tfile:donation-engine-0.1.21-page-android.zip\thashed\nlfBnuP32HwqihFa+0ih9UTd+IU/jyDPS1Bq0WqCOVMSw2Qgg6XTTG5t8ZymWpNK5aNAzAr8kGAsZ7v17mBq2CA==\n"
+      "host_min": "0.1.22",
+      "host_fingerprint": "8ddf7ed7180aabfd336d103691e6f63a",
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.22/donation-engine-0.1.22-page-android.zip",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2s/PdwZ9a07+j7o1KjhO80GgaL9CezOwWA3Zps+norLly+1idreRanbSezlItaA0856z0TZk1TOvq+dmLwn20w4=\ntrusted comment: timestamp:1798223743\tfile:donation-engine-0.1.22-page-android.zip\thashed\nbIEZFEn+AzTbKvo4XcPg85glRmdkJlvFzLdZhqSJnceP2wT3lPWrhbJxXkhhac3Jn06FDEHdII7xda5SH4g5BA==\n"
     }
   }
 }
