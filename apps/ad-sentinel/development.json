@@ -1,21 +1,21 @@
 {
-  "version": "0.1.23",
-  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: none (client-only app)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.22:\n- Return sends every form: a TV's or receiver's address, a TV's PIN and the license key.\n- The battery of the phone by the TV, and the words that its notifications are off, stay on the page.\n- A search that finds no way out names the local network permission, not only Wi-Fi.",
-  "pub_date": "2026-12-25T16:53:36Z",
+  "version": "0.1.24",
+  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: none (client-only app)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n- Also attached: the Google TV overlay app (sideload it; it does not update itself)\n\nChanges since 0.1.23:\n- The phone by the TV turns its screen with the phone, even with auto-rotate off. Before, a phone on its side saw the TV sideways: in the preview, and for everything that looks for ads. A screen marked before turns with it.\n- Marking the screen fits without scrolling: the checks and Save stay in view.\n- Settings starts with \"Link another phone\", which shows the code, or \"Scan a phone's code\" on the phone in your hand.\n- About and license shows your license key again, to use on another phone.",
+  "pub_date": "2026-12-27T07:08:46Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.23/ad-sentinel-0.1.23.apk",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zWf/5b+p2JHazdzbBqkrRt+cL2BD4dBhT8eoQhAZw59uTkcmnhGchby/fOYYSLkrxebYO9WtzsolSvJuw+iVlwc=\ntrusted comment: timestamp:1798217616\tfile:ad-sentinel-0.1.23.apk\thashed\nC3sIT9iDSzOh4e3BK+W7WbD8Cm04se9HGftRDjp2Kfn6tM3BC5CeWI1gAEdUGqxZAr6RnsOEBdJqEaLlOh9tAQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.24/ad-sentinel-0.1.24.apk",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zbdJHgud+H67el9L0iD8qM4drqGea6zA6mCzGBVOETU3m2CyV5XBJeAFalCtkm9NIc7BawM2KsIabGn4tKftbgs=\ntrusted comment: timestamp:1798355326\tfile:ad-sentinel-0.1.24.apk\thashed\nXDtlzetbOOTKqYE1QLZdQu5cM4t1MdnDf/QYa3ZSQQnymlUI13/xGq54sOoK8YzHGkh0PuO+0vIQ2aKUX19rBg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.23",
+      "version": "0.1.24",
       "abi": 1,
-      "host_min": "0.1.23",
-      "host_fingerprint": "22cca087914e853b5cc8623e3170c933",
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.23/ad-sentinel-0.1.23-page-android.zip",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zQxiTwBvPdUltiiD2g4zH3MBmCRao5uc+Tnvbb/SuaZeafkYUFScaSkxTSOQ2yIOMmMus5XCk8A1Cg4wsNY15Qs=\ntrusted comment: timestamp:1798217616\tfile:ad-sentinel-0.1.23-page-android.zip\thashed\n7vNe1blas4j+DYHkuUsERhYSRYUS/fsyki0WzN2Kuwki6xWUfhdVlvl1kL3/tafhgwXDf4Y+oPh1yw6uUTKxAg==\n"
+      "host_min": "0.1.24",
+      "host_fingerprint": "6ba83dca953185443ccc3a16cd9993e5",
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.24/ad-sentinel-0.1.24-page-android.zip",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zYDpbjTKBsYbvNKOzyZpXthnFJ8AA1dpDqRSn3j6PuFT+Ze0tI8lTFWRQDUFjHF+O79eq9VZpMH30qLs7QvwrQU=\ntrusted comment: timestamp:1798355326\tfile:ad-sentinel-0.1.24-page-android.zip\thashed\niOYYNIHp125Ja0BQkFDEdDD6ok72VS2Z8DwECF4u58XE34GjBpW4aP4bp1zlvrfM+XlY4Cx8FJCKJF/bc7rKDQ==\n"
     }
   }
 }
