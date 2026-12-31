@@ -1,21 +1,21 @@
 {
-  "version": "0.1.24",
-  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: none (client-only app)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n- Also attached: the Google TV overlay app (sideload it; it does not update itself)\n\nChanges since 0.1.23:\n- The phone by the TV turns its screen with the phone, even with auto-rotate off. Before, a phone on its side saw the TV sideways: in the preview, and for everything that looks for ads. A screen marked before turns with it.\n- Marking the screen fits without scrolling: the checks and Save stay in view.\n- Settings starts with \"Link another phone\", which shows the code, or \"Scan a phone's code\" on the phone in your hand.\n- About and license shows your license key again, to use on another phone.",
-  "pub_date": "2026-12-27T07:08:46Z",
+  "version": "0.1.25",
+  "notes": "Changes since 0.1.24:\n- Breaks end by themselves also with \"mute and dim\", \"picture off\" and \"other input\".\n- \"Unmute the TV\" works after the picture device failed, and with a TV that answers slowly.\n- A Roku that missed one mute is muted again at the next break.\n- The clock and icons at the top can be read in light and dark, and no longer cover the first card.",
+  "pub_date": "2026-12-31T17:25:49Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.24/ad-sentinel-0.1.24.apk",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zbdJHgud+H67el9L0iD8qM4drqGea6zA6mCzGBVOETU3m2CyV5XBJeAFalCtkm9NIc7BawM2KsIabGn4tKftbgs=\ntrusted comment: timestamp:1798355326\tfile:ad-sentinel-0.1.24.apk\thashed\nXDtlzetbOOTKqYE1QLZdQu5cM4t1MdnDf/QYa3ZSQQnymlUI13/xGq54sOoK8YzHGkh0PuO+0vIQ2aKUX19rBg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.25/ad-sentinel-0.1.25.apk",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zfXpwhVAHLz5JH+DloETJx75ffGLUGiYpibsYxW1V5XCCKnFysAJM0mrafSPTSlSzmcMeG9dN8m9WLPzUgLtugk=\ntrusted comment: timestamp:1798737949\tfile:ad-sentinel-0.1.25.apk\thashed\n/RxYKTKp3lAhpwXZVJl2j6NxMHYdb+v53ytrB45UC2gkeOxNK8GiNrEMMNEYunYpN5DqRDorYJS/+vP2ez0DDw==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.24",
+      "version": "0.1.25",
       "abi": 1,
-      "host_min": "0.1.24",
-      "host_fingerprint": "6ba83dca953185443ccc3a16cd9993e5",
-      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.24/ad-sentinel-0.1.24-page-android.zip",
-      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zYDpbjTKBsYbvNKOzyZpXthnFJ8AA1dpDqRSn3j6PuFT+Ze0tI8lTFWRQDUFjHF+O79eq9VZpMH30qLs7QvwrQU=\ntrusted comment: timestamp:1798355326\tfile:ad-sentinel-0.1.24-page-android.zip\thashed\niOYYNIHp125Ja0BQkFDEdDD6ok72VS2Z8DwECF4u58XE34GjBpW4aP4bp1zlvrfM+XlY4Cx8FJCKJF/bc7rKDQ==\n"
+      "host_min": "0.1.25",
+      "host_fingerprint": "87d2bae83b6f03712b642aee77b81050",
+      "url": "https://github.com/g3techhq/releases/releases/download/ad-sentinel-v0.1.25/ad-sentinel-0.1.25-page-android.zip",
+      "signature": "untrusted comment: signature from release key CD3E52D6653E5016\nRUQWUD5l1lI+zcfNGdu/BXHOjVnki/0jVGJPTucFOunaLLdOgCB1WUXuDP8pJASVEk8xAqi8RWmcz7XECUZHq7VmXja+3LPZigo=\ntrusted comment: timestamp:1798737949\tfile:ad-sentinel-0.1.25-page-android.zip\thashed\n1YBmAv7HNa1A8lEhUV31mJLVZGC5Fw6ArUfPDh+TAn7jHROcDcrrh57a03t02yQ6Df1rLxT3nNzZR8W1y+exCQ==\n"
     }
   }
 }
