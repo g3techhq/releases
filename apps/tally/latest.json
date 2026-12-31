@@ -1,21 +1,21 @@
 {
-  "version": "0.1.23",
-  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: none (client-only app)\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.22:\n- Make a backup with the old version first. After the update, look through \"Entries to check\".\n- Balances and net worth count downloads that wait in Review, and a sale of shares never seen bought counts as sold at cost.\n- A typed category or payee is no longer replaced by the first name that contains it.\n- Leaving Settings no longer stops a backup or restore halfway. Return saves in the dialogs.\n- The books open without a gigabyte of write buffer. New look and keyboard shortcuts.",
-  "pub_date": "2026-12-25T17:32:00Z",
+  "version": "0.1.24",
+  "notes": "Changes since 0.1.23:\n- Make a backup with the old version first. After the update, look through \"Entries to check\": it lists what an older version may have lost.\n- Tax reports: sales are short-term or long-term by the right dates, and IRA and 401(k) income stays out. Don't use the reports of 0.1.23.\n- Syncing, filing and importing go on when you leave their page, and a sync keeps what you changed meanwhile.\n- Restoring the oldest backup no longer deletes it, and two sets of books in one folder each have their own backups.\n- The budget goes on into the new year.",
+  "pub_date": "2026-12-31T17:59:20Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.23/tally-0.1.23-setup.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I8CwmQgEu/sS0GY9TMa0lgenAivC7BnJCNSGURQbclnM3XduYFJukGrd/uom+dvpMqFFhe/jA4jsLP4B4jQkxwg=\ntrusted comment: timestamp:1798219920\tfile:tally-0.1.23-setup.zip\thashed\n9n1v4KzUVO6/vQT7Y7oazOALj8sUCp4D4ecM4XnrzNji3TLRSUYCO1aVv/rmt6jM+gRY2Rf//33/AtoPpfGdAw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.24/tally-0.1.24-setup.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8IxJTQWHidal0pEQzdfyVkp5qbPIxPlduob3cvti/3qlu7N2EWiYjWwTYAo+7DTrfOEAujSZH1ENJ6ePGIG4a7gg=\ntrusted comment: timestamp:1798739960\tfile:tally-0.1.24-setup.zip\thashed\nr1wFk0qdK+AJ/swwava2eF10j/fVue5CB7wZaaSjqM4MN6DODC9eBDKWD2yyK+GtrbaBS90o+GIkbiquu/6xDA==\n"
     }
   },
   "pages": {
     "windows": {
-      "version": "0.1.23",
+      "version": "0.1.24",
       "abi": 1,
-      "host_min": "0.1.23",
-      "host_fingerprint": "673f91ad2617ec1447d252f6435076fe",
-      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.23/tally-0.1.23-page-windows.zip",
-      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8IwJtV0W2iTe7GJgaKEWSnsjhZoVY1KJWDxLJ0DdsupyyJ0Os76YhyLzwwSH5RVvXUWOM9+m2N0O6nkPB8mE8mA4=\ntrusted comment: timestamp:1798219920\tfile:tally-0.1.23-page-windows.zip\thashed\nmV8WQDBNxAmKn5thDCA59JfWJj9FuA95NFJivCFoHBEdQ8KAyyeWll6JeK68APbatBExWRCHjoD5D+oXZqLKBg==\n"
+      "host_min": "0.1.24",
+      "host_fingerprint": "efec704d642ca45a03c8d2a659ed81f4",
+      "url": "https://github.com/g3techhq/releases/releases/download/tally-v0.1.24/tally-0.1.24-page-windows.zip",
+      "signature": "untrusted comment: signature from release key 233CC31AD6624813\nRUQTSGLWGsM8I7pQqzsAZaEkjZuHTyAddcy6BmMCD6LWtzsTf9ClKvHypU7VYs1NuAi+syH2xYbjondlkvVQR1YU7KYQ7XNvVw8=\ntrusted comment: timestamp:1798739960\tfile:tally-0.1.24-page-windows.zip\thashed\noadR/1aM4hrWPhfuZMze90nC6OVAt3ZdBPAMwHDG0jYivhcVhbstrAyFNzNRgMkfC0lE/5sisiABs2IUKDWcAw==\n"
     }
   }
 }
