@@ -1,21 +1,21 @@
 {
-  "version": "0.1.24",
-  "notes": "Debug-signed development build for sideloading, not a store build. Hosted release build (`dx --hosted --release`) with its over-the-air page.\n\n- Backend: https://staging.greensidepartee.com\n- Catalog: https://staging-catalog.g3tech.net\n- Payments: https://staging-pay.g3tech.net\n- Update feed: development.json\n\nChanges since 0.1.23:\n- Security: the app now checks the server's certificate. Every earlier version accepted any certificate.\n- A round ended early, or left, settles its bet on the holes that were finished.\n- Scores wait on the phone until they are sent, and a launch without signal opens with its player.\n- The course map follows quick taps and asks for the location once.\n- Return on the keyboard sends the sign-in forms; account data and receipts are handed over as files.\n- New look, icons and start colors.\n\nMade for the matching server version; an older staging server may refuse some pages.",
-  "pub_date": "2026-12-25T18:27:20Z",
+  "version": "0.1.25",
+  "notes": "Changes since 0.1.24:\n- A guest who makes an email account keeps all rounds.\n- A bet typed just before Start counts.\n- One player can no longer end a round for everybody before it is complete.\n- Google and Apple sign-in say why when they can't finish.",
+  "pub_date": "2026-12-31T17:59:05Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.24/greenside-partee-0.1.24.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4Dj99I5C1OZyM55hbfBrviJl9aBzsPewSPpjAqPRZ5YtlbVLJPDnveDOxDoZ+/RR732NuBY7preF1YThXIypuFAo=\ntrusted comment: timestamp:1798223240\tfile:greenside-partee-0.1.24.apk\thashed\nvxK4XlW0wcgHuwPPfVxUBLN5avLti9XsEhF0iTJ44lY2IFrWDTWmp/WTkn0FklDgqZS3x0wgq2ZDOLGr0HxUAg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.25/greenside-partee-0.1.25.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DrlGFX3yIEHBlPPkcqEqV2JnJzRkLFF6TGKCHUL3pnmgtrfm0DWYkGa9j8F+AtfBzRt/allorTIhfX75cTjh8wQ=\ntrusted comment: timestamp:1798739945\tfile:greenside-partee-0.1.25.apk\thashed\nB5HB4RkfAXh13bqL4RBtfKP/ub2XKO+qKqmbBxqoIFcVA3RzN/dAiXf4zGpNcBO8M0qOzp2pMjKdEo2ISDxtBg==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.24",
+      "version": "0.1.25",
       "abi": 1,
-      "host_min": "0.1.24",
-      "host_fingerprint": "9e6f9247cbac171af299bc8a2aae25cd",
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.24/greenside-partee-0.1.24-page-android.zip",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DksASis73WIVSHDXeiIiyUzdRyma/4cM/g9EJA3uRhagP6EKIRiwAbAb8NgLxY/sedKNfJhwKAtl3zmd/WeQtQo=\ntrusted comment: timestamp:1798223240\tfile:greenside-partee-0.1.24-page-android.zip\thashed\n74FhMY88rKMbouScqTrI53mdUSPtCtNNR8bSgwYFIFQuP9M+/OHTD2UOk09J5uhpx9lZEq4gsrhZh2gr1pwwAw==\n"
+      "host_min": "0.1.25",
+      "host_fingerprint": "8cddedcc8ebe3bc274240c2e605b6898",
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.25/greenside-partee-0.1.25-page-android.zip",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DhFNVSYC+YNl7240DYvmdD0gxZIgvOer2SeRnCa3fqi3u3ETJVkmVtQKVd+i0DMVw3do4oVddbqMWO/xupkrRg8=\ntrusted comment: timestamp:1798739945\tfile:greenside-partee-0.1.25-page-android.zip\thashed\nRSumDHqiqyWcSeh6rYTJPmw4RjLfYn63fTy0fG3sFTnGA9j1zI+PSOeb/zGFKruufxIVEu4RoirsMZ98LNJXDQ==\n"
     }
   }
 }
