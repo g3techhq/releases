@@ -1,21 +1,21 @@
 {
-  "version": "0.1.25",
-  "notes": "Changes since 0.1.24:\n- A guest who makes an email account keeps all rounds.\n- A bet typed just before Start counts.\n- One player can no longer end a round for everybody before it is complete.\n- Google and Apple sign-in say why when they can't finish.",
-  "pub_date": "2026-12-31T17:59:05Z",
+  "version": "0.1.26",
+  "notes": "Changes since 0.1.24:\n- A guest who makes an email account keeps all rounds.\n- A bet typed just before Start counts.\n- One player can no longer end a round for everybody before it is complete.\n- Google and Apple sign-in say why when they can't finish.\n- Google sign-in works again. It was missing from 0.1.25, which was out for a few hours.",
+  "pub_date": "2026-12-31T18:21:12Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.25/greenside-partee-0.1.25.apk",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DrlGFX3yIEHBlPPkcqEqV2JnJzRkLFF6TGKCHUL3pnmgtrfm0DWYkGa9j8F+AtfBzRt/allorTIhfX75cTjh8wQ=\ntrusted comment: timestamp:1798739945\tfile:greenside-partee-0.1.25.apk\thashed\nB5HB4RkfAXh13bqL4RBtfKP/ub2XKO+qKqmbBxqoIFcVA3RzN/dAiXf4zGpNcBO8M0qOzp2pMjKdEo2ISDxtBg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.26/greenside-partee-0.1.26.apk",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DtIBDqPxEaVbdN/uFkOKaRCfiraCZjSgFMUDvkYqyNctxQm/A/rnpGLEE+ZTowE8EzV2fHp16ghH8oUrZKEY1QA=\ntrusted comment: timestamp:1798741272\tfile:greenside-partee-0.1.26.apk\thashed\n/PaVbCPL0hfizoU6BqXLhujVhQAmOXrRs/ZgSuTZPaSTCY9FkxJN3BpA8WQQoByA0x2DQeHvCQx714zGkV7aCA==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.25",
+      "version": "0.1.26",
       "abi": 1,
       "host_min": "0.1.25",
       "host_fingerprint": "8cddedcc8ebe3bc274240c2e605b6898",
-      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.25/greenside-partee-0.1.25-page-android.zip",
-      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DhFNVSYC+YNl7240DYvmdD0gxZIgvOer2SeRnCa3fqi3u3ETJVkmVtQKVd+i0DMVw3do4oVddbqMWO/xupkrRg8=\ntrusted comment: timestamp:1798739945\tfile:greenside-partee-0.1.25-page-android.zip\thashed\nRSumDHqiqyWcSeh6rYTJPmw4RjLfYn63fTy0fG3sFTnGA9j1zI+PSOeb/zGFKruufxIVEu4RoirsMZ98LNJXDQ==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/greenside-partee-v0.1.26/greenside-partee-0.1.26-page-android.zip",
+      "signature": "untrusted comment: signature from release key 0EF8469AC1C64D4E\nRUROTcbBmkb4DnmCQNqsudIRHpNIl6c/RdP7cQffesXCIQf3SZ69k/jrdA+wxWJSHJCmIqwsKDo6LazHT4gpaTAtl0Id6xoHOAE=\ntrusted comment: timestamp:1798741272\tfile:greenside-partee-0.1.26-page-android.zip\thashed\njI5CfTABzgnaxlmcpO6kG0IQQKCm+iR3H6oxBi5LbdMvRJZksoQvRI6KpWLH3497sJVFOTxpPgvHwU5CMdO0Dw==\n"
     }
   }
 }
