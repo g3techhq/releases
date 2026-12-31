@@ -1,21 +1,21 @@
 {
-  "version": "0.1.24",
-  "notes": "Changes since 0.1.23:\n- Tapping the stars keeps your review and tags, and an import no longer overwrites what you wrote in the app.\n- The link in the confirmation email signs you in, and signing in with Google or Apple finds the account you already have.\n- Lists and searches are faster.",
-  "pub_date": "2026-12-31T16:41:15Z",
+  "version": "0.1.25",
+  "notes": "Changes since 0.1.23:\n- Tapping the stars keeps your review and tags, and an import no longer overwrites what you wrote in the app.\n- The link in the confirmation email signs you in, and signing in with Google or Apple finds the account you already have.\n- Lists and searches are faster.\n- Google sign-in works again. It was missing from 0.1.24, which was out for a few hours.",
+  "pub_date": "2026-12-31T18:19:59Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.24/media-mancer-0.1.24.apk",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSBjYPb5Sh3ZzBc32TA4R1D4mEP7i3X2GgQO0HguUySo1cqANEfDFbJQleEPIax9xP+FMc90AqShnQLyje2nHewQ=\ntrusted comment: timestamp:1798735275\tfile:media-mancer-0.1.24.apk\thashed\nCi21u5rliTxwsbQxdAi667FFTnZZBIc6z7BZf+GW5jk6QZjJbcYgUdtP7/SdMucuRRPsTt+46akFNKgKZ8KZDw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.25/media-mancer-0.1.25.apk",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSL1PDNtNUz6HZLwtDNBz546yWTPnHmw+QPfsbAy60tbAMmvB/jZcVST+Aqh8MJCloq/8AxrgqS311NOQVxFbxwA=\ntrusted comment: timestamp:1798741199\tfile:media-mancer-0.1.25.apk\thashed\nigccqsjWb8VOZn83eh9x26x+OtVRwI99/SMypMWd/1gFp6PL5nsS7rgmTj1mGywJl2zHKqYA14vZhAqLYv8BDw==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.24",
+      "version": "0.1.25",
       "abi": 1,
       "host_min": "0.1.24",
       "host_fingerprint": "27737119cc415b17e45ad85a5501b64b",
-      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.24/media-mancer-0.1.24-page-android.zip",
-      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSMl8Xl4V34ZMkvQO0T7c6TtY+0mE7/eCh0wv13HL5MonNjsQVDuoHMY5qc9op/4lywT9adosxCHyQ3w8uqikKgI=\ntrusted comment: timestamp:1798735275\tfile:media-mancer-0.1.24-page-android.zip\thashed\njvdwc8RH785sPrIhPSFTNR7YfcX0NP+d/0uB4q1c7UGLrKfUCpYwACJ/hOt8xpdc95CQIHcrZfdI5J18O5K0Dw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/media-mancer-v0.1.25/media-mancer-0.1.25-page-android.zip",
+      "signature": "untrusted comment: signature from release key 48DFDA3BB8B0A4EE\nRUTupLC4O9rfSElTA9za0y7tUzpDqGItlynCv4ItB1M23aIS3Pwr7k6Ea1KSUghH1memHOfFrcVNK+0iY17cnfnjalzDuFC4Vw0=\ntrusted comment: timestamp:1798741199\tfile:media-mancer-0.1.25-page-android.zip\thashed\nbXSknmVRN/NaMed2cJxEJ9wsfZqWnM7PLC3nUB8Oe0f+tKOCqrVltrAKWZ5Bm25XUcmWujm7GfAgJBiRWnR4Bg==\n"
     }
   }
 }
