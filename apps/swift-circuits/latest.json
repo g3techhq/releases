@@ -1,21 +1,21 @@
 {
-  "version": "0.1.27",
-  "notes": "Changes since 0.1.26:\n- Somebody who already owns the game is never charged again.\n- Signing in no longer turns a muted game's music on.\n- Puzzles played signed out go to the first account that signs in on the device, and to nobody else.\n- Google and Apple sign-in say why when they can't finish.",
-  "pub_date": "2026-12-31T18:00:11Z",
+  "version": "0.1.28",
+  "notes": "Changes since 0.1.26:\n- Somebody who already owns the game is never charged again.\n- Signing in no longer turns a muted game's music on.\n- Puzzles played signed out go to the first account that signs in on the device, and to nobody else.\n- Google and Apple sign-in say why when they can't finish.\n- Google sign-in works again. It was missing from 0.1.27, which was out for a few hours.",
+  "pub_date": "2026-12-31T18:21:50Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.27/swift-circuits-0.1.27.apk",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym7NLBs9p1r4segHmbOiXB9ptzWgjZflLYOjxKZxDM5L8B5pHQwr6ke8DSxlAQEozzAu68EceBsNZbqgcenEezAM=\ntrusted comment: timestamp:1798740011\tfile:swift-circuits-0.1.27.apk\thashed\nhgGz0WA38bYKHnqSchMVXaMVKw84MK/e5Oavk1hKz4gut7EXn1zUI/DiIrzOlbK2I22OTD94Riueq89n4VhjAg==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.28/swift-circuits-0.1.28.apk",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym7gidb5y1OimVq+XkzUE00T0/3iLh89zrO21GUa7eTCWa5OlGaiQ6E49nM0rDl+S8RA7FyRo5rGp9/00KSvgqAY=\ntrusted comment: timestamp:1798741310\tfile:swift-circuits-0.1.28.apk\thashed\nQNcNFvx/rFT+S2EIYNf3XHyDViY7odR2EKO0IqPvOnecZ+fQc44YapkgLhOMUa5QvZ8d0tutfFbNyjWz0Nq0BA==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.27",
+      "version": "0.1.28",
       "abi": 1,
       "host_min": "0.1.27",
       "host_fingerprint": "3f1ecdfa0d1f57f5c4e043f3d283e825",
-      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.27/swift-circuits-0.1.27-page-android.zip",
-      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym4qFSXSnylElZQ4qLt+eKU+iZiwWtMs6htyjfvccf2hT96+ZBnko2onViLztzL4ktrl50Zafky5vVw/N2I2ivAw=\ntrusted comment: timestamp:1798740011\tfile:swift-circuits-0.1.27-page-android.zip\thashed\nfNJrqm2b7K10mlE4CbJH54COwV7WXVbNUBf6sX2pji/9JPND2D8RtGhw6Jolp2MEZxgMZNzsS/Cek8gCCsNjBA==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/swift-circuits-v0.1.28/swift-circuits-0.1.28-page-android.zip",
+      "signature": "untrusted comment: signature from release key 9BF2C63E1BAF011E\nRUQeAa8bPsbym+ZK7nOFjuR5bhM36/V6UZOmzq+BHMGHa4S4QUl33Rxf/fnO9kwhy5eXeJPA0p5AuGOnuOH/0hqwxBL2ZDA3ewo=\ntrusted comment: timestamp:1798741310\tfile:swift-circuits-0.1.28-page-android.zip\thashed\n5YsJoKNmHPDsROT6yg9ipO14xgrVbG4gduu3PEGvtgk/tp48NOd/wDsoJcqhHpAMy5RvdjiyLQSWDtdEU4AdCw==\n"
     }
   }
 }
