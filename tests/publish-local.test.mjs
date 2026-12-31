@@ -3,6 +3,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  alreadyOffered,
+  missingFiles,
   checkNewer,
   assertProductionCertificate,
   verifyReleaseApks,
@@ -421,4 +423,28 @@ test("a page alone is refused for a host that has changed", () => {
     );
   assert.equal(nextManifest(page("aaa"), { "p.zip": SIGNATURE }, "t", existing).pages.android.host_min, "1.0.0");
   assert.throws(() => nextManifest(page("bbb"), { "p.zip": SIGNATURE }, "t", existing), /full release/);
+});
+
+test("a release that stopped halfway is carried on with only when it holds the same files", () => {
+  const plan = planRelease(parseArgs([
+    "--app", "tally", "--version", "1.2.3", "--key", "k", "--source", "g3techhq/tally@abcdef1", "--channel", "development",
+    "--file", "windows-x86_64-nsis=out/tally.zip", "--page", "windows=out/page.zip", "--page-abi", "1", "--attach", "out/info.json",
+  ]));
+  const hashes = { "tally.zip": "sha256:1", "page.zip": "sha256:2", "info.json": "sha256:3" };
+  const asset = (name, digest) => ({ name, digest, state: "uploaded" });
+  const all = [asset("tally.zip", "sha256:1"), asset("tally.zip.minisig", "sha256:x"), asset("page.zip", "sha256:2"), asset("page.zip.minisig", "sha256:y"), asset("info.json", "sha256:3")];
+  const release = (changes = {}) => ({ isDraft: true, body: plan.pageNotes, assets: all, ...changes });
+
+  assert.deepEqual(missingFiles(plan, release(), hashes), []);
+  assert.deepEqual(missingFiles(plan, release({ assets: [{ ...all[0], state: "starter" }, ...all.slice(1)] }), hashes), ["tally.zip"]);
+  assert.throws(() => missingFiles(plan, release({ isDraft: false, assets: all.slice(1) }), hashes), /published without tally\.zip/);
+  assert.throws(() => missingFiles(plan, release(), { ...hashes, "tally.zip": "sha256:9" }), /with another tally\.zip/);
+  assert.throws(() => missingFiles(plan, release({ assets: [asset("tally.zip", null)] }), hashes), /with another tally\.zip/);
+  assert.throws(() => missingFiles(plan, release({ assets: [...all, asset("other.apk", "sha256:4")] }), hashes), /not part of this one: other\.apk/);
+  assert.throws(() => missingFiles(plan, release({ body: "Built from g3techhq/tally@abcdef12." }), hashes), /not built from/);
+
+  const feed = { version: "1.2.3", platforms: { "windows-x86_64-nsis": { url: `${plan.baseUrl}/tally.zip` } }, pages: { windows: { url: `${plan.baseUrl}/page.zip` } } };
+  assert.equal(alreadyOffered(plan, feed), true);
+  assert.equal(alreadyOffered(plan, { ...feed, pages: {} }), false);
+  assert.equal(alreadyOffered(plan, undefined), false);
 });

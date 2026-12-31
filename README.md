@@ -154,6 +154,11 @@ and only then writes `apps/<app>/latest.json`, commits
 `release(<app>): <version> on latest` and pushes to `main`, pulling with
 rebase and retrying if another release got there first.
 
+When it stops halfway, run the same command with the same files again. A
+release made from the same `--source` and holding the same files (compared by
+SHA-256) is carried on with: a draft is completed and published, or only the
+feed is written. Anything else under the tag is refused.
+
 `--notes` goes on the release page and into `latest.json`; `--source`
 adds "Built from <repo@sha>" to the release page only. `--prerelease`
 marks the GitHub release as a pre-release, but `latest.json` still points

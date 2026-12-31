@@ -36,11 +36,18 @@
 // keeping the app's builds as they are: for a change to the page only, with
 // no new host function, host route, plugin or native dependency.
 //
+// When it stopped halfway, run it again with the same files: a release made
+// from the same --source and holding the same files (compared by SHA-256) is
+// carried on with, so a draft is completed and published, or only the feed is
+// written. Anything else under the tag is refused.
+//
 // Run it from a clean checkout of this repository on main (not needed with
 // `--manifest asset`). `--dry-run` signs into a temporary folder and prints
 // what it would do, creating nothing.
 import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import {
+  createReadStream,
   existsSync,
   mkdirSync,
   mkdtempSync,
@@ -329,6 +336,7 @@ export function planRelease(options, notesText) {
     repo,
     manifest,
     target,
+    source: options.source,
     title: `${options.name ?? displayName(app)} ${version}${options.pageOnly ? " (page)" : ""}`,
     baseUrl: downloadBase(repo, tag),
     channel,
@@ -475,20 +483,64 @@ export function run(command, args, { cwd, allowFailure = false } = {}) {
 
 const NOT_FOUND = /not found|HTTP 404/i;
 
-/** Whether a tag or a release (drafts included) already has this name. */
-function tagTaken(tag, repo) {
-  const ref = run("gh", ["api", `repos/${repo}/git/ref/tags/${tag}`], { allowFailure: true });
-  if (ref.status === 0) return `the tag ${tag} exists`;
-  if (!NOT_FOUND.test(ref.stderr))
-    throw new Error(`Could not check the tag ${tag}: ${ref.stderr.trim()}`);
-  const release = run("gh", ["release", "view", tag, "--repo", repo, "--json", "isDraft"], {
+/** The release already under this tag (drafts included), or undefined. */
+function existingRelease(tag, repo) {
+  const release = run("gh", ["release", "view", tag, "--repo", repo, "--json", "isDraft,body,assets"], {
     allowFailure: true,
   });
-  if (release.status === 0) return `a release ${tag} exists (perhaps a draft)`;
+  if (release.status === 0) return JSON.parse(release.stdout);
   if (!NOT_FOUND.test(release.stderr)) {
     throw new Error(`Could not check the release ${tag}: ${release.stderr.trim()}`);
   }
+  const ref = run("gh", ["api", `repos/${repo}/git/ref/tags/${tag}`], { allowFailure: true });
+  if (ref.status === 0) throw new Error(`Refusing to publish: the tag ${tag} exists on ${repo} without a release`);
+  if (!NOT_FOUND.test(ref.stderr))
+    throw new Error(`Could not check the tag ${tag}: ${ref.stderr.trim()}`);
   return undefined;
+}
+
+async function sha256(path) {
+  const digest = createHash("sha256");
+  for await (const chunk of createReadStream(path)) digest.update(chunk);
+  return `sha256:${digest.digest("hex")}`;
+}
+
+/** The files a release holds besides the signatures made here. */
+const releaseFiles = (plan) => [...plan.files, ...plan.pages, ...plan.attach];
+
+/**
+ * The names of our files a release left by an earlier run still lacks.
+ * Throws unless it was built from the same commit and everything on it is
+ * ours, byte for byte: `hashes` has each file's `sha256:<hex>`, as GitHub
+ * lists it. Signatures carry their time, so those are checked by key instead.
+ */
+export function missingFiles(plan, release, hashes) {
+  const refuse = (reason) => new Error(`Refusing to publish: a release ${plan.tag} exists on ${plan.repo}, ${reason}`);
+  if (!plan.source || !release.body.split(/\r?\n/).includes(`Built from ${plan.source}.`)) {
+    throw refuse(`not built from ${plan.source ?? "a commit named with --source"}`);
+  }
+  const files = releaseFiles(plan).map(({ name }) => name);
+  const made = new Set([...plan.files, ...plan.pages].map(({ name }) => `${name}.minisig`));
+  if (plan.manifest === "asset") made.add(MANIFEST_ASSET);
+  // An upload that broke off stays listed, in another state.
+  const uploaded = release.assets.filter(({ state }) => (state ?? "uploaded") === "uploaded");
+  for (const { name, digest } of uploaded) {
+    if (made.has(name)) continue;
+    if (!files.includes(name)) throw refuse(`with a file that is not part of this one: ${name}`);
+    if (!digest || digest !== hashes[name]) throw refuse(`with another ${name}`);
+  }
+  const present = new Set(uploaded.map(({ name }) => name));
+  const missing = [...files, ...made].filter((name) => !present.has(name));
+  if (!release.isDraft && missing.length > 0) throw refuse(`published without ${missing.join(", ")}`);
+  return missing;
+}
+
+/** Whether the feed already offers this very release. */
+export function alreadyOffered(plan, current) {
+  const url = (name) => `${plan.baseUrl}/${encodeURIComponent(name)}`;
+  return (plan.pageOnly || current?.version === plan.version) &&
+    plan.files.every(({ platform, name }) => current?.platforms?.[platform]?.url === url(name)) &&
+    plan.pages.every(({ target, name }) => current?.pages?.[target]?.url === url(name));
 }
 
 export function prepareCheckout(root, dryRun) {
@@ -549,7 +601,7 @@ export function pushManifest(root, plan) {
     if (attempt < 5) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, attempt * 5000);
   }
   throw new Error(
-    `Committed ${plan.manifestPath} but could not push it after five attempts; push it by hand`,
+    `Committed ${plan.manifestPath} but could not push it after five attempts; run the same command again`,
   );
 }
 
@@ -576,6 +628,25 @@ export function verifyReleaseApks(plan, verifyApk = verifyProductionApk) {
   if (plan.channel !== "production") return;
   for (const file of [...plan.files, ...plan.attach]) {
     if (file.path.toLowerCase().endsWith(".apk")) verifyApk(file.path);
+  }
+}
+
+const hasFile = (plan, path) => releaseFiles(plan).some((file) => file.path === path);
+
+/** Creates or completes the draft, checks that every file is on it, and only then publishes it. */
+function publishDraft(plan, upload, publish, uploads) {
+  try {
+    run("gh", upload);
+    const view = run("gh", ["release", "view", plan.tag, "--repo", plan.repo, "--json", "assets"]);
+    const uploaded = new Set(JSON.parse(view.stdout).assets.map(({ name }) => name));
+    const missing = uploads.map((path) => basename(path)).filter((name) => !uploaded.has(name));
+    if (missing.length > 0) throw new Error(`The draft is missing ${missing.join(", ")}`);
+    run("gh", publish);
+  } catch (error) {
+    throw new Error(
+      `${error.message}
+${plan.tag} is not published, and the feed is unchanged. Run the same command again with the same files to carry on.`,
+    );
   }
 }
 
@@ -608,9 +679,19 @@ async function main(argv) {
   const current = asset
     ? await fetchRelease(plan.manifestUrl)
     : newerRelease(currentRelease(root, plan.manifestPath), plan.channel === "development" ? currentRelease(root, `apps/${plan.app}/latest.json`) : undefined);
+  const release = existingRelease(plan.tag, plan.repo);
+  let missing;
+  if (release) {
+    const hashes = {};
+    for (const { name, path } of releaseFiles(plan)) hashes[name] = await sha256(path);
+    missing = missingFiles(plan, release, hashes);
+    if (!release.isDraft && alreadyOffered(plan, current)) {
+      console.log(`${plan.tag} is published with these files and in the feed. Nothing to do.`);
+      return;
+    }
+    console.log(`Carrying on with the ${release.isDraft ? "draft" : "published release"} ${plan.tag}: same commit, same files.`);
+  }
   checkNewer(plan.version, current);
-  const taken = tagTaken(plan.tag, plan.repo);
-  if (taken) throw new Error(`Refusing to publish: ${taken} on ${plan.repo}`);
 
   const work = mkdtempSync(join(tmpdir(), "g3-publish-"));
   try {
@@ -618,7 +699,10 @@ async function main(argv) {
     const uploads = [];
     for (const file of [...plan.files, ...plan.pages]) {
       const digest = await prehash(file.path);
-      const text = signatureText(key, digest, file.name);
+      // A published release keeps its signatures, and the feed repeats them.
+      const text = release && !release.isDraft
+        ? run("gh", ["release", "download", plan.tag, "--repo", plan.repo, "--pattern", `${file.name}.minisig`, "--output", "-"]).stdout
+        : signatureText(key, digest, file.name);
       if (!verifySignatureText(publicKeyText(key), digest, text)) {
         throw new Error(`The signature of ${file.name} does not verify`);
       }
@@ -626,7 +710,7 @@ async function main(argv) {
       writeFileSync(signaturePath, text);
       signatures[file.name] = text;
       uploads.push(file.path, signaturePath);
-      console.log(`Signed ${file.path}`);
+      console.log(`${release && !release.isDraft ? "Verified" : "Signed"} ${file.path}`);
     }
     uploads.push(...plan.attach.map(({ path }) => path));
     const notesFile = join(work, "notes.md");
@@ -645,13 +729,19 @@ async function main(argv) {
       uploads.push(manifestFile);
     }
     const { create, publish } = releaseCommands(plan, notesFile, uploads);
+    // A draft gets what it lacks, and this run's signatures (and manifest) for all of it.
+    const complete = ["release", "upload", plan.tag, "--repo", plan.repo, "--clobber",
+      ...uploads.filter((path) => !hasFile(plan, path) || missing?.includes(basename(path)))];
 
     if (options.dryRun) {
       console.log(`
 Dry run: nothing was created. A real run would:`);
-      console.log(`  gh ${create.join(" ")}`);
-      console.log(`  check every file is on the draft`);
-      console.log(`  gh ${publish.join(" ")}`);
+      if (!release) console.log(`  gh ${create.join(" ")}`);
+      else if (release.isDraft) console.log(`  gh ${complete.join(" ")}`);
+      if (!release || release.isDraft) {
+        console.log(`  check every file is on the draft`);
+        console.log(`  gh ${publish.join(" ")}`);
+      }
       if (asset) {
         console.log(`  serve ${plan.manifestUrl}:
 ${manifestText}`);
@@ -663,39 +753,7 @@ ${manifestText}`);
       return;
     }
 
-    const cleanUp = `gh release delete ${plan.tag} --repo ${plan.repo} --cleanup-tag`;
-    run("gh", create);
-    try {
-      // Every file is checked on the draft, before any install can see it.
-      const view = run("gh", [
-        "release",
-        "view",
-        plan.tag,
-        "--repo",
-        plan.repo,
-        "--json",
-        "assets",
-      ]);
-      const uploaded = new Set(JSON.parse(view.stdout).assets.map(({ name }) => name));
-      const missing = uploads.map((path) => basename(path)).filter((name) => !uploaded.has(name));
-      if (missing.length > 0) throw new Error(`The draft is missing ${missing.join(", ")}`);
-    } catch (error) {
-      throw new Error(
-        `${error.message}
-The draft ${plan.tag} was created but not published. ` +
-          `Fix it on GitHub, or remove it: ${cleanUp}`,
-      );
-    }
-    try {
-      run("gh", publish);
-    } catch (error) {
-      throw new Error(
-        `${error.message}
-The draft ${plan.tag} was created but not published` +
-          `${asset ? "" : `, and ${plan.manifestPath} was not written`}. ` +
-          `Fix it on GitHub, or remove it: ${cleanUp}`,
-      );
-    }
+    if (!release || release.isDraft) publishDraft(plan, release ? complete : create, publish, uploads);
     console.log(`Published https://github.com/${plan.repo}/releases/tag/${plan.tag}`);
 
     if (asset) {
