@@ -1,21 +1,21 @@
 {
-  "version": "0.1.24",
-  "notes": "Changes since 0.1.22:\n- An amount typed just before \"Done\" is saved.\n- Charities that can't be paid through Every.org have a list of their own, \"On their own sites\", and no longer stop the rest of the donation.\n- A yearly plan you have already given in full is not offered again.\n- A new logo in the app's own colors.\n- Google and Apple sign-in say why when they can't finish.\n- Google sign-in works again. It was missing from 0.1.23, which was out for a few hours.",
-  "pub_date": "2026-12-31T18:20:33Z",
+  "version": "0.1.25",
+  "notes": "Changes since 0.1.24:\n- Many charities at once: Every.org takes 10 in one checkout at most, so a longer donation is now paid one group at a time. The review lists the payments first, and each one leads to the next. Every charity keeps its amount.\n- When Every.org doesn't open a checkout, the donation's page says why and keeps saying it.",
+  "pub_date": "2027-01-01T20:41:15Z",
   "platforms": {
     "android": {
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.24/donation-engine-0.1.24.apk",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2vb4DjbjMGojrNkuczrvkyJ6bTsx7Wb9W1HZSeAtSVNE7lKz86tcGW0E6Q5sCJF9METHRkrHMffhqIxswcUKVws=\ntrusted comment: timestamp:1798741233\tfile:donation-engine-0.1.24.apk\thashed\nEeZdD7TvypqWYsDOhp60c0pJTCU32OZRplhp6F0BdrPHC97Jf56ElXuvx09O8jVWOY93WUBNTPZFx/sFchCRCw==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.25/donation-engine-0.1.25.apk",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2sXw10bIwMUhaMYyiLzPiwGaRCrsyZ3l1K3SOrxSL6MD9ltM011Jx4Fi17YsUTR1cga2j8nxSnTV4HkbP4+04gQ=\ntrusted comment: timestamp:1798836075\tfile:donation-engine-0.1.25.apk\thashed\nuv7rVExFOrQ6TtpzQ9ewMP2ejh97K/XmrjLvvVoHWf+CRMG/5eECwNb/bH+I12U/smj4x9Mx0UwTKa3eXtXODQ==\n"
     }
   },
   "pages": {
     "android": {
-      "version": "0.1.24",
+      "version": "0.1.25",
       "abi": 1,
       "host_min": "0.1.23",
       "host_fingerprint": "4292400386a27ed6ad3746c539173eab",
-      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.24/donation-engine-0.1.24-page-android.zip",
-      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2kA28ggHs4jD5mKexeUQam3C1jfqQMe6puJr4RoaBJ4o1GJ3Ljr8cLpZpfHAqMUKxqWnwoSKTeyaYUYMfcmAOAk=\ntrusted comment: timestamp:1798741233\tfile:donation-engine-0.1.24-page-android.zip\thashed\nw8uG5K6fdZLCqP0gTkCkQCFiQ3M2j+ZRl2SlnXaXGWbvTg2gZNETn+cmOlopM59zveusm076N05D0SKoOFY6Ag==\n"
+      "url": "https://github.com/g3techhq/releases/releases/download/donation-engine-v0.1.25/donation-engine-0.1.25-page-android.zip",
+      "signature": "untrusted comment: signature from release key DA43BA4F8711AD69\nRURprRGHT7pD2kUvbeprQMA4iOB6yQtb3W10nwIgHWg0+eHvUwTqqlxGMUTtDtNGx+O24WwXOMmFz3w7BijUfMOkCtEGWvxFywM=\ntrusted comment: timestamp:1798836075\tfile:donation-engine-0.1.25-page-android.zip\thashed\nms6iBFHqtyn+Xggza+tUM33Wsuhrb99IT0zbga8yjivM3poNYE/DyEtQzrb7dhz6oQ9xntp//P/Yqg6T6D9pBw==\n"
     }
   }
 }
